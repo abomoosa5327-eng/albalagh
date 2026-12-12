@@ -654,6 +654,10 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
 .qhit{display:block;width:100%;text-align:start;border:0;background:transparent;padding:12px 16px 6px;font-family:var(--f-ui);color:var(--ink);cursor:pointer}
 .qhit:active{background:rgba(196,154,82,.12)}
 .qrow-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 16px 12px}
+.qcoplang select{max-width:110px}
+.partlang-2{display:flex;gap:10px;flex-wrap:wrap}
+.partlang-2 label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--ink-soft)}
+.partlang-2 select{font-family:var(--f-ui);font-size:14px;font-weight:700;color:var(--head);background:var(--card);border:2px solid var(--paper-edge);border-radius:10px;padding:6px 8px}
 .qcopy-t{font-size:12.5px;padding:0 10px}
 .qbook{display:block;font-size:12px;color:var(--ink-soft);margin-bottom:3px}
 .qpart{display:block;font-size:16px;font-weight:700;color:var(--head);margin-bottom:5px}

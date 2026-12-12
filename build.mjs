@@ -14,8 +14,17 @@ const SITE = {
 };
 
 const LANGS = ['ar', 'en', 'es'];
-const LANG_LABEL = { ar: 'عربي', en: 'English', es: 'Español' };
-const LANG_DIR = { ar: 'rtl', en: 'ltr', es: 'ltr' };
+const LANG_LABEL = {
+  ar: 'عربي', en: 'English', es: 'Español', pt: 'Português', fr: 'Français', ur: 'اردو',
+  id: 'Bahasa Indonesia', tr: 'Türkçe', hi: 'हिन्दी', ru: 'Русский', sw: 'Kiswahili',
+  fa: 'فارسی', bn: 'বাংলা', zh: '中文', de: 'Deutsch', it: 'Italiano', nl: 'Nederlands',
+  sv: 'Svenska', cs: 'Čeština', sq: 'Shqip', hu: 'Magyar', uk: 'Українська', bs: 'Bosanski',
+  ps: 'پښتو', ka: 'ქართული', am: 'አማርኛ', as: 'অসমীয়া', th: 'ไทย', vi: 'Tiếng Việt',
+  tl: 'Tagalog', si: 'සිංහල', ug: 'ئۇيغۇرچە', bm: 'Bamanankan', ak: 'Akan', ku: 'Kurdî'
+};
+const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
+const LANG_DIR = new Proxy({}, { get: (t, k) => (RTL.indexOf(String(k)) >= 0 ? 'rtl' : 'ltr') });
+function contentLangs(book) { return Object.keys(book.locales); }
 
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -255,7 +264,7 @@ function homePage(books) {
       </div>
       <div class="toc-wrap">
         <span class="toc-title">${T('عناصر الكتاب', 'Contents', 'Contenido')}</span>
-        ${LANGS.map((l) => tocList(b, l)).join('')}
+        ${contentLangs(b).map((l) => tocList(b, l)).join('')}
       </div>
     </a>`;
   }).join('\n');
@@ -296,7 +305,7 @@ ${langPicker()}
 function bookPage(book) {
   const ar = loc(book, 'ar');
   const partsData = {};
-  LANGS.forEach((l) => { partsData[l] = loc(book, l).parts.map((p) => partText(p)); });
+  contentLangs(book).forEach((l) => { partsData[l] = loc(book, l).parts.map((p) => partText(p)); });
 
   const rows = ar.parts.map((p, i) => `<li class="part-row">
     <a class="part-item" href="${partUrl(book, i)}">
@@ -329,7 +338,7 @@ function bookPage(book) {
   <div class="parts-head">
     <h2 class="sec-title">${T('الأجزاء', 'Parts', 'Partes')}</h2>
     <label class="copylang"><span>${T('لغة النسخ', 'Copy language', 'Idioma de copia')}</span>
-      <select id="copyLangSel">${Object.keys(book.locales).map((l) => `<option value="${l}">${LANG_LABEL[l]}</option>`).join('')}</select>
+      <select id="copyLangSel">${contentLangs(book).map((l) => `<option value="${l}">${LANG_LABEL[l] || l}</option>`).join('')}</select>
     </label>
   </div>
   <ul class="parts">${rows}</ul>
@@ -357,7 +366,7 @@ ${langPicker()}
 
 /* ---------------- صفحة الجزء ---------------- */
 function partPage(book, index) {
-  const bodies = LANGS.map((l) => {
+  const bodies = contentLangs(book).map((l) => {
     const part = loc(book, l).parts[index];
     const inner = blocksOf(part).map((b) => b.type === 'heading'
       ? `<h3>${esc(b.text)}</h3>`
@@ -380,13 +389,13 @@ ${inner}
       ? `‹ ${esc(title)}` : `${esc(title)} ›`}</a>`;
   };
 
-  const prevCells = LANGS.map((l) => pagerItem(l, index - 1, 'prev')).join('');
-  const nextCells = LANGS.map((l) => pagerItem(l, index + 1, 'next')).join('');
+  const prevCells = contentLangs(book).map((l) => pagerItem(l, index - 1, 'prev')).join('');
+  const nextCells = contentLangs(book).map((l) => pagerItem(l, index + 1, 'next')).join('');
 
   const ar = loc(book, 'ar');
   const src = ar.source || {};
   const SRC_LABEL = { ar: ['المصدر:', 'اضغط هنا'], en: ['Source:', 'click here'], es: ['Fuente:', 'haga clic aquí'] };
-  const srcByLang = LANGS.map((l) => {
+  const srcByLang = contentLangs(book).map((l) => {
     const s = loc(book, l).source || {};
     return `<span class="loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${SRC_LABEL[l][0]} <a href="${esc(s.url || '')}" target="_blank" rel="noopener">${SRC_LABEL[l][1]}</a></span>`;
   }).join('');
@@ -405,9 +414,13 @@ ${inner}
         esc(loc(book, 'es').parts[index].title)
       ).replace(/class="loc"/g, 'class="loc ploc"')}</h1>
     </div>
-    <div class="partlang">
-      <label for="partLangSel">${T('لغة النص', 'Text language', 'Idioma del texto')}</label>
-      <select id="partLangSel">${Object.keys(book.locales).map((l) => `<option value="${l}">${LANG_LABEL[l]}</option>`).join('')}</select>
+    <div class="partlang partlang-2">
+      <label for="partLangSel">${T('لغة العرض', 'Display language', 'Idioma de visualización')}
+        <select id="partLangSel">${contentLangs(book).map((l) => `<option value="${l}">${LANG_LABEL[l] || l}</option>`).join('')}</select>
+      </label>
+      <label for="copyLangSel2">${T('لغة النسخ', 'Copy language', 'Idioma de copia')}
+        <select id="copyLangSel2">${contentLangs(book).map((l) => `<option value="${l}">${LANG_LABEL[l] || l}</option>`).join('')}</select>
+      </label>
     </div>
     <div id="partBody">
 ${bodies}
@@ -416,7 +429,11 @@ ${bodies}
     <div class="actions">
       <button class="btn btn-go" data-act="copy" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
-        <span>${T('نسخ', 'Copy', 'Copiar')}</span>
+        <span>${T('نسخ النص', 'Copy text', 'Copiar texto')}</span>
+      </button>
+      <button class="btn btn-gold" data-act="copy-title" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/><path d="M12 4h6"/></svg>
+        <span>${T('نسخ النص + العنوان', 'Copy text + title', 'Copiar texto + título')}</span>
       </button>
       <button class="btn btn-gold" data-act="share" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>

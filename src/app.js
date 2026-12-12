@@ -860,20 +860,20 @@
     try { savedLang = localStorage.getItem('albalagh.lang'); } catch (e) {}
     var urlLang = null;
     try { urlLang = new URLSearchParams(location.search).get('lang'); } catch (e) {}
-    var savedText = null;
-    try { savedText = localStorage.getItem('albalagh.textlang'); } catch (e) {}
+    var sessionText = null;
+    try { sessionText = sessionStorage.getItem('albalagh.displaylang'); } catch (e) {}
     var pickLang = null;
     if (!savedLang && !urlLang) {
       var dev = (navigator.language || 'ar').slice(0, 2).toLowerCase();
       pickLang = LANGS.indexOf(dev) >= 0 ? dev : 'en';
     }
     setLang(urlLang || savedLang || pickLang || 'ar');
-    if (document.querySelector('#partBody')) setPartLang(urlLang || savedText || currentLang());
+    if (document.querySelector('#partBody')) setPartLang(urlLang || sessionText || 'ar');
     var partLangSel = $('#partLangSel');
     if (partLangSel) {
       partLangSel.addEventListener('change', function () {
         setPartLang(this.value);
-        try { localStorage.setItem('albalagh.textlang', this.value); } catch (e) {}
+        try { sessionStorage.setItem('albalagh.displaylang', this.value); } catch (e) {}
         mem = {};
       });
     }
@@ -894,8 +894,8 @@
         e.preventDefault();
         e.stopPropagation();
         var idx = parseInt(btn.getAttribute('data-copy-part'), 10) - 1;
-        var cls = $('#copyLangSel');
-        var l = cls ? cls.value : (loadCopyLang() || currentLang());
+        var cls = $('#copyLangSel2') || $('#copyLangSel');
+        var l = cls ? cls.value : (loadCopyLang() || 'ar');
         var text = partsData ? ((partsData[l] || partsData.ar || [])[idx] || '') : '';
         if (!text) { toast(msg('copyFail')); return; }
         copyText(text).then(function () { toast(msg('copiedPart')); })
@@ -903,6 +903,11 @@
       });
     });
 
+    var cls2 = $('#copyLangSel2');
+    if (cls2) {
+      cls2.value = loadCopyLang() || 'ar';
+      cls2.addEventListener('change', function () { saveCopyLang(this.value); });
+    }
     var clsInit = $('#copyLangSel');
     if (clsInit) {
       clsInit.value = loadCopyLang() || currentLang();
@@ -1161,9 +1166,26 @@
           .then(function () { toast(msg('copiedPart')); })
           .catch(function () { toast(msg('copyFail')); });
       }
-      function rowTools(e) {
+      function rowTools(e, onDisplay) {
         var box = document.createElement('div');
         box.className = 'qrow-tools';
+        var availL = langsFor(e);
+        if (availL.length > 1) {
+          var dwrap = document.createElement('label');
+          dwrap.className = 'qcoplang qshowlang';
+          dwrap.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>';
+          var dsel = document.createElement('select');
+          dsel.setAttribute('aria-label', 'display language');
+          availL.forEach(function (l) {
+            var op = document.createElement('option');
+            op.value = l; op.textContent = LANG_LABEL_JS[l] || l;
+            dsel.appendChild(op);
+          });
+          dsel.value = e.l;
+          dsel.addEventListener('change', function () { onDisplay(dsel.value); });
+          dwrap.appendChild(dsel);
+          box.appendChild(dwrap);
+        }
         var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>';
         var copy = document.createElement('button');
         copy.type = 'button';
@@ -1234,20 +1256,34 @@
         var re = looseRe(qn);
         CUR = out.map(function (o) { return o.e; });
         out.slice(0, 60).forEach(function (o, k) {
-          var e = o.e, dir = LANG_DIR[e.l];
           var row = document.createElement('div');
           row.className = 'qrow';
           row.setAttribute('data-k', String(k));
           var hit = document.createElement('button');
           hit.type = 'button';
           hit.className = 'qhit';
-          hit.innerHTML =
-            '<span class="qbook" dir="' + dir + '">' + hl(e.bt, re) + ' · ' + LANG_LABEL_JS[e.l] + '</span>' +
-            '<span class="qpart" dir="' + dir + '">' + hl(e.t, re) + '</span>' +
-            '<span class="qsnippet" dir="' + dir + '">' + o.sn + '</span>';
-          hit.addEventListener('click', function () { goResult(e, k); });
+          var shown = o.e;
+          function paint(entry, snip) {
+            shown = entry;
+            var dir = LANG_DIR[entry.l] || 'ltr';
+            var s = snip;
+            if (s === undefined) {
+              var qn2 = normText(lastQ).n.trim();
+              s = snippetFor(entry, qn2);
+              if (!s) s = escHtml(entry._raw.slice(0, 200)) + ' …';
+            }
+            hit.innerHTML =
+              '<span class="qbook" dir="' + dir + '">' + hl(entry.bt, re) + ' · ' + (LANG_LABEL_JS[entry.l] || entry.l) + '</span>' +
+              '<span class="qpart" dir="' + dir + '">' + hl(entry.t, re) + '</span>' +
+              '<span class="qsnippet" dir="' + dir + '">' + s + '</span>';
+          }
+          paint(o.e, o.sn);
+          hit.addEventListener('click', function () { goResult(shown, k); });
           row.appendChild(hit);
-          row.appendChild(rowTools(e));
+          row.appendChild(rowTools(o.e, function (lang) {
+            var entry = BYKEY[o.e.b + '|' + o.e.n + '|' + lang];
+            if (entry) paint(entry);
+          }));
           qRes.appendChild(row);
         });
       }
@@ -1358,10 +1394,33 @@
       });
     }
 
+    function partBodyFor(lang) {
+      var box = $('#partBody');
+      if (!box) return '';
+      var el = box.querySelector('.ploc[data-lang="' + lang + '"]');
+      return el ? el.innerText.trim() : partText();
+    }
+    function partTitleFor(lang) {
+      var h = document.querySelector('.part-head h1 .ploc[data-lang="' + lang + '"]');
+      return h ? h.innerText.trim() : partTitle();
+    }
+    function copyLangNow() {
+      var s = $('#copyLangSel2');
+      return s ? s.value : (loadCopyLang() || 'ar');
+    }
     var copyBtn = $('[data-act="copy"]');
     if (copyBtn) {
       copyBtn.addEventListener('click', function () {
-        copyText(partText()).then(function () { toast(msg('copiedPart')); })
+        copyText(partBodyFor(copyLangNow())).then(function () { toast(msg('copiedPart')); })
+          .catch(function () { toast(msg('copyFail')); });
+      });
+    }
+    var copyTitleBtn = $('[data-act="copy-title"]');
+    if (copyTitleBtn) {
+      copyTitleBtn.addEventListener('click', function () {
+        var l = copyLangNow();
+        copyText(partTitleFor(l) + '\n\n' + partBodyFor(l))
+          .then(function () { toast(msg('copiedPart')); })
           .catch(function () { toast(msg('copyFail')); });
       });
     }

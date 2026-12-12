@@ -45,9 +45,13 @@
       <span class="pnum">1</span>
       <h1><span class="loc ploc" data-lang="ar" dir="rtl">تعريف الإسلام: الاستسلام لله وحده</span><span class="loc ploc" data-lang="en" dir="ltr" hidden>What Islam means: submission to Allah alone</span><span class="loc ploc" data-lang="es" dir="ltr" hidden>Qué significa el islam: la entrega a Dios solo</span></h1>
     </div>
-    <div class="partlang">
-      <label for="partLangSel"><span class="loc" data-lang="ar" dir="rtl">لغة النص</span><span class="loc" data-lang="en" dir="ltr" hidden>Text language</span><span class="loc" data-lang="es" dir="ltr" hidden>Idioma del texto</span></label>
-      <select id="partLangSel"><option value="ar">عربي</option><option value="en">English</option><option value="es">Español</option></select>
+    <div class="partlang partlang-2">
+      <label for="partLangSel"><span class="loc" data-lang="ar" dir="rtl">لغة العرض</span><span class="loc" data-lang="en" dir="ltr" hidden>Display language</span><span class="loc" data-lang="es" dir="ltr" hidden>Idioma de visualización</span>
+        <select id="partLangSel"><option value="ar">عربي</option><option value="en">English</option><option value="es">Español</option></select>
+      </label>
+      <label for="copyLangSel2"><span class="loc" data-lang="ar" dir="rtl">لغة النسخ</span><span class="loc" data-lang="en" dir="ltr" hidden>Copy language</span><span class="loc" data-lang="es" dir="ltr" hidden>Idioma de copia</span>
+        <select id="copyLangSel2"><option value="ar">عربي</option><option value="en">English</option><option value="es">Español</option></select>
+      </label>
     </div>
     <div id="partBody">
 <div class="body ploc" data-lang="ar" dir="rtl">
@@ -64,7 +68,11 @@
     <div class="actions">
       <button class="btn btn-go" data-act="copy" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
-        <span><span class="loc" data-lang="ar" dir="rtl">نسخ</span><span class="loc" data-lang="en" dir="ltr" hidden>Copy</span><span class="loc" data-lang="es" dir="ltr" hidden>Copiar</span></span>
+        <span><span class="loc" data-lang="ar" dir="rtl">نسخ النص</span><span class="loc" data-lang="en" dir="ltr" hidden>Copy text</span><span class="loc" data-lang="es" dir="ltr" hidden>Copiar texto</span></span>
+      </button>
+      <button class="btn btn-gold" data-act="copy-title" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/><path d="M12 4h6"/></svg>
+        <span><span class="loc" data-lang="ar" dir="rtl">نسخ النص + العنوان</span><span class="loc" data-lang="en" dir="ltr" hidden>Copy text + title</span><span class="loc" data-lang="es" dir="ltr" hidden>Copiar texto + título</span></span>
       </button>
       <button class="btn btn-gold" data-act="share" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
