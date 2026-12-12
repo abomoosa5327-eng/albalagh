@@ -1,0 +1,19 @@
+const CACHE = 'albalagh-v3';
+const PRECACHE = ["/","/styles.css","/app.js","/manifest.webmanifest","/assets/icon.svg","/search-index.json","/fonts/Lalezar-400-ar.woff2","/fonts/Lalezar-400-latin.woff2","/fonts/SalahSymbol-ar.woff2","/fonts/Tajawal-400-ar.woff2","/fonts/Tajawal-400-latin.woff2","/fonts/Tajawal-500-ar.woff2","/fonts/Tajawal-500-latin.woff2","/fonts/Tajawal-700-ar.woff2","/fonts/Tajawal-700-latin.woff2","/fonts/Tajawal-800-ar.woff2","/fonts/Tajawal-800-latin.woff2","/book/islam-din-rusul-allah","/book/islam-din-rusul-allah/1","/book/islam-din-rusul-allah/2","/book/islam-din-rusul-allah/3","/book/islam-din-rusul-allah/4","/book/islam-din-rusul-allah/5","/book/islam-din-rusul-allah/6","/book/islam-din-rusul-allah/7","/book/islam-din-rusul-allah/8"];
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  e.respondWith(
+    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+      return res;
+    }).catch(() => caches.match('/')))
+  );
+});
