@@ -30,11 +30,29 @@ const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
 
-/* نص بثلاث لغات: العربي ظاهر افتراضيًا، والباقي مخفي لحد ما JS يبدّله */
+/* الترجمة: مفتاح كل نص هو نسخته الإنجليزية، والقيم في i18n.json */
+const TR = JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n.json'), 'utf8'));
+const norm = (x) => String(x).replace(/\s+/g, ' ').trim();
+const I18N = {};   /* lang -> { key: text } */
+for (const [k, per] of Object.entries(TR)) {
+  const key = norm(k);
+  for (const [l, v] of Object.entries(per)) { (I18N[l] = I18N[l] || {})[key] = v; }
+}
+function tr(l, en, ar, es) {
+  const hit = I18N[l] && I18N[l][norm(en)];
+  if (hit) return hit;
+  if (l === 'ar' && ar) return ar;
+  if (l === 'es' && es) return es;
+  return en;
+}
+/* نص بكل لغات الموقع: العربي ظاهر افتراضيًا، والباقي مخفي لحد ما JS يبدّله */
 function T(ar, en, es, tag = 'span') {
-  const V = { ar, en, es };
   return LANGS.map((l, i) =>
-    `<${tag} class="loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''}>${V[l] || en}</${tag}>`).join('');
+    `<${tag} class="loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''}>${tr(l, en, ar, es)}</${tag}>`).join('');
+}
+/* نفس الترجمة كخصائص data-ph-XX / data-tt-XX */
+function ATTR(prefix, ar, en, es) {
+  return LANGS.map((l) => ` data-${prefix}-${l}="${esc(tr(l, en, ar, es))}"`).join('');
 }
 
 /* عنوان محتوى بكل لغات الكتاب: span لكل لغة موجودة، والعربي ظاهر افتراضيًا */
@@ -169,8 +187,10 @@ const CARD_DIVIDERS = [
 const DIRS = [['right', 'يمين', 'Right', 'Derecha'], ['center', 'وسط', 'Center', 'Centro'], ['left', 'شمال', 'Left', 'Izquierda']];
 
 function cardOptions() {
+  const THEME_EN = { paper: 'Paper', white: 'White', cream: 'Cream', sand: 'Sand', gold: 'Gold', mint: 'Mint',
+    rose: 'Rose', sky: 'Sky', navy: 'Navy', green: 'Green', ink: 'Ink', plum: 'Plum' };
   const swatches = CARD_THEMES.map(([id, label, color]) =>
-    `<button type="button" class="sw" data-theme="${id}" aria-pressed="${id === 'paper'}" title="${label}" aria-label="${label}"><i style="background:${color}"></i></button>`).join('');
+    `<button type="button" class="sw" data-theme="${id}" aria-pressed="${id === 'paper'}" title="${label}" aria-label="${label}"${ATTR('lbl', label, THEME_EN[id], label)}><i style="background:${color}"></i></button>`).join('');
   const fontPills = (attr) => {
     const arDefault = attr === 'data-title-font' ? 'Lalezar' : 'Tajawal';
     const laDefault = attr === 'data-title-font' ? 'Playfair Display' : 'Lora';
@@ -197,7 +217,7 @@ function cardOptions() {
 function settingsSheet() {
   const sigRows = LANGS.map((l) => `<div class="sigrow"><span class="siglang">${LANG_LABEL[l]}</span>
       <input class="siginput" data-sig-input="${l}" type="text" maxlength="40" autocomplete="off"
-        data-ph-ar="التوقيع" data-ph-en="Signature" data-ph-es="Firma">
+${ATTR('ph', 'التوقيع', 'Signature', 'Firma')}>
       <button class="pill" type="button" data-sig-add="${l}">+</button></div>
     <div class="pills siglist" data-sig-list="${l}"></div>`).join('');
   return `<div class="sheet" id="settingsSheet" role="dialog" aria-modal="true">
@@ -260,7 +280,7 @@ function searchSheet() {
       <button type="button" data-close-search aria-label="close">×</button></div>
     <div class="search-bar">
       <input id="qInput" type="search" autocomplete="off" enterkeyhint="search" dir="auto"
-        data-ph-ar="اكتب كلمة: الله، الإيمان، عيسى..." data-ph-en="Type a word: god, faith, jesus..." data-ph-es="Escribe una palabra: dios, fe, jesús...">
+${ATTR('ph', 'اكتب كلمة: الله، الإيمان، عيسى...', 'Type a word: god, faith, jesus...', 'Escribe una palabra: dios, fe, jesús...')}>
       <button class="qclear" id="qClear" type="button" aria-label="clear" hidden>×</button>
     </div>
     <div class="search-meta" id="qMeta"></div>
@@ -273,11 +293,11 @@ function searchSheet() {
 function homePage(books) {
   const cards = books.map((b) => {
     const n = loc(b, 'ar').parts.length;
-    return `<a class="book-card" href="${bookUrl(b)}">
+    return `<a class="book-card" href="${bookUrl(b)}" data-has="${contentLangs(b).join(' ')}">
       ${cover(b)}
       <div class="book-info">
         <h3>${TL(b, (l) => bookTitle(b, l))}</h3>
-        <div class="meta"><span class="chip">${T(`${n} أجزاء`, `${n} parts`, `${n} partes`)}</span></div>
+        <div class="meta"><span class="chip">${T(`${n} أجزاء`, '%n parts', `${n} partes`).replace(/%n/g, n)}</span></div>
       </div>
       <div class="toc-wrap">
         <span class="toc-title">${T('عناصر الكتاب', 'Contents', 'Contenido')}</span>
@@ -304,6 +324,7 @@ ${footer()}
 ${settingsSheet()}
 ${searchSheet()}
 ${langPicker()}
+<script src="/i18n.js"></script>
 <script src="/app.js" defer></script>
 </body></html>`;
 
@@ -343,7 +364,7 @@ function bookPage(book) {
     <div>
       <h1>${TL(book, (l) => bookTitle(book, l))}</h1>
       <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
-        <span class="chip">${T(`${ar.parts.length} أجزاء`, `${ar.parts.length} parts`, `${ar.parts.length} partes`)}</span>
+        <span class="chip">${T(`${ar.parts.length} أجزاء`, '%n parts', `${ar.parts.length} partes`).replace(/%n/g, ar.parts.length)}</span>
       </div>
     </div>
   </div>
@@ -363,6 +384,7 @@ ${settingsSheet()}
 ${searchSheet()}
 ${langPicker()}
 <script type="application/json" id="partsData">${JSON.stringify(partsData)}</script>
+<script src="/i18n.js"></script>
 <script src="/app.js" defer></script>
 </body></html>`;
 
@@ -403,8 +425,8 @@ ${inner}
 
   const ar = loc(book, 'ar');
   const src = ar.source || {};
-  const SRC_LABEL = { ar: ['المصدر:', 'اضغط هنا'], en: ['Source:', 'click here'], es: ['Fuente:', 'haga clic aquí'],
-    ur: ['ماخذ:', 'یہاں کلک کریں'], fa: ['منبع:', 'اینجا کلیک کریں'], ps: ['سرچینه:', 'دلته کلیک وکړئ'] };
+  const SRC_LABEL = {};
+  for (const l of LANGS) SRC_LABEL[l] = [tr(l, 'Source:', 'المصدر:', 'Fuente:'), tr(l, 'click here', 'اضغط هنا', 'haga clic aquí')];
   const srcByLang = contentLangs(book).map((l) => {
     const s = loc(book, l).source || {};
     const SL = SRC_LABEL[l] || SRC_LABEL.en;
@@ -414,7 +436,7 @@ ${inner}
   const body = `${header()}
 <main><div class="wrap">
   ${'<a class="backsearch" id="backSearch" href="/" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>'}${T('رجوع للبحث', 'Back to search', 'Volver a la búsqueda')}</a>
-  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><a href="${bookUrl(book)}">${TL(book, (l) => bookTitle(book, l))}</a><span>/</span><span>${T(`الجزء ${index + 1}`, `Part ${index + 1}`, `Parte ${index + 1}`)}</span></nav>
+  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><a href="${bookUrl(book)}">${TL(book, (l) => bookTitle(book, l))}</a><span>/</span><span>${T(`الجزء ${index + 1}`, 'Part %n', `Parte ${index + 1}`).replace(/%n/g, index + 1)}</span></nav>
 
   <article class="reader">
     <div class="part-head">
@@ -467,13 +489,13 @@ ${langPicker()}
     <div class="sheet-top">
       <b>${T('تصميم دعوي', 'Card design', 'Diseño de tarjeta')}</b>
       <div class="topacts">
-        <button class="iconbtn" id="btnDownload" type="button" data-tt-ar="تحميل الصورة" data-tt-en="Download image" data-tt-es="Descargar imagen">
+        <button class="iconbtn" id="btnDownload" type="button" ${ATTR('tt', 'تحميل الصورة', 'Download image', 'Descargar imagen')}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 19h16"/></svg>
         </button>
-        <button class="iconbtn" id="btnShareImg" type="button" data-tt-ar="مشاركة البطاقة" data-tt-en="Share card" data-tt-es="Compartir tarjeta">
+        <button class="iconbtn" id="btnShareImg" type="button" ${ATTR('tt', 'مشاركة البطاقة', 'Share card', 'Compartir tarjeta')}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
         </button>
-        <button class="iconbtn" id="btnReset" type="button" data-tt-ar="استعادة الافتراضي" data-tt-en="Reset" data-tt-es="Restablecer">
+        <button class="iconbtn" id="btnReset" type="button" ${ATTR('tt', 'استعادة الافتراضي', 'Reset', 'Restablecer')}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
         </button>
       </div>
@@ -483,7 +505,7 @@ ${langPicker()}
     <div class="sheet-edit" id="cardEdit">
       <label class="field"><span>${T('التوقيع (اسمك أو اسم الصفحة)', 'Signature (your name or page)', 'Firma (tu nombre o página)')}</span>
         <input id="fSign" type="text" maxlength="40" autocomplete="off"
-          data-ph-ar="اتركه فاضي لو مش عايزه" data-ph-en="Leave it empty if you do not want it" data-ph-es="Déjalo vacío si no lo quieres"></label>
+          ${ATTR('ph', 'اتركه فاضي لو مش عايزه', 'Leave it empty if you do not want it', 'Déjalo vacío si no lo quieres')}></label>
       <label class="field"><span>${T('العنوان', 'Title', 'Título')}</span>
         <input id="fTitle" type="text" maxlength="90" autocomplete="off"></label>
       <label class="field"><span>${T('النص', 'Text', 'Texto')}</span>
@@ -491,7 +513,7 @@ ${langPicker()}
       <div class="pills sigpick" id="sigPick"></div>
       <label class="field"><span>${T('سطر المصدر (اختياري)', 'Source line (optional)', 'Línea de fuente (opcional)')}</span>
         <input id="fSource" type="text" maxlength="70" autocomplete="off"
-          data-ph-ar="اختياري" data-ph-en="optional" data-ph-es="opcional"></label>
+          ${ATTR('ph', 'اختياري', 'optional', 'opcional')}></label>
       <div class="opt-group"><span class="opt-label">${T('حجم العنوان', 'Title size', 'Tamaño del título')} <b class="val" id="vTitle">100%</b></span>
         <input type="range" id="sTitle" min="60" max="140" step="5" value="100"></div>
       <div class="opt-group"><span class="opt-label">${T('حجم النص', 'Text size', 'Tamaño del texto')} <b class="val" id="vBody">100%</b></span>
@@ -500,6 +522,7 @@ ${langPicker()}
     </div>
   </div>
 </div>
+<script src="/i18n.js"></script>
 <script src="/app.js" defer></script>
 </body></html>`;
 
@@ -527,6 +550,7 @@ mkdirp(DIST);
 
 write('styles.css', fs.readFileSync(path.join(SRC, 'fonts.css')) + '\n' + fs.readFileSync(path.join(SRC, 'styles.css')));
 write('app.js', fs.readFileSync(path.join(SRC, 'app.js')));
+write('i18n.js', 'window.I18N = ' + JSON.stringify(I18N) + ';\n');
 for (const f of fs.readdirSync(path.join(SRC, 'fonts'))) {
   write(path.join('fonts', f), fs.readFileSync(path.join(SRC, 'fonts', f)));
 }
@@ -616,7 +640,7 @@ for (const book of books) {
 }
 write('search-index.json', JSON.stringify(searchIndex));
 
-const precache = ['/', '/styles.css', '/app.js', '/manifest.webmanifest', '/assets/icon.svg', '/search-index.json'];
+const precache = ['/', '/styles.css', '/i18n.js', '/app.js', '/manifest.webmanifest', '/assets/icon.svg', '/search-index.json'];
 const UI_FONTS = /^(Lalezar|Tajawal|SalahSymbol)/;
 for (const f of fs.readdirSync(path.join(SRC, 'fonts'))) if (UI_FONTS.test(f)) precache.push('/fonts/' + f);
 for (const book of books) {

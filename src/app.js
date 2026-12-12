@@ -36,22 +36,19 @@
   function saveCopyLang(l) {
     try { localStorage.setItem(COPY_KEY, l); } catch (e) {}
   }
-  var MSG = {
-    ar: { copied: 'تم نسخ النص', copiedPart: 'تم نسخ نص الجزء', copyFail: 'تعذّر النسخ', dl: 'تم تحميل البطاقة',
-          imgFail: 'تعذّر إنشاء الصورة', reset: 'رجعنا للتصميم الأصلي', offline: 'الموقع متحفظ على جهازك ويعمل بدون إنترنت.',
-          copiedResults: 'تم نسخ نتائج البحث' },
-    en: { copied: 'Text copied', copiedPart: 'Part text copied', copyFail: 'Could not copy', dl: 'Card downloaded',
-          imgFail: 'Could not create the image', reset: 'Back to the default design', offline: 'The site is saved on your device and works offline.',
-          copiedResults: 'Search results copied' },
-    es: { copied: 'Texto copiado', copiedPart: 'Texto de la parte copiado', copyFail: 'No se pudo copiar',
-          dl: 'Tarjeta descargada', imgFail: 'No se pudo crear la imagen', reset: 'Vuelto al diseño original', offline: 'El sitio está guardado en tu dispositivo y funciona sin conexión.',
-          copiedResults: 'Resultados copiados' }
-  };
+  var I18N = (typeof window !== 'undefined' && window.I18N) || {};
+  /* نصوص الواجهة كلها من i18n.js: مفتاح النص الإنجليزي أو مفتاح @ */
+  function t(key, vars) {
+    var l = currentLang();
+    var v = (I18N[l] && I18N[l][key]) || (I18N.en && I18N.en[key]) || (I18N.ar && I18N.ar[key]) || '';
+    if (vars) for (var k in vars) v = v.split('%' + k).join(vars[k]);
+    return v;
+  }
+  function msg(k) { return t('@' + k); }
   function currentLang() {
     var l = document.documentElement.getAttribute('data-lang');
     return LANGS.indexOf(l) >= 0 ? l : 'ar';
   }
-  function msg(k) { return (MSG[currentLang()] || MSG.ar)[k]; }
 
   function setLang(l) {
     if (LANGS.indexOf(l) < 0) l = 'ar';
@@ -63,6 +60,9 @@
       if (el.classList.contains('ploc')) return;
       el.hidden = el.getAttribute('data-lang') !== l;
     });
+    $$('.book-card[data-has]').forEach(function (c) {
+      c.hidden = (' ' + c.getAttribute('data-has') + ' ').indexOf(' ' + l + ' ') < 0;
+    });
     var cls = $('#copyLangSel');
     if (cls) cls.value = loadCopyLang() || l;
     var t = root.getAttribute('data-title-' + l);
@@ -70,6 +70,11 @@
     var sel = $('#langSel');
     if (sel) sel.value = l;
     $$('[data-ph-' + l + ']').forEach(function (el) { el.placeholder = el.getAttribute('data-ph-' + l); });
+    $$('[data-lbl-' + l + ']').forEach(function (el) {
+      var v = el.getAttribute('data-lbl-' + l);
+      el.title = v;
+      el.setAttribute('aria-label', v);
+    });
     $$('[data-tt-' + l + ']').forEach(function (el) {
       var v = el.getAttribute('data-tt-' + l);
       el.title = v;
@@ -1152,24 +1157,9 @@
         var html = escHtml(e._raw.slice(a, b)).replace(looseRe(qn), function (m) { return '<mark>' + m + '</mark>'; });
         return (a > 0 ? '… ' : '') + html + (b < e._raw.length ? ' …' : '');
       }
-      function resultsLabel(n) {
-        var l = currentLang();
-        if (l === 'en') return n + (n === 1 ? ' result' : ' results');
-        if (l === 'es') return n + (n === 1 ? ' resultado' : ' resultados');
-        return n + ' نتيجة';
-      }
-      function emptyLabel() {
-        var l = currentLang();
-        if (l === 'en') return 'No results. Try another word.';
-        if (l === 'es') return 'Sin resultados. Prueba otra palabra.';
-        return 'مفيش نتائج. جرّب كلمة تانية.';
-      }
-      function hintLabel() {
-        var l = currentLang();
-        if (l === 'en') return 'Searches every book, every part, in Arabic, English and Spanish.';
-        if (l === 'es') return 'Busca en todos los libros y partes, en árabe, inglés y español.';
-        return 'البحث في كل الكتب وكل الأجزاء، بالعربي والإنجليزي والإسباني.';
-      }
+      function resultsLabel(n) { return t('@results', { n: n }); }
+      function emptyLabel() { return t('@empty'); }
+      function hintLabel() { return t('@hint'); }
       function langsFor(e) {
         return LANGS.filter(function (l) { return !!BYKEY[e.b + '|' + e.n + '|' + l]; });
       }
@@ -1243,10 +1233,7 @@
         return box;
       }
       function COPY_LABEL(withTitle) {
-        var l = currentLang();
-        if (l === 'en') return withTitle ? 'Copy text + title' : 'Copy text';
-        if (l === 'es') return withTitle ? 'Copiar texto + título' : 'Copiar texto';
-        return withTitle ? 'نسخ النص + العنوان' : 'نسخ النص';
+        return t(withTitle ? 'Copy text + title' : 'Copy text');
       }
 
       function render(q) {
@@ -1363,9 +1350,9 @@
     var pick = $('#langPick');
     if (pick) {
       var pickTitle = $('#pickTitle');
-      var PICK_TITLE = { ar: 'اختر اللغة التي تفضلها', en: 'Choose your preferred language', es: 'Elige tu idioma preferido' };
+      var PICK_TITLE = {};
       function openPick() {
-        if (pickTitle) pickTitle.textContent = PICK_TITLE[pickLang || currentLang()] || PICK_TITLE.ar;
+        if (pickTitle) pickTitle.textContent = t('@pickTitle');
         pick.classList.add('on');
         document.body.style.overflow = 'hidden';
         $$('[data-pick-lang]', pick).forEach(function (b) {
@@ -1389,7 +1376,7 @@
       navigator.serviceWorker.register('/sw.js').catch(function () {});
       navigator.serviceWorker.ready.then(function () {
         var st = $('#offlineState');
-        if (st) st.textContent = MSG[currentLang()].offline || '';
+        if (st) st.textContent = msg('offline');
       }).catch(function () {});
     }
     var installBtn = $('#btnInstall');

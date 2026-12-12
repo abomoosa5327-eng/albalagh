@@ -1,0 +1,812 @@
+{
+ "Books": {
+  "ur": "کتابیں",
+  "pt": "Livros",
+  "fr": "Livres",
+  "id": "Buku",
+  "hi": "किताबें",
+  "ru": "Книги",
+  "sw": "Vitabu"
+ },
+ "The texts are published exactly as they appear in their original source.": {
+  "ur": "متن جیسا کہ اپنے اصل ماخذ میں ہے ویسا ہی شائع کیا گیا ہے۔",
+  "pt": "Os textos são publicados exatamente como aparecem na sua fonte original.",
+  "fr": "Les textes sont publiés exactement tels qu'ils figurent dans leur source d'origine.",
+  "id": "Teks diterbitkan persis seperti dalam sumber aslinya.",
+  "hi": "पाठ अपने मूल स्रोत में जैसा है वैसा ही प्रकाशित किया गया है।",
+  "ru": "Тексты публикуются в точности так, как они приведены в первоисточнике.",
+  "sw": "Maandishi yamechapishwa kama yalivyo katika chanzo chake halisi."
+ },
+ "Text direction": {
+  "ur": "متن کی سمت",
+  "pt": "Direção do texto",
+  "fr": "Sens du texte",
+  "id": "Arah teks",
+  "hi": "पाठ की दिशा",
+  "ru": "Направление текста",
+  "sw": "Mwelekeo wa maandishi"
+ },
+ "Background": {
+  "ur": "پس منظر",
+  "pt": "Fundo",
+  "fr": "Fond",
+  "id": "Latar belakang",
+  "hi": "पृष्ठभूमि",
+  "ru": "Фон",
+  "sw": "Mandhari ya nyuma"
+ },
+ "Title font": {
+  "ur": "عنوان کا فونٹ",
+  "pt": "Fonte do título",
+  "fr": "Police du titre",
+  "id": "Huruf judul",
+  "hi": "शीर्षक फ़ॉन्ट",
+  "ru": "Шрифт заголовка",
+  "sw": "Fonti ya kichwa"
+ },
+ "Body font": {
+  "ur": "متن کا فونٹ",
+  "pt": "Fonte do texto",
+  "fr": "Police du texte",
+  "id": "Huruf teks",
+  "hi": "पाठ फ़ॉन्ट",
+  "ru": "Шрифт текста",
+  "sw": "Fonti ya maandishi"
+ },
+ "Ornament": {
+  "ur": "آرائش",
+  "pt": "Ornamento",
+  "fr": "Ornement",
+  "id": "Ornamen",
+  "hi": "अलंकरण",
+  "ru": "Орнамент",
+  "sw": "Pambo"
+ },
+ "Divider": {
+  "ur": "جدا کرنے والی لکیر",
+  "pt": "Separador",
+  "fr": "Séparateur",
+  "id": "Pembatas",
+  "hi": "विभाजक",
+  "ru": "Разделитель",
+  "sw": "Kitenga"
+ },
+ "Settings": {
+  "ur": "ترتیبات",
+  "pt": "Definições",
+  "fr": "Réglages",
+  "id": "Pengaturan",
+  "hi": "सेटिंग्स",
+  "ru": "Настройки",
+  "sw": "Mipangilio"
+ },
+ "Appearance": {
+  "ur": "ظاہری شکل",
+  "pt": "Aparência",
+  "fr": "Apparence",
+  "id": "Tampilan",
+  "hi": "रूप",
+  "ru": "Оформление",
+  "sw": "Muonekano"
+ },
+ "Light": {
+  "ur": "روشن",
+  "pt": "Claro",
+  "fr": "Clair",
+  "id": "Terang",
+  "hi": "हल्का",
+  "ru": "Светлая",
+  "sw": "Nuru"
+ },
+ "Dark": {
+  "ur": "تاریک",
+  "pt": "Escuro",
+  "fr": "Sombre",
+  "id": "Gelap",
+  "hi": "गहरा",
+  "ru": "Тёмная",
+  "sw": "Giza"
+ },
+ "Install the app": {
+  "ur": "ایپ انسٹال کریں",
+  "pt": "Instalar a aplicação",
+  "fr": "Installer l'application",
+  "id": "Pasang aplikasi",
+  "hi": "ऐप इंस्टॉल करें",
+  "ru": "Установить приложение",
+  "sw": "Sakinisha programu"
+ },
+ "Install it on your home screen. Every book in every language is saved on your device from the first visit, and the site opens and works offline.": {
+  "ur": "اسے اپنی ہوم اسکرین پر انسٹال کریں۔ ہر کتاب ہر زبان میں پہلی بار کھولنے ہی سے آپ کے آلے میں محفوظ ہو جاتی ہے، اور سائٹ انٹرنیٹ کے بغیر بھی کھلتی اور چلتی ہے۔",
+  "pt": "Instale-o no ecrã inicial. Todos os livros, em todas as línguas, ficam guardados no seu dispositivo desde a primeira visita, e o site abre e funciona sem internet.",
+  "fr": "Installez-le sur votre écran d'accueil. Tous les livres, dans toutes les langues, sont enregistrés sur votre appareil dès la première visite, et le site s'ouvre et fonctionne sans internet.",
+  "id": "Pasang di layar utama. Semua buku dalam semua bahasa tersimpan di perangkat Anda sejak kunjungan pertama, dan situs tetap terbuka serta berfungsi tanpa internet.",
+  "hi": "इसे अपनी होम स्क्रीन पर इंस्टॉल करें। हर किताब हर भाषा में पहली बार खोलने पर आपके डिवाइस में सुरक्षित हो जाती है, और साइट बिना इंटरनेट के भी खुलती और चलती है।",
+  "ru": "Установите его на главный экран. Все книги на всех языках сохраняются на вашем устройстве с первого посещения, и сайт открывается и работает без интернета.",
+  "sw": "Isakinishe kwenye skrini yako ya mwanzo. Vitabu vyote katika lugha zote huhifadhiwa kwenye kifaa chako kuanzia ziara ya kwanza, na tovuti hufunguka na kufanya kazi bila intaneti."
+ },
+ "Install on home screen": {
+  "ur": "ہوم اسکرین پر انسٹال کریں",
+  "pt": "Instalar no ecrã inicial",
+  "fr": "Installer sur l'écran d'accueil",
+  "id": "Pasang di layar utama",
+  "hi": "होम स्क्रीन पर इंस्टॉल करें",
+  "ru": "Установить на главный экран",
+  "sw": "Sakinisha kwenye skrini ya mwanzo"
+ },
+ "Default card text size": {
+  "ur": "کارڈ کے متن کا طے شدہ سائز",
+  "pt": "Tamanho padrão do texto do cartão",
+  "fr": "Taille par défaut du texte de la carte",
+  "id": "Ukuran teks kartu bawaan",
+  "hi": "कार्ड पाठ का डिफ़ॉल्ट आकार",
+  "ru": "Размер текста карточки по умолчанию",
+  "sw": "Ukubwa wa kawaida wa maandishi ya kadi"
+ },
+ "Default signatures per language": {
+  "ur": "ہر زبان کے لیے طے شدہ دستخط",
+  "pt": "Assinaturas padrão por língua",
+  "fr": "Signatures par défaut par langue",
+  "id": "Tanda tangan bawaan per bahasa",
+  "hi": "हर भाषा के लिए डिफ़ॉल्ट हस्ताक्षर",
+  "ru": "Подписи по умолчанию для каждого языка",
+  "sw": "Sahihi za kawaida kwa kila lugha"
+ },
+ "Every card in that language starts with the first signature, and you can pick another one in the card editor.": {
+  "ur": "اُس زبان کا ہر کارڈ پہلے دستخط کے ساتھ شروع ہوتا ہے، اور آپ کارڈ ایڈیٹر میں دوسرا منتخب کر سکتے ہیں۔",
+  "pt": "Todos os cartões nessa língua começam com a primeira assinatura, e pode escolher outra no editor do cartão.",
+  "fr": "Chaque carte dans cette langue commence par la première signature, et vous pouvez en choisir une autre dans l'éditeur de carte.",
+  "id": "Setiap kartu dalam bahasa itu dimulai dengan tanda tangan pertama, dan Anda bisa memilih yang lain di editor kartu.",
+  "hi": "उस भाषा का हर कार्ड पहले हस्ताक्षर से शुरू होता है, और आप कार्ड एडिटर में दूसरा चुन सकते हैं।",
+  "ru": "Каждая карточка на этом языке начинается с первой подписи, а другую можно выбрать в редакторе карточки.",
+  "sw": "Kila kadi katika lugha hiyo huanza na sahihi ya kwanza, na unaweza kuchagua nyingine kwenye kihariri cha kadi."
+ },
+ "Done": {
+  "ur": "ہو گیا",
+  "pt": "Concluído",
+  "fr": "Terminé",
+  "id": "Selesai",
+  "hi": "हो गया",
+  "ru": "Готово",
+  "sw": "Tayari"
+ },
+ "Search": {
+  "ur": "تلاش",
+  "pt": "Pesquisar",
+  "fr": "Rechercher",
+  "id": "Cari",
+  "hi": "खोजें",
+  "ru": "Поиск",
+  "sw": "Tafuta"
+ },
+ "%n parts": {
+  "ur": "%n حصے",
+  "pt": "%n partes",
+  "fr": "%n parties",
+  "id": "%n bagian",
+  "hi": "%n भाग",
+  "ru": "%n частей",
+  "sw": "%n sehemu"
+ },
+ "Contents": {
+  "ur": "کتاب کے مندرجات",
+  "pt": "Conteúdo",
+  "fr": "Sommaire",
+  "id": "Isi buku",
+  "hi": "विषय-सूची",
+  "ru": "Содержание",
+  "sw": "Yaliyomo"
+ },
+ "A library of books introducing Islam": {
+  "ur": "اسلام کا تعارف کرانے والی کتابوں کی لائبریری",
+  "pt": "Uma biblioteca de livros que apresentam o Islão",
+  "fr": "Une bibliothèque de livres de présentation de l'islam",
+  "id": "Perpustakaan buku pengantar Islam",
+  "hi": "इस्लाम का परिचय देने वाली किताबों की लाइब्रेरी",
+  "ru": "Библиотека книг об исламе",
+  "sw": "Maktaba ya vitabu vinavyotambulisha Uislamu"
+ },
+ "Books introducing Islam, each one divided into titled parts. Open a part to read its full text, copy it, share it, or turn it into a shareable card.": {
+  "ur": "اسلام کا تعارف کرانے والی کتابیں، ہر کتاب عنوان والے حصوں میں تقسیم ہے۔ حصہ کھولیں، پورا متن پڑھیں، کاپی یا شیئر کریں، یا اُس سے دعوتی کارڈ بنائیں۔",
+  "pt": "Livros que apresentam o Islão, cada um dividido em partes com título. Abra uma parte para ler o texto completo, copiá-lo, partilhá-lo ou criar um cartão.",
+  "fr": "Des livres de présentation de l'islam, chacun divisé en parties titrées. Ouvrez une partie pour lire le texte entier, le copier, le partager ou en faire une carte.",
+  "id": "Buku-buku pengantar Islam, masing-masing dibagi menjadi bagian-bagian berjudul. Buka satu bagian untuk membaca teks lengkapnya, menyalinnya, membagikannya, atau membuat kartu dakwah.",
+  "hi": "इस्लाम का परिचय देने वाली किताबें, हर किताब शीर्षक वाले भागों में बँटी है। भाग खोलकर पूरा पाठ पढ़ें, उसे कॉपी करें, साझा करें, या उससे दावत का कार्ड बनाएँ।",
+  "ru": "Книги об исламе, каждая разделена на части с заголовками. Откройте часть, чтобы прочитать полный текст, скопировать его, поделиться им или сделать из него карточку.",
+  "sw": "Vitabu vinavyotambulisha Uislamu, kila kimoja kimegawanywa katika sehemu zenye vichwa. Fungua sehemu usome maandishi yote, inakili, ishiriki, au itengeneze kadi ya mawaidha."
+ },
+ "Copy": {
+  "ur": "کاپی",
+  "pt": "Copiar",
+  "fr": "Copier",
+  "id": "Salin",
+  "hi": "कॉपी",
+  "ru": "Копировать",
+  "sw": "Nakili"
+ },
+ "Parts": {
+  "ur": "حصے",
+  "pt": "Partes",
+  "fr": "Parties",
+  "id": "Bagian",
+  "hi": "भाग",
+  "ru": "Части",
+  "sw": "Sehemu"
+ },
+ "Copy language": {
+  "ur": "کاپی کی زبان",
+  "pt": "Língua da cópia",
+  "fr": "Langue de copie",
+  "id": "Bahasa salinan",
+  "hi": "कॉपी की भाषा",
+  "ru": "Язык копирования",
+  "sw": "Lugha ya kunakili"
+ },
+ "Source:": {
+  "ur": "ماخذ:",
+  "pt": "Fonte:",
+  "fr": "Source :",
+  "id": "Sumber:",
+  "hi": "स्रोत:",
+  "ru": "Источник:",
+  "sw": "Chanzo:"
+ },
+ "click here": {
+  "ur": "یہاں کلک کریں",
+  "pt": "clique aqui",
+  "fr": "cliquez ici",
+  "id": "klik di sini",
+  "hi": "यहाँ क्लिक करें",
+  "ru": "нажмите здесь",
+  "sw": "bofya hapa"
+ },
+ "Back to search": {
+  "ur": "تلاش پر واپس",
+  "pt": "Voltar à pesquisa",
+  "fr": "Retour à la recherche",
+  "id": "Kembali ke pencarian",
+  "hi": "खोज पर वापस",
+  "ru": "Назад к поиску",
+  "sw": "Rudi kwenye utafutaji"
+ },
+ "Part %n": {
+  "ur": "حصہ %n",
+  "pt": "Parte %n",
+  "fr": "Partie %n",
+  "id": "Bagian %n",
+  "hi": "भाग %n",
+  "ru": "Часть %n",
+  "sw": "Sehemu %n"
+ },
+ "Display language": {
+  "ur": "دکھانے کی زبان",
+  "pt": "Língua de exibição",
+  "fr": "Langue d'affichage",
+  "id": "Bahasa tampilan",
+  "hi": "प्रदर्शन भाषा",
+  "ru": "Язык отображения",
+  "sw": "Lugha ya kuonyesha"
+ },
+ "Copy text": {
+  "ur": "متن کاپی کریں",
+  "pt": "Copiar texto",
+  "fr": "Copier le texte",
+  "id": "Salin teks",
+  "hi": "पाठ कॉपी करें",
+  "ru": "Копировать текст",
+  "sw": "Nakili maandishi"
+ },
+ "Copy text + title": {
+  "ur": "متن اور عنوان کاپی کریں",
+  "pt": "Copiar texto + título",
+  "fr": "Copier le texte + le titre",
+  "id": "Salin teks + judul",
+  "hi": "पाठ + शीर्षक कॉपी करें",
+  "ru": "Копировать текст + заголовок",
+  "sw": "Nakili maandishi + kichwa"
+ },
+ "Share": {
+  "ur": "شیئر کریں",
+  "pt": "Partilhar",
+  "fr": "Partager",
+  "id": "Bagikan",
+  "hi": "साझा करें",
+  "ru": "Поделиться",
+  "sw": "Shiriki"
+ },
+ "Card": {
+  "ur": "کارڈ",
+  "pt": "Cartão",
+  "fr": "Carte",
+  "id": "Kartu",
+  "hi": "कार्ड",
+  "ru": "Карточка",
+  "sw": "Kadi"
+ },
+ "Card design": {
+  "ur": "کارڈ ڈیزائن",
+  "pt": "Design do cartão",
+  "fr": "Design de la carte",
+  "id": "Desain kartu",
+  "hi": "कार्ड डिज़ाइन",
+  "ru": "Дизайн карточки",
+  "sw": "Muundo wa kadi"
+ },
+ "Signature (your name or page)": {
+  "ur": "دستخط (آپ کا نام یا صفحہ)",
+  "pt": "Assinatura (o seu nome ou página)",
+  "fr": "Signature (votre nom ou page)",
+  "id": "Tanda tangan (nama atau halaman Anda)",
+  "hi": "हस्ताक्षर (आपका नाम या पेज)",
+  "ru": "Подпись (ваше имя или страница)",
+  "sw": "Sahihi (jina lako au ukurasa)"
+ },
+ "Title": {
+  "ur": "عنوان",
+  "pt": "Título",
+  "fr": "Titre",
+  "id": "Judul",
+  "hi": "शीर्षक",
+  "ru": "Заголовок",
+  "sw": "Kichwa"
+ },
+ "Text": {
+  "ur": "متن",
+  "pt": "Texto",
+  "fr": "Texte",
+  "id": "Teks",
+  "hi": "पाठ",
+  "ru": "Текст",
+  "sw": "Maandishi"
+ },
+ "Source line (optional)": {
+  "ur": "ماخذ کی سطر (اختیاری)",
+  "pt": "Linha da fonte (opcional)",
+  "fr": "Ligne de source (facultatif)",
+  "id": "Baris sumber (opsional)",
+  "hi": "स्रोत पंक्ति (वैकल्पिक)",
+  "ru": "Строка источника (необязательно)",
+  "sw": "Mstari wa chanzo (si lazima)"
+ },
+ "Title size": {
+  "ur": "عنوان کا سائز",
+  "pt": "Tamanho do título",
+  "fr": "Taille du titre",
+  "id": "Ukuran judul",
+  "hi": "शीर्षक का आकार",
+  "ru": "Размер заголовка",
+  "sw": "Ukubwa wa kichwa"
+ },
+ "Text size": {
+  "ur": "متن کا سائز",
+  "pt": "Tamanho do texto",
+  "fr": "Taille du texte",
+  "id": "Ukuran teks",
+  "hi": "पाठ का आकार",
+  "ru": "Размер текста",
+  "sw": "Ukubwa wa maandishi"
+ },
+ "Type a word: god, faith, jesus...": {
+  "ur": "ایک لفظ لکھیں: اللہ، ایمان، عیسیٰ...",
+  "pt": "Escreva uma palavra: Deus, fé, Jesus...",
+  "fr": "Écrivez un mot : Dieu, foi, Jésus...",
+  "id": "Tulis kata: Allah, iman, Isa...",
+  "hi": "कोई शब्द लिखें: अल्लाह, ईमान, ईसा...",
+  "ru": "Введите слово: Аллах, вера, Иса...",
+  "sw": "Andika neno: Mungu, imani, Isa..."
+ },
+ "Download image": {
+  "ur": "تصویر ڈاؤن لوڈ کریں",
+  "pt": "Descarregar imagem",
+  "fr": "Télécharger l'image",
+  "id": "Unduh gambar",
+  "hi": "चित्र डाउनलोड करें",
+  "ru": "Скачать изображение",
+  "sw": "Pakua picha"
+ },
+ "Share card": {
+  "ur": "کارڈ شیئر کریں",
+  "pt": "Partilhar cartão",
+  "fr": "Partager la carte",
+  "id": "Bagikan kartu",
+  "hi": "कार्ड साझा करें",
+  "ru": "Поделиться карточкой",
+  "sw": "Shiriki kadi"
+ },
+ "Reset": {
+  "ur": "ری سیٹ",
+  "pt": "Repor",
+  "fr": "Réinitialiser",
+  "id": "Atur ulang",
+  "hi": "रीसेट",
+  "ru": "Сбросить",
+  "sw": "Weka upya"
+ },
+ "Leave it empty if you do not want it": {
+  "ur": "اگر نہیں چاہیں تو خالی چھوڑ دیں",
+  "pt": "Deixe vazio se não quiser",
+  "fr": "Laissez vide si vous n'en voulez pas",
+  "id": "Biarkan kosong jika tidak ingin",
+  "hi": "अगर नहीं चाहिए तो खाली छोड़ दें",
+  "ru": "Оставьте пустым, если не нужно",
+  "sw": "Acha wazi kama hutaki"
+ },
+ "optional": {
+  "ur": "اختیاری",
+  "pt": "opcional",
+  "fr": "facultatif",
+  "id": "opsional",
+  "hi": "वैकल्पिक",
+  "ru": "необязательно",
+  "sw": "si lazima"
+ },
+ "Signature": {
+  "ur": "دستخط",
+  "pt": "Assinatura",
+  "fr": "Signature",
+  "id": "Tanda tangan",
+  "hi": "हस्ताक्षर",
+  "ru": "Подпись",
+  "sw": "Sahihi"
+ },
+ "@copied": {
+  "ur": "متن کاپی ہو گیا",
+  "pt": "Texto copiado",
+  "fr": "Texte copié",
+  "id": "Teks disalin",
+  "hi": "पाठ कॉपी हो गया",
+  "ru": "Текст скопирован",
+  "sw": "Maandishi yamenakiliwa"
+ },
+ "@copiedPart": {
+  "ur": "حصے کا متن کاپی ہو گیا",
+  "pt": "Texto da parte copiado",
+  "fr": "Texte de la partie copié",
+  "id": "Teks bagian disalin",
+  "hi": "भाग का पाठ कॉपी हो गया",
+  "ru": "Текст части скопирован",
+  "sw": "Maandishi ya sehemu yamenakiliwa"
+ },
+ "@copyFail": {
+  "ur": "کاپی نہیں ہو سکا",
+  "pt": "Não foi possível copiar",
+  "fr": "Copie impossible",
+  "id": "Gagal menyalin",
+  "hi": "कॉपी नहीं हो सका",
+  "ru": "Не удалось скопировать",
+  "sw": "Imeshindikana kunakili"
+ },
+ "@dl": {
+  "ur": "کارڈ ڈاؤن لوڈ ہو گیا",
+  "pt": "Cartão descarregado",
+  "fr": "Carte téléchargée",
+  "id": "Kartu diunduh",
+  "hi": "कार्ड डाउनलोड हो गया",
+  "ru": "Карточка скачана",
+  "sw": "Kadi imepakuliwa"
+ },
+ "@imgFail": {
+  "ur": "تصویر نہیں بن سکی",
+  "pt": "Não foi possível criar a imagem",
+  "fr": "Impossible de créer l'image",
+  "id": "Gagal membuat gambar",
+  "hi": "चित्र नहीं बन सका",
+  "ru": "Не удалось создать изображение",
+  "sw": "Imeshindikana kutengeneza picha"
+ },
+ "@reset": {
+  "ur": "اصل ڈیزائن پر واپس",
+  "pt": "Voltou ao design original",
+  "fr": "Retour au design d'origine",
+  "id": "Kembali ke desain awal",
+  "hi": "मूल डिज़ाइन पर वापस",
+  "ru": "Возвращено к исходному дизайну",
+  "sw": "Tumerudi kwenye muundo wa awali"
+ },
+ "@offline": {
+  "ur": "سائٹ آپ کے آلے میں محفوظ ہے اور انٹرنیٹ کے بغیر چلتی ہے۔",
+  "pt": "O site está guardado no seu dispositivo e funciona sem internet.",
+  "fr": "Le site est enregistré sur votre appareil et fonctionne hors ligne.",
+  "id": "Situs tersimpan di perangkat Anda dan berfungsi tanpa internet.",
+  "hi": "साइट आपके डिवाइस में सुरक्षित है और बिना इंटरनेट के चलती है।",
+  "ru": "Сайт сохранён на вашем устройстве и работает без интернета.",
+  "sw": "Tovuti imehifadhiwa kwenye kifaa chako na hufanya kazi bila intaneti."
+ },
+ "@copiedResults": {
+  "ur": "تلاش کے نتائج کاپی ہو گئے",
+  "pt": "Resultados da pesquisa copiados",
+  "fr": "Résultats de recherche copiés",
+  "id": "Hasil pencarian disalin",
+  "hi": "खोज परिणाम कॉपी हो गए",
+  "ru": "Результаты поиска скопированы",
+  "sw": "Matokeo ya utafutaji yamenakiliwa"
+ },
+ "@results": {
+  "ur": "%n نتیجہ",
+  "pt": "%n resultados",
+  "fr": "%n résultats",
+  "id": "%n hasil",
+  "hi": "%n परिणाम",
+  "ru": "%n результатов",
+  "sw": "%n matokeo"
+ },
+ "@empty": {
+  "ur": "کوئی نتیجہ نہیں۔ دوسرا لفظ آزمائیں۔",
+  "pt": "Sem resultados. Tente outra palavra.",
+  "fr": "Aucun résultat. Essayez un autre mot.",
+  "id": "Tidak ada hasil. Coba kata lain.",
+  "hi": "कोई परिणाम नहीं। दूसरा शब्द आज़माएँ।",
+  "ru": "Ничего не найдено. Попробуйте другое слово.",
+  "sw": "Hakuna matokeo. Jaribu neno lingine."
+ },
+ "@hint": {
+  "ur": "ہر کتاب، ہر حصہ، ہر زبان میں تلاش۔",
+  "pt": "Pesquisa em todos os livros, todas as partes, em todas as línguas.",
+  "fr": "Recherche dans tous les livres, toutes les parties, dans toutes les langues.",
+  "id": "Mencari di semua buku, semua bagian, dalam semua bahasa.",
+  "hi": "हर किताब, हर भाग, हर भाषा में खोज।",
+  "ru": "Поиск по всем книгам и всем частям на всех языках.",
+  "sw": "Hutafuta kila kitabu, kila sehemu, katika kila lugha."
+ },
+ "@pickTitle": {
+  "ur": "اپنی پسند کی زبان منتخب کریں",
+  "pt": "Escolha a sua língua preferida",
+  "fr": "Choisissez votre langue préférée",
+  "id": "Pilih bahasa yang Anda sukai",
+  "hi": "अपनी पसंदीदा भाषा चुनें",
+  "ru": "Выберите предпочитаемый язык",
+  "sw": "Chagua lugha unayopendelea"
+ },
+ "Paper": {
+  "ur": "کاغذی",
+  "pt": "Papel",
+  "fr": "Papier",
+  "id": "Kertas",
+  "hi": "काग़ज़",
+  "ru": "Бумага",
+  "sw": "Karatasi"
+ },
+ "White": {
+  "ur": "سفید",
+  "pt": "Branco",
+  "fr": "Blanc",
+  "id": "Putih",
+  "hi": "सफ़ेद",
+  "ru": "Белый",
+  "sw": "Nyeupe"
+ },
+ "Cream": {
+  "ur": "کریمی",
+  "pt": "Creme",
+  "fr": "Crème",
+  "id": "Krem",
+  "hi": "क्रीम",
+  "ru": "Кремовый",
+  "sw": "Krimu"
+ },
+ "Sand": {
+  "ur": "رملی",
+  "pt": "Areia",
+  "fr": "Sable",
+  "id": "Pasir",
+  "hi": "रेतीला",
+  "ru": "Песочный",
+  "sw": "Mchanga"
+ },
+ "Gold": {
+  "ur": "سنہری",
+  "pt": "Dourado",
+  "fr": "Doré",
+  "id": "Emas",
+  "hi": "सुनहरा",
+  "ru": "Золотой",
+  "sw": "Dhahabu"
+ },
+ "Mint": {
+  "ur": "پودینہ",
+  "pt": "Menta",
+  "fr": "Menthe",
+  "id": "Mint",
+  "hi": "पुदीना",
+  "ru": "Мятный",
+  "sw": "Mnanaa"
+ },
+ "Rose": {
+  "ur": "گلابی",
+  "pt": "Rosa",
+  "fr": "Rose",
+  "id": "Merah muda",
+  "hi": "गुलाबी",
+  "ru": "Розовый",
+  "sw": "Waridi"
+ },
+ "Sky": {
+  "ur": "آسمانی",
+  "pt": "Azul-céu",
+  "fr": "Bleu ciel",
+  "id": "Biru langit",
+  "hi": "आसमानी",
+  "ru": "Небесный",
+  "sw": "Anga"
+ },
+ "Navy": {
+  "ur": "گہرا نیلا",
+  "pt": "Azul-escuro",
+  "fr": "Bleu marine",
+  "id": "Biru tua",
+  "hi": "गहरा नीला",
+  "ru": "Тёмно-синий",
+  "sw": "Bluu kati"
+ },
+ "Green": {
+  "ur": "سبز",
+  "pt": "Verde",
+  "fr": "Vert",
+  "id": "Hijau",
+  "hi": "हरा",
+  "ru": "Зелёный",
+  "sw": "Kijani"
+ },
+ "Ink": {
+  "ur": "سیاہی",
+  "pt": "Tinta",
+  "fr": "Encre",
+  "id": "Tinta",
+  "hi": "स्याही",
+  "ru": "Чернильный",
+  "sw": "Wino"
+ },
+ "Plum": {
+  "ur": "بیرج",
+  "pt": "Ameixa",
+  "fr": "Prune",
+  "id": "Plum",
+  "hi": "बैंगनी",
+  "ru": "Сливовый",
+  "sw": "Zambarau"
+ },
+ "Corners": {
+  "ur": "کونے",
+  "pt": "Cantos",
+  "fr": "Coins",
+  "id": "Sudut",
+  "hi": "कोने",
+  "ru": "Уголки",
+  "sw": "Pembe"
+ },
+ "Double frame": {
+  "ur": "دوہرا فریم",
+  "pt": "Moldura dupla",
+  "fr": "Double cadre",
+  "id": "Bingkai ganda",
+  "hi": "दोहरा फ़्रेम",
+  "ru": "Двойная рамка",
+  "sw": "Fremu mbili"
+ },
+ "Arabesque": {
+  "ur": "عربی نقش",
+  "pt": "Arabesco",
+  "fr": "Arabesque",
+  "id": "Arabesque",
+  "hi": "अरबेस्क",
+  "ru": "Арабеска",
+  "sw": "Arabeski"
+ },
+ "Stars": {
+  "ur": "ستارے",
+  "pt": "Estrelas",
+  "fr": "Étoiles",
+  "id": "Bintang",
+  "hi": "सितारे",
+  "ru": "Звёзды",
+  "sw": "Nyota"
+ },
+ "Bars": {
+  "ur": "پٹیاں",
+  "pt": "Barras",
+  "fr": "Barres",
+  "id": "Garis",
+  "hi": "पट्टियाँ",
+  "ru": "Полосы",
+  "sw": "Mistari"
+ },
+ "Arcs": {
+  "ur": "محرابیں",
+  "pt": "Arcos",
+  "fr": "Arcs",
+  "id": "Lengkungan",
+  "hi": "मेहराबें",
+  "ru": "Дуги",
+  "sw": "Matao"
+ },
+ "Khatam": {
+  "ur": "خاتم",
+  "pt": "Khatam",
+  "fr": "Khatam",
+  "id": "Khatam",
+  "hi": "खातम",
+  "ru": "Хатам",
+  "sw": "Khatam"
+ },
+ "Dots": {
+  "ur": "نقطے",
+  "pt": "Pontos",
+  "fr": "Points",
+  "id": "Titik",
+  "hi": "बिंदु",
+  "ru": "Точки",
+  "sw": "Nukta"
+ },
+ "None": {
+  "ur": "بدون",
+  "pt": "Nenhum",
+  "fr": "Aucun",
+  "id": "Tanpa",
+  "hi": "कोई नहीं",
+  "ru": "Нет",
+  "sw": "Hakuna"
+ },
+ "Diamond": {
+  "ur": "معین",
+  "pt": "Losango",
+  "fr": "Losange",
+  "id": "Belah ketupat",
+  "hi": "समचतुर्भुज",
+  "ru": "Ромб",
+  "sw": "Almasi"
+ },
+ "Line": {
+  "ur": "لکیر",
+  "pt": "Linha",
+  "fr": "Ligne",
+  "id": "Garis",
+  "hi": "रेखा",
+  "ru": "Линия",
+  "sw": "Mstari"
+ },
+ "Star": {
+  "ur": "ستارہ",
+  "pt": "Estrela",
+  "fr": "Étoile",
+  "id": "Bintang",
+  "hi": "सितारा",
+  "ru": "Звезда",
+  "sw": "Nyota"
+ },
+ "Wave": {
+  "ur": "لہر",
+  "pt": "Onda",
+  "fr": "Vague",
+  "id": "Gelombang",
+  "hi": "लहर",
+  "ru": "Волна",
+  "sw": "Wimbi"
+ },
+ "Right": {
+  "ur": "دائیں",
+  "pt": "Direita",
+  "fr": "Droite",
+  "id": "Kanan",
+  "hi": "दाएँ",
+  "ru": "Справа",
+  "sw": "Kulia"
+ },
+ "Center": {
+  "ur": "درمیان",
+  "pt": "Centro",
+  "fr": "Centre",
+  "id": "Tengah",
+  "hi": "मध्य",
+  "ru": "По центру",
+  "sw": "Katikati"
+ },
+ "Left": {
+  "ur": "بائیں",
+  "pt": "Esquerda",
+  "fr": "Gauche",
+  "id": "Kiri",
+  "hi": "बाएँ",
+  "ru": "Слева",
+  "sw": "Kushoto"
+ }
+}
