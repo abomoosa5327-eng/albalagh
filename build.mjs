@@ -394,10 +394,12 @@ ${inner}
 
   const ar = loc(book, 'ar');
   const src = ar.source || {};
-  const SRC_LABEL = { ar: ['المصدر:', 'اضغط هنا'], en: ['Source:', 'click here'], es: ['Fuente:', 'haga clic aquí'] };
+  const SRC_LABEL = { ar: ['المصدر:', 'اضغط هنا'], en: ['Source:', 'click here'], es: ['Fuente:', 'haga clic aquí'],
+    ur: ['ماخذ:', 'یہاں کلک کریں'], fa: ['منبع:', 'اینجا کلیک کریں'], ps: ['سرچینه:', 'دلته کلیک وکړئ'] };
   const srcByLang = contentLangs(book).map((l) => {
     const s = loc(book, l).source || {};
-    return `<span class="loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${SRC_LABEL[l][0]} <a href="${esc(s.url || '')}" target="_blank" rel="noopener">${SRC_LABEL[l][1]}</a></span>`;
+    const SL = SRC_LABEL[l] || SRC_LABEL.en;
+    return `<span class="loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${SL[0]} <a href="${esc(s.url || '')}" target="_blank" rel="noopener">${SL[1]}</a></span>`;
   }).join('');
 
   const body = `${header()}

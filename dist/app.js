@@ -23,7 +23,7 @@
   function loadCopyLang() {
     var v = null;
     try { v = localStorage.getItem(COPY_KEY); } catch (e) {}
-    return LANGS.indexOf(v) >= 0 ? v : null;
+    return (v && /^[a-z]{2,3}$/.test(v)) ? v : null;
   }
   function saveCopyLang(l) {
     try { localStorage.setItem(COPY_KEY, l); } catch (e) {}
@@ -72,7 +72,9 @@
 
   var partLang = 'ar';
   function setPartLang(l) {
-    if (LANGS.indexOf(l) < 0) l = 'ar';
+    var sel = document.getElementById('partLangSel');
+    var avail = sel ? Array.prototype.map.call(sel.options, function (o) { return o.value; }) : LANGS;
+    if (avail.indexOf(l) < 0) l = 'ar';
     partLang = l;
     $$('.ploc').forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== l; });
     var sel = $('#partLangSel');
