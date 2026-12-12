@@ -13,7 +13,7 @@ const SITE = {
   base: process.env.SITE_URL || ''
 };
 
-const LANGS = ['ar', 'en', 'es'];
+let LANGS = ['ar', 'en', 'es'];
 const LANG_LABEL = {
   ar: 'عربي', en: 'English', es: 'Español', pt: 'Português', fr: 'Français', ur: 'اردو',
   id: 'Bahasa Indonesia', tr: 'Türkçe', hi: 'हिन्दी', ru: 'Русский', sw: 'Kiswahili',
@@ -32,9 +32,20 @@ const esc = (s) => String(s)
 
 /* نص بثلاث لغات: العربي ظاهر افتراضيًا، والباقي مخفي لحد ما JS يبدّله */
 function T(ar, en, es, tag = 'span') {
-  const parts = [['ar', ar], ['en', en], ['es', es]].map(([l, v], i) =>
-    `<${tag} class="loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''}>${v}</${tag}>`);
-  return parts.join('');
+  const V = { ar, en, es };
+  return LANGS.map((l, i) =>
+    `<${tag} class="loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''}>${V[l] || en}</${tag}>`).join('');
+}
+
+/* عنوان محتوى بكل لغات الكتاب: span لكل لغة موجودة، والعربي ظاهر افتراضيًا */
+function TL(book, fn, extraCls = '') {
+  const have = contentLangs(book);
+  const fb = have.indexOf('en') >= 0 ? 'en' : have[0];
+  return LANGS.map((l, i) => {
+    const src = have.indexOf(l) >= 0 ? l : fb;
+    const v = fn(src);
+    return `<span class="loc${extraCls ? ' ' + extraCls : ''}" data-lang="${l}" dir="${LANG_DIR[src]}"${i ? ' hidden' : ''}>${esc(v == null ? '' : v)}</span>`;
+  }).join('');
 }
 
 function blocksOf(part) {
@@ -57,7 +68,7 @@ const ICON = `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
 
 function head({ titles, description, canonical, bodyClass = '', attrs = '' }) {
   return `<!doctype html>
-<html lang="ar" dir="rtl" data-lang="ar" data-title-ar="${esc(titles.ar)}" data-title-en="${esc(titles.en)}" data-title-es="${esc(titles.es)}">
+<html lang="ar" dir="rtl" data-lang="ar"${LANGS.map((l) => ` data-title-${l}="${esc(titles[l] || titles.en || titles.ar)}"`).join('')}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -79,7 +90,8 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
 }
 
 function header(active = '') {
-  const opts = LANGS.map((l) => `<option value="${l}">${LANG_LABEL[l]}</option>`).join('');
+  const HDR_LABEL = { id: 'Indonesia' };
+  const opts = LANGS.map((l) => `<option value="${l}">${HDR_LABEL[l] || LANG_LABEL[l]}</option>`).join('');
   return `<header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="${SITE.name}">
     ${ICON}
@@ -109,7 +121,7 @@ function cover(book, cls = '') {
   const inner = first.cover
     ? `<img src="${esc(first.cover)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`
     : `<div class="cover-in">
-      <h4>${T(esc(bookTitle(book, 'ar')), esc(bookTitle(book, 'en')), esc(bookTitle(book, 'es')))}</h4>
+      <h4>${TL(book, (l) => bookTitle(book, l))}</h4>
       <span class="cover-rule"></span>
     </div>`;
   return `<div class="cover ${cls}">${inner}</div>`;
@@ -226,8 +238,13 @@ function tocList(book, lang) {
 }
 
 function langPicker() {
-  const names = { ar: 'العربية', en: 'English', es: 'Español' };
-  const btns = LANGS.map((l) => `<button type="button" class="pickbtn" data-pick-lang="${l}" dir="${LANG_DIR[l]}">${names[l]}</button>`).join('');
+  const names = { ar: 'العربية', en: 'English', es: 'Español', ur: 'اردو', pt: 'Português', fr: 'Français',
+    id: 'Bahasa Indonesia', tr: 'Türkçe', hi: 'हिन्दी', ru: 'Русский', sw: 'Kiswahili', de: 'Deutsch',
+    bn: 'বাংলা', fa: 'فارسی', zh: '中文', ja: '日本語', ml: 'മലയാളം', ta: 'தமிழ்', so: 'Soomaali',
+    am: 'አማርኛ', ha: 'Hausa', yo: 'Yorùbá', ps: 'پښتو', ku: 'Kurdî', az: 'Azərbaycanca', uz: 'Oʻzbekcha',
+    kk: 'Қазақша', bs: 'Bosanski', sq: 'Shqip', nl: 'Nederlands', it: 'Italiano', th: 'ไทย', vi: 'Tiếng Việt',
+    fil: 'Filipino', ms: 'Bahasa Melayu', ne: 'नेपाली', si: 'සිංහල', ka: 'ქართული', hy: 'Հայերեն', tg: 'Тоҷикӣ' };
+  const btns = LANGS.map((l) => `<button type="button" class="pickbtn" data-pick-lang="${l}" dir="${LANG_DIR[l]}">${names[l] || LANG_LABEL[l] || l}</button>`).join('');
   return `<div class="sheet" id="langPick" role="dialog" aria-modal="true">
   <div class="pickbox">
     <div class="picktitle" id="pickTitle">اختر اللغة التي تفضلها</div>
@@ -259,7 +276,7 @@ function homePage(books) {
     return `<a class="book-card" href="${bookUrl(b)}">
       ${cover(b)}
       <div class="book-info">
-        <h3>${T(esc(bookTitle(b, 'ar')), esc(bookTitle(b, 'en')), esc(bookTitle(b, 'es')))}</h3>
+        <h3>${TL(b, (l) => bookTitle(b, l))}</h3>
         <div class="meta"><span class="chip">${T(`${n} أجزاء`, `${n} parts`, `${n} partes`)}</span></div>
       </div>
       <div class="toc-wrap">
@@ -310,11 +327,7 @@ function bookPage(book) {
   const rows = ar.parts.map((p, i) => `<li class="part-row">
     <a class="part-item" href="${partUrl(book, i)}">
       <span class="pnum">${i + 1}</span>
-      <h3>${T(
-        esc(loc(book, 'ar').parts[i].title),
-        esc(loc(book, 'en').parts[i].title),
-        esc(loc(book, 'es').parts[i].title)
-      )}</h3>
+      <h3>${TL(book, (l) => loc(book, l).parts[i].title)}</h3>
       <span class="chev" aria-hidden="true">‹</span>
     </a>
     <button class="copy-mini" type="button" data-copy-part="${i + 1}">${T('نسخ', 'Copy', 'Copiar')}</button>
@@ -324,11 +337,11 @@ function bookPage(book) {
 
   const body = `${header()}
 <main><div class="wrap">
-  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><span>${T(esc(bookTitle(book, 'ar')), esc(bookTitle(book, 'en')), esc(bookTitle(book, 'es')))}</span></nav>
+  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><span>${TL(book, (l) => bookTitle(book, l))}</span></nav>
   <div class="book-head">
     ${cover(book, 'lg')}
     <div>
-      <h1>${T(esc(bookTitle(book, 'ar')), esc(bookTitle(book, 'en')), esc(bookTitle(book, 'es')))}</h1>
+      <h1>${TL(book, (l) => bookTitle(book, l))}</h1>
       <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
         <span class="chip">${T(`${ar.parts.length} أجزاء`, `${ar.parts.length} parts`, `${ar.parts.length} partes`)}</span>
       </div>
@@ -354,11 +367,7 @@ ${langPicker()}
 </body></html>`;
 
   return head({
-    titles: {
-      ar: `${bookTitle(book, 'ar')} — ${SITE.name}`,
-      en: `${bookTitle(book, 'en')} — ${SITE.name}`,
-      es: `${bookTitle(book, 'es')} — ${SITE.name}`
-    },
+    titles: Object.fromEntries(contentLangs(book).map((l) => [l, `${bookTitle(book, l)} — ${SITE.name}`])),
     description: ar.description || ar.title,
     canonical: SITE.base + bookUrl(book)
   }) + body;
@@ -405,16 +414,12 @@ ${inner}
   const body = `${header()}
 <main><div class="wrap">
   ${'<a class="backsearch" id="backSearch" href="/" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>'}${T('رجوع للبحث', 'Back to search', 'Volver a la búsqueda')}</a>
-  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><a href="${bookUrl(book)}">${T(esc(bookTitle(book, 'ar')), esc(bookTitle(book, 'en')), esc(bookTitle(book, 'es')))}</a><span>/</span><span>${T(`الجزء ${index + 1}`, `Part ${index + 1}`, `Parte ${index + 1}`)}</span></nav>
+  <nav class="crumbs"><a href="/">${T('الكتب', 'Books', 'Libros')}</a><span>/</span><a href="${bookUrl(book)}">${TL(book, (l) => bookTitle(book, l))}</a><span>/</span><span>${T(`الجزء ${index + 1}`, `Part ${index + 1}`, `Parte ${index + 1}`)}</span></nav>
 
   <article class="reader">
     <div class="part-head">
       <span class="pnum">${index + 1}</span>
-      <h1>${T(
-        esc(loc(book, 'ar').parts[index].title),
-        esc(loc(book, 'en').parts[index].title),
-        esc(loc(book, 'es').parts[index].title)
-      ).replace(/class="loc"/g, 'class="loc ploc"')}</h1>
+      <h1>${TL(book, (l) => loc(book, l).parts[index].title, 'ploc')}</h1>
     </div>
     <div class="partlang partlang-2">
       <label for="partLangSel">${T('لغة العرض', 'Display language', 'Idioma de visualización')}
@@ -499,11 +504,8 @@ ${langPicker()}
 </body></html>`;
 
   return head({
-    titles: {
-      ar: `${loc(book, 'ar').parts[index].title} — ${bookTitle(book, 'ar')} — ${SITE.name}`,
-      en: `${loc(book, 'en').parts[index].title} — ${bookTitle(book, 'en')} — ${SITE.name}`,
-      es: `${loc(book, 'es').parts[index].title} — ${bookTitle(book, 'es')} — ${SITE.name}`
-    },
+    titles: Object.fromEntries(contentLangs(book).map((l) =>
+      [l, `${loc(book, l).parts[index].title} — ${bookTitle(book, l)} — ${SITE.name}`])),
     description: partText(loc(book, 'ar').parts[index]).slice(0, 180),
     canonical: SITE.base + partUrl(book, index),
     bodyClass: 'part',
@@ -557,6 +559,9 @@ const files = fs.readdirSync(BOOKS).filter((f) => f.endsWith('.json'));
 const books = files.map((f) => JSON.parse(fs.readFileSync(path.join(BOOKS, f), 'utf8')))
   .sort((a, b) => (a.order || 0) - (b.order || 0));
 
+/* لغات الموقع = كل لغات الكتب، والعربي والإنجليزي والإسباني الأول */
+LANGS = ['ar', 'en', 'es', ...new Set(books.flatMap((b) => contentLangs(b)))].filter((l, i, a) => a.indexOf(l) === i);
+
 /* الرموز العربية (ﷺ / ﷻ) مش موجودة في الخطوط اللاتينية — بتتحول لنص مفهوم في اللغات اللاتينية */
 const PBUH = {
   en: '(peace be upon him)', es: '(que la paz sea con él)', pt: '(que a paz esteja com ele)',
@@ -599,7 +604,7 @@ for (const book of books) {
 
 const searchIndex = [];
 for (const book of books) {
-  for (const lang of LANGS) {
+  for (const lang of contentLangs(book)) {
     const L = loc(book, lang);
     L.parts.forEach((p, i) => {
       searchIndex.push({

@@ -17,8 +17,16 @@
     toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 2200);
   }
 
-  var LANGS = ['ar', 'en', 'es'];
-  var LANG_DIR = { ar: 'rtl', en: 'ltr', es: 'ltr' };
+  var RTL_EARLY = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
+  function langDir(l) { return RTL_EARLY.indexOf(l) >= 0 ? 'rtl' : 'ltr'; }
+  /* اللغات بتتقرأ من قائمة اللغة في الهيدر (بتتبني من لغات الكتب) */
+  var LANGS = (function () {
+    var sel = document.getElementById('langSel');
+    if (sel && sel.options && sel.options.length) return Array.prototype.map.call(sel.options, function (o) { return o.value; });
+    return ['ar', 'en', 'es'];
+  })();
+  var LANG_DIR = {};
+  LANGS.forEach(function (l) { LANG_DIR[l] = langDir(l); });
   var COPY_KEY = 'albalagh.copylang';
   function loadCopyLang() {
     var v = null;
@@ -1255,7 +1263,8 @@
           var sn = snippetFor(e, qn);
           if (!sn && !inTitle) continue;
           if (!sn) sn = escHtml(e._raw.slice(0, 200)) + ' …';
-          out.push({ e: e, sn: sn, sc: inTitle ? 0 : 1 });
+          var same = e.l === currentLang() ? 0 : 2;
+          out.push({ e: e, sn: sn, sc: same + (inTitle ? 0 : 1) });
         }
         out.sort(function (x, y) { return x.sc - y.sc; });
         qMeta.textContent = out.length ? resultsLabel(out.length) : emptyLabel();
