@@ -689,7 +689,9 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
 /* ---------- الأوردو (نستعليق) ---------- */
 [data-lang="ur"], :lang(ur) { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', var(--f-ui), serif; }
 .reader [data-lang="ur"] p, .reader [data-lang="ur"] h3, .ploc[data-lang="ur"] { line-height: 2.35; font-size: 1.06em; }
-.parts [data-lang="ur"] h3, .toc [data-lang="ur"] { line-height: 2.1; }
+.parts [data-lang="ur"] h3, .toc[data-lang="ur"] { line-height: 2.1; }
+.toc[data-lang="ur"] li { line-height: 2.05; padding-bottom: 2px; }
+.toc[data-lang="ur"] li::marker { font-family: var(--f-ui); }
 
 @media (max-width:350px){
   .brand small{display:none}
