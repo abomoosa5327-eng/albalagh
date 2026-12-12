@@ -129,7 +129,7 @@ const CARD_FONTS = [
   ['Harmattan', 'هرمتان'], ['Baloo Bhaijaan 2', 'بالو'], ['Scheherazade New', 'شهرزاد'],
   ['Lateef', 'لطيف'], ['Markazi Text', 'مركزي'], ['Alexandria', 'إسكندرية'], ['IBM Plex Sans Arabic', 'IBM بلكس'],
   ['Noto Kufi Arabic', 'كوفي'], ['Readex Pro', 'ريدكس'], ['Kufam', 'كوفام'], ['Changa', 'تشانغا'],
-  ['Mada', 'مدى'], ['Gulzar', 'گلزار']
+  ['Mada', 'مدى'], ['Gulzar', 'گلزار'], ['Noto Nastaliq Urdu', 'نستعليق أوردو']
 ];
 const CARD_FONTS_LATIN = [
   ['Playfair Display', 'Playfair Display'], ['Cormorant Garamond', 'Cormorant Garamond'], ['Cinzel', 'Cinzel'],
@@ -371,7 +371,7 @@ function partPage(book, index) {
     const inner = blocksOf(part).map((b) => b.type === 'heading'
       ? `<h3>${esc(b.text)}</h3>`
       : `<p>${esc(b.text)}</p>`).join('\n');
-    return `<div class="body ploc" data-lang="${l}" dir="${LANG_DIR[l]}"${l === 'ar' ? '' : ' hidden'}>
+    return `<div class="body ploc" data-lang="${l}" lang="${l}" dir="${LANG_DIR[l]}"${l === 'ar' ? '' : ' hidden'}>
 ${inner}
     </div>`;
   }).join('\n');

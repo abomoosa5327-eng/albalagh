@@ -405,3 +405,8 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
   color:var(--head);font-family:var(--f-ui);font-weight:700;font-size:17px;cursor:pointer}
 .pickbtn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .pickbtn:active{transform:translateY(1px)}
+
+/* ---------- الأوردو (نستعليق) ---------- */
+[data-lang="ur"], :lang(ur) { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', var(--f-ui), serif; }
+.reader [data-lang="ur"] p, .reader [data-lang="ur"] h3, .ploc[data-lang="ur"] { line-height: 2.35; font-size: 1.06em; }
+.parts [data-lang="ur"] h3, .toc [data-lang="ur"] { line-height: 2.1; }

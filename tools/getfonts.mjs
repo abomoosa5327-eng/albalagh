@@ -24,7 +24,8 @@ const FONTS = [
   ['Kufam', [400, 700]],
   ['Changa', [400, 700]],
   ['Mada', [400, 700]],
-  ['Gulzar', [400]]
+  ['Gulzar', [400]],
+  ['Noto Nastaliq Urdu', [400, 700]]
 ];
 
 const OUT = path.join(process.cwd(), 'src', 'fonts');

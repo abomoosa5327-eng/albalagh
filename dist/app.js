@@ -168,6 +168,7 @@
     'Changa': { t: 700, b: 400 },
     'Mada': { t: 700, b: 400 },
     'Gulzar': { t: 400, b: 400 },
+    'Noto Nastaliq Urdu': { t: 700, b: 400 },
     'Bodoni Moda': { t: 700, b: 400 },
     'DM Serif Display': { t: 400, b: 400 },
     'Fraunces': { t: 700, b: 400 },
@@ -179,12 +180,15 @@
     'Sora': { t: 700, b: 400 },
     'Barlow': { t: 700, b: 400 }
   };
+  var RTL_LANGS = ['ar', 'ur', 'fa', 'ps', 'ug'];
   var LATIN_FONTS = ['Playfair Display', 'Cormorant Garamond', 'Cinzel', 'EB Garamond', 'Lora', 'Merriweather',
     'Source Serif 4', 'Libre Baskerville', 'Crimson Pro', 'Spectral', 'Inter', 'Manrope', 'Nunito Sans', 'Montserrat', 'Poppins',
     'Bodoni Moda', 'DM Serif Display', 'Fraunces', 'Libre Caslon Text', 'Cardo', 'Alegreya', 'Josefin Sans', 'Outfit', 'Sora', 'Barlow'];
   function isLatinFont(f) { return LATIN_FONTS.indexOf(f) >= 0; }
   function scriptOf(lang) { return lang === 'ar' ? 'ar' : 'latin'; }
   function defaultFonts(lang) {
+    if (lang === 'ur') return { titleFont: 'Noto Nastaliq Urdu', bodyFont: 'Noto Nastaliq Urdu' };
+    if (RTL_LANGS.indexOf(lang) >= 0) return { titleFont: 'Amiri', bodyFont: 'Noto Naskh Arabic' };
     return lang === 'ar'
       ? { titleFont: 'Lalezar', bodyFont: 'Tajawal' }
       : { titleFont: 'Playfair Display', bodyFont: 'Lora' };
