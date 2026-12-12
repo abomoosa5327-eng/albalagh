@@ -294,7 +294,9 @@
   "id": "Salin teks",
   "hi": "पाठ कॉपी करें",
   "ru": "Копировать текст",
-  "sw": "Nakili maandishi"
+  "sw": "Nakili maandishi",
+  "ar": "نسخ النص",
+  "en": "Copy text"
  },
  "Copy text + title": {
   "ur": "متن اور عنوان کاپی کریں",
@@ -303,7 +305,9 @@
   "id": "Salin teks + judul",
   "hi": "पाठ + शीर्षक कॉपी करें",
   "ru": "Копировать текст + заголовок",
-  "sw": "Nakili maandishi + kichwa"
+  "sw": "Nakili maandishi + kichwa",
+  "ar": "نسخ النص + العنوان",
+  "en": "Copy text + title"
  },
  "Share": {
   "ur": "شیئر کریں",
@@ -456,7 +460,10 @@
   "id": "Teks disalin",
   "hi": "पाठ कॉपी हो गया",
   "ru": "Текст скопирован",
-  "sw": "Maandishi yamenakiliwa"
+  "sw": "Maandishi yamenakiliwa",
+  "ar": "تم نسخ النص",
+  "en": "Text copied",
+  "es": "Texto copiado"
  },
  "@copiedPart": {
   "ur": "حصے کا متن کاپی ہو گیا",
@@ -465,7 +472,10 @@
   "id": "Teks bagian disalin",
   "hi": "भाग का पाठ कॉपी हो गया",
   "ru": "Текст части скопирован",
-  "sw": "Maandishi ya sehemu yamenakiliwa"
+  "sw": "Maandishi ya sehemu yamenakiliwa",
+  "ar": "تم نسخ نص الجزء",
+  "en": "Part text copied",
+  "es": "Texto de la parte copiado"
  },
  "@copyFail": {
   "ur": "کاپی نہیں ہو سکا",
@@ -474,7 +484,10 @@
   "id": "Gagal menyalin",
   "hi": "कॉपी नहीं हो सका",
   "ru": "Не удалось скопировать",
-  "sw": "Imeshindikana kunakili"
+  "sw": "Imeshindikana kunakili",
+  "ar": "تعذّر النسخ",
+  "en": "Could not copy",
+  "es": "No se pudo copiar"
  },
  "@dl": {
   "ur": "کارڈ ڈاؤن لوڈ ہو گیا",
@@ -483,7 +496,10 @@
   "id": "Kartu diunduh",
   "hi": "कार्ड डाउनलोड हो गया",
   "ru": "Карточка скачана",
-  "sw": "Kadi imepakuliwa"
+  "sw": "Kadi imepakuliwa",
+  "ar": "تم تحميل البطاقة",
+  "en": "Card downloaded",
+  "es": "Tarjeta descargada"
  },
  "@imgFail": {
   "ur": "تصویر نہیں بن سکی",
@@ -492,7 +508,10 @@
   "id": "Gagal membuat gambar",
   "hi": "चित्र नहीं बन सका",
   "ru": "Не удалось создать изображение",
-  "sw": "Imeshindikana kutengeneza picha"
+  "sw": "Imeshindikana kutengeneza picha",
+  "ar": "تعذّر إنشاء الصورة",
+  "en": "Could not create the image",
+  "es": "No se pudo crear la imagen"
  },
  "@reset": {
   "ur": "اصل ڈیزائن پر واپس",
@@ -501,7 +520,10 @@
   "id": "Kembali ke desain awal",
   "hi": "मूल डिज़ाइन पर वापस",
   "ru": "Возвращено к исходному дизайну",
-  "sw": "Tumerudi kwenye muundo wa awali"
+  "sw": "Tumerudi kwenye muundo wa awali",
+  "ar": "رجعنا للتصميم الأصلي",
+  "en": "Back to the default design",
+  "es": "Vuelto al diseño original"
  },
  "@offline": {
   "ur": "سائٹ آپ کے آلے میں محفوظ ہے اور انٹرنیٹ کے بغیر چلتی ہے۔",
@@ -510,7 +532,10 @@
   "id": "Situs tersimpan di perangkat Anda dan berfungsi tanpa internet.",
   "hi": "साइट आपके डिवाइस में सुरक्षित है और बिना इंटरनेट के चलती है।",
   "ru": "Сайт сохранён на вашем устройстве и работает без интернета.",
-  "sw": "Tovuti imehifadhiwa kwenye kifaa chako na hufanya kazi bila intaneti."
+  "sw": "Tovuti imehifadhiwa kwenye kifaa chako na hufanya kazi bila intaneti.",
+  "ar": "الموقع متحفظ على جهازك ويعمل بدون إنترنت.",
+  "en": "The site is saved on your device and works offline.",
+  "es": "El sitio está guardado en tu dispositivo y funciona sin conexión."
  },
  "@copiedResults": {
   "ur": "تلاش کے نتائج کاپی ہو گئے",
@@ -519,7 +544,10 @@
   "id": "Hasil pencarian disalin",
   "hi": "खोज परिणाम कॉपी हो गए",
   "ru": "Результаты поиска скопированы",
-  "sw": "Matokeo ya utafutaji yamenakiliwa"
+  "sw": "Matokeo ya utafutaji yamenakiliwa",
+  "ar": "تم نسخ نتائج البحث",
+  "en": "Search results copied",
+  "es": "Resultados copiados"
  },
  "@results": {
   "ur": "%n نتیجہ",
@@ -528,7 +556,10 @@
   "id": "%n hasil",
   "hi": "%n परिणाम",
   "ru": "%n результатов",
-  "sw": "%n matokeo"
+  "sw": "%n matokeo",
+  "ar": "%n نتيجة",
+  "en": "%n results",
+  "es": "%n resultados"
  },
  "@empty": {
   "ur": "کوئی نتیجہ نہیں۔ دوسرا لفظ آزمائیں۔",
@@ -537,7 +568,10 @@
   "id": "Tidak ada hasil. Coba kata lain.",
   "hi": "कोई परिणाम नहीं। दूसरा शब्द आज़माएँ।",
   "ru": "Ничего не найдено. Попробуйте другое слово.",
-  "sw": "Hakuna matokeo. Jaribu neno lingine."
+  "sw": "Hakuna matokeo. Jaribu neno lingine.",
+  "ar": "مفيش نتائج. جرّب كلمة تانية.",
+  "en": "No results. Try another word.",
+  "es": "Sin resultados. Prueba otra palabra."
  },
  "@hint": {
   "ur": "ہر کتاب، ہر حصہ، ہر زبان میں تلاش۔",
@@ -546,7 +580,10 @@
   "id": "Mencari di semua buku, semua bagian, dalam semua bahasa.",
   "hi": "हर किताब, हर भाग, हर भाषा में खोज।",
   "ru": "Поиск по всем книгам и всем частям на всех языках.",
-  "sw": "Hutafuta kila kitabu, kila sehemu, katika kila lugha."
+  "sw": "Hutafuta kila kitabu, kila sehemu, katika kila lugha.",
+  "ar": "البحث في كل الكتب وكل الأجزاء، بكل اللغات.",
+  "en": "Searches every book, every part, in every language.",
+  "es": "Busca en todos los libros y partes, en todos los idiomas."
  },
  "@pickTitle": {
   "ur": "اپنی پسند کی زبان منتخب کریں",
@@ -555,7 +592,10 @@
   "id": "Pilih bahasa yang Anda sukai",
   "hi": "अपनी पसंदीदा भाषा चुनें",
   "ru": "Выберите предпочитаемый язык",
-  "sw": "Chagua lugha unayopendelea"
+  "sw": "Chagua lugha unayopendelea",
+  "ar": "اختر اللغة التي تفضلها",
+  "en": "Choose your preferred language",
+  "es": "Elige tu idioma preferido"
  },
  "Paper": {
   "ur": "کاغذی",
