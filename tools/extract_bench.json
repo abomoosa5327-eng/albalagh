@@ -1,0 +1,74 @@
+{
+ "pdftotext -layout": {
+  "ar": {
+   "sec": 0.12,
+   "chars": 23076,
+   "coverage": 0.722
+  },
+  "de": {
+   "sec": 0.03,
+   "chars": 25525,
+   "coverage": 0.99
+  }
+ },
+ "pdftotext -raw": {
+  "ar": {
+   "sec": 0.09,
+   "chars": 18802,
+   "coverage": 0.649
+  },
+  "de": {
+   "sec": 0.02,
+   "chars": 18866,
+   "coverage": 0.99
+  }
+ },
+ "mutool": {
+  "ar": {
+   "sec": 0.1,
+   "chars": 15075,
+   "coverage": 0.739
+  },
+  "de": {
+   "sec": 0.03,
+   "chars": 19892,
+   "coverage": 0.99
+  }
+ },
+ "pymupdf blocks": {
+  "ar": {
+   "sec": 0.15,
+   "chars": 14924,
+   "coverage": 0.739
+  },
+  "de": {
+   "sec": 0.03,
+   "chars": 19967,
+   "coverage": 0.99
+  }
+ },
+ "pymupdf text": {
+  "ar": {
+   "sec": 0.07,
+   "chars": 14589,
+   "coverage": 0.739
+  },
+  "de": {
+   "sec": 0.02,
+   "chars": 19725,
+   "coverage": 0.99
+  }
+ },
+ "pdfplumber": {
+  "ar": {
+   "sec": 2.8,
+   "chars": 14489,
+   "coverage": 0.0
+  },
+  "de": {
+   "sec": 0.67,
+   "chars": 18780,
+   "coverage": 0.99
+  }
+ }
+}
