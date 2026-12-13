@@ -25,7 +25,7 @@ const LANG_LABEL = {
   tg: 'Тоҷикӣ', az: 'Azərbaycanca', ro: 'Română', bg: 'Български', af: 'Afrikaans',
   mn: 'Монгол', my: 'မြန်မာ', ne: 'नेपाली', uz: 'Oʻzbekcha', yo: 'Yorùbá', sn: 'chiShona',
   wo: 'Wolof', om: 'Oromoo', ff: 'Fulfulde', ig: 'Igbo', kn: 'ಕನ್ನಡ', ta: 'தமிழ்', te: 'తెలుగు',
-  hr: 'Hrvatski', lt: 'Lietuvių', fi: 'Suomi', da: 'Dansk', mg: 'Malagasy', mn2: 'x'
+  hr: 'Hrvatski', el: 'Ελληνικά', lt: 'Lietuvių', fi: 'Suomi', da: 'Dansk', mg: 'Malagasy', mn2: 'x'
 };
 delete LANG_LABEL.mn2;
 const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
