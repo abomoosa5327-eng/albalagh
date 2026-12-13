@@ -433,8 +433,22 @@ ${inner}
   }).join('\n');
 
   const PAGER_LABEL = {
-    prev: { ar: '‹ السابق', en: '‹ Previous', es: '‹ Anterior' },
-    next: { ar: 'التالي ›', en: 'Next ›', es: 'Siguiente ›' }
+    prev: {
+      ar: '‹ السابق', en: '‹ Previous', es: '‹ Anterior', de: '‹ Zurück', nl: '‹ Vorige',
+      cs: '‹ Předchozí', bs: '‹ Prethodni', hr: '‹ Prethodni', el: '‹ Προηγούμενο',
+      it: '‹ Precedente', pt: '‹ Anterior', tr: '‹ Önceki', sw: '‹ Iliyopita',
+      ha: '‹ Baya', id: '‹ Sebelumnya', vi: '‹ Trước', uz: '‹ Oldingi',
+      gu: '‹ પાછલું', si: '‹ පෙර', ps: '‹ مخکینی', am: '‹ ቀዳሚ', om: '‹ Duraa',
+      th: '‹ ก่อนหน้า', yo: '‹ Ti tẹlẹ'
+    },
+    next: {
+      ar: 'التالي ›', en: 'Next ›', es: 'Siguiente ›', de: 'Weiter ›', nl: 'Volgende ›',
+      cs: 'Další ›', bs: 'Sljedeći ›', hr: 'Sljedeći ›', el: 'Επόμενο ›',
+      it: 'Successivo ›', pt: 'Seguinte ›', tr: 'Sonraki ›', sw: 'Ifuatayo ›',
+      ha: 'Gaba ›', id: 'Berikutnya ›', vi: 'Tiếp ›', uz: 'Keyingi ›',
+      gu: 'આગળ ›', si: 'ඊළඟ ›', ps: 'بل ›', am: 'ቀጣይ ›', om: 'Itti aanu ›',
+      th: 'ถัดไป ›', yo: 'Tókàn ›'
+    }
   };
   const pagerItem = (l, i, kind) => {
     if (i < 0 || i >= loc(book, l).parts.length) {

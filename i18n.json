@@ -42,7 +42,9 @@
     "lg": "Ebitabo",
     "bm": "Gafe",
     "ak": "Nwoma",
-    "uz": "Kitoblar"
+    "uz": "Kitoblar",
+    "el": "Βιβλία",
+    "hr": "Knjige"
   },
   "The texts are published exactly as they appear in their original source.": {
     "ur": "متن جیسا کہ اپنے اصل ماخذ میں ہے ویسا ہی شائع کیا گیا ہے۔",
@@ -87,7 +89,9 @@
     "lg": "Ebiwandiiko bitaayo nga bwe biri mu kkaliba ey'asooka.",
     "bm": "Sɛbɛnw bɛ bɔra ɲɔgɔn na nin ye, ko a bɛ cogo min na a laɓɛyɔrɔ kɔrɔ.",
     "ak": "Wɔtwerɛ no pue sɛnea ɛte wɔ ne fibea ankasa mu.",
-    "uz": "Matnlar asl manbadagi ko'rinishida, o'zgartirilmasdan chop etilgan."
+    "uz": "Matnlar asl manbadagi ko'rinishida, o'zgartirilmasdan chop etilgan.",
+    "el": "Τα κείμενα δημοσιεύονται ακριβώς όπως εμφανίζονται στην αρχική τους πηγή.",
+    "hr": "Tekstovi se objavljuju tačno onako kako stoje u izvornom izvoru."
   },
   "Text direction": {
     "ur": "متن کی سمت",
@@ -132,7 +136,9 @@
     "lg": "Ekifo ky'ebiwandiiko",
     "bm": "Sɛbɛn kunnafoni",
     "ak": "Nwoma kwan",
-    "uz": "Matn yo'nalishi"
+    "uz": "Matn yo'nalishi",
+    "el": "Κατεύθυνση κειμένου",
+    "hr": "Smjer teksta"
   },
   "Background": {
     "ur": "پس منظر",
@@ -177,7 +183,9 @@
     "lg": "Emabega",
     "bm": "Kɔfɛ",
     "ak": "Akyi",
-    "uz": "Fon"
+    "uz": "Fon",
+    "el": "Φόντο",
+    "hr": "Pozadina"
   },
   "Title font": {
     "ur": "عنوان کا فونٹ",
@@ -222,7 +230,9 @@
     "lg": "Ennyiriri y'omutwe",
     "bm": "Kunnafoni sɛbɛn",
     "ak": "Ti asɛm nwoma",
-    "uz": "Sarlavha shrifti"
+    "uz": "Sarlavha shrifti",
+    "el": "Γραμματοσειρά τίτλου",
+    "hr": "Font naslova"
   },
   "Body font": {
     "ur": "متن کا فونٹ",
@@ -267,7 +277,9 @@
     "lg": "Ennyiriri y'ebiwandiiko",
     "bm": "Sɛbɛn nyɛmɔgɔ",
     "ak": "Nwoma nsɛm",
-    "uz": "Matn shrifti"
+    "uz": "Matn shrifti",
+    "el": "Γραμματοσειρά κειμένου",
+    "hr": "Font teksta"
   },
   "Ornament": {
     "ur": "آرائش",
@@ -312,7 +324,9 @@
     "lg": "Eky'okulabako",
     "bm": "Ɲɛmɔgɔ",
     "ak": "Ɔdebɔ",
-    "uz": "Naqsh"
+    "uz": "Naqsh",
+    "el": "Διακόσμηση",
+    "hr": "Ornament"
   },
   "Divider": {
     "ur": "جدا کرنے والی لکیر",
@@ -357,7 +371,9 @@
     "lg": "Ekyaawula",
     "bm": "Danfara",
     "ak": "Nkyekyɛmu",
-    "uz": "Ajratgich"
+    "uz": "Ajratgich",
+    "el": "Διαχωριστικό",
+    "hr": "Razdjelnik"
   },
   "Settings": {
     "ur": "ترتیبات",
@@ -402,7 +418,9 @@
     "lg": "Entegeka",
     "bm": "Labɛnw",
     "ak": "Nhyehyɛe",
-    "uz": "Sozlamalar"
+    "uz": "Sozlamalar",
+    "el": "Ρυθμίσεις",
+    "hr": "Postavke"
   },
   "Appearance": {
     "ur": "ظاہری شکل",
@@ -447,7 +465,9 @@
     "lg": "Endabika",
     "bm": "Yɛrɛyiri",
     "ak": "Nhwɛso",
-    "uz": "Ko'rinish"
+    "uz": "Ko'rinish",
+    "el": "Εμφάνιση",
+    "hr": "Izgled"
   },
   "Light": {
     "ur": "روشن",
@@ -492,7 +512,9 @@
     "lg": "Ekitangaala",
     "bm": "Yeelen",
     "ak": "Hann",
-    "uz": "Yorug'"
+    "uz": "Yorug'",
+    "el": "Φωτεινό",
+    "hr": "Svijetlo"
   },
   "Dark": {
     "ur": "تاریک",
@@ -537,7 +559,9 @@
     "lg": "Ekizikiza",
     "bm": "Dibi",
     "ak": "Sum",
-    "uz": "Qorong'i"
+    "uz": "Qorong'i",
+    "el": "Σκοτεινό",
+    "hr": "Tamno"
   },
   "Install the app": {
     "ur": "ایپ انسٹال کریں",
@@ -582,7 +606,9 @@
     "lg": "Teekamu app",
     "bm": "Appi don a la",
     "ak": "Fa app no si so",
-    "uz": "Ilovani o'rnatish"
+    "uz": "Ilovani o'rnatish",
+    "el": "Εγκατάσταση εφαρμογής",
+    "hr": "Instaliraj aplikaciju"
   },
   "Install it on your home screen. Every book in every language is saved on your device from the first visit, and the site opens and works offline.": {
     "ur": "اسے اپنی ہوم اسکرین پر انسٹال کریں۔ ہر کتاب ہر زبان میں پہلی بار کھولنے ہی سے آپ کے آلے میں محفوظ ہو جاتی ہے، اور سائٹ انٹرنیٹ کے بغیر بھی کھلتی اور چلتی ہے۔",
@@ -627,7 +653,9 @@
     "lg": "Kiteekemu ku kiraani y'awaka. Bulanga buli mu lulimi lwonna kiteerekebwa ku kyuma kyo okuva ku kukyala kw'asooka, era omukutu gujjula era gukola awatali yintaneeti.",
     "bm": "Don a la i ka ekiran fɔlɔ kan. Gafe bɛɛ bɛ kan bɛɛ na, bɛ mara i ka masin kɔnɔ bɔ i ka don fɔlɔ la, ani siti bɛ da wuli ka baara kɛ internet tɛ yen.",
     "ak": "Fa no si wo fie screen so. Nwoma biara wɔ kasa biara mu no, wɔkora so wɔ wo mfiri so fi bere a edi kan a wobɛba no, na site no bue na ɛyɛ adwuma a internet nni hɔ.",
-    "uz": "Uni bosh ekraningizga o'rnating. Har bir kitob har bir tilda birinchi tashrifdan boshlab qurilmangizga saqlanadi, sayt internetsiz ham ochiladi va ishlaydi."
+    "uz": "Uni bosh ekraningizga o'rnating. Har bir kitob har bir tilda birinchi tashrifdan boshlab qurilmangizga saqlanadi, sayt internetsiz ham ochiladi va ishlaydi.",
+    "el": "Εγκαταστήστε την στην αρχική οθόνη σας. Κάθε βιβλίο σε κάθε γλώσσα αποθηκεύεται στη συσκευή σας από την πρώτη επίσκεψη και ο ιστότοπος ανοίγει και λειτουργεί χωρίς σύνδεση.",
+    "hr": "Instaliraj je na početni ekran. Svaka knjiga na svakom jeziku se od prve posjete čuva na tvom uređaju, a stranica se otvara i radi bez interneta."
   },
   "Install on home screen": {
     "ur": "ہوم اسکرین پر انسٹال کریں",
@@ -672,7 +700,9 @@
     "lg": "Teekamu ku kiraani y'awaka",
     "bm": "Don a la ekiran fɔlɔ kan",
     "ak": "Fa si fie screen so",
-    "uz": "Bosh ekranga o'rnatish"
+    "uz": "Bosh ekranga o'rnatish",
+    "el": "Εγκατάσταση στην αρχική οθόνη",
+    "hr": "Instaliraj na početni ekran"
   },
   "Default card text size": {
     "ur": "کارڈ کے متن کا طے شدہ سائز",
@@ -717,7 +747,9 @@
     "lg": "Obunene bw'ebiwandiiko bya kaadi obusooka",
     "bm": "Kariti sɛbɛn bonya fɔlɔ",
     "ak": "Kaad nsɛm kɛse a ɛyɛ de",
-    "uz": "Kartadagi matnning standart o'lchami"
+    "uz": "Kartadagi matnning standart o'lchami",
+    "el": "Προεπιλεγμένο μέγεθος κειμένου κάρτας",
+    "hr": "Zadana veličina teksta kartice"
   },
   "Default signatures per language": {
     "ur": "ہر زبان کے لیے طے شدہ دستخط",
@@ -762,7 +794,9 @@
     "lg": "Ennyaanya ezisooka ku lulimi lwonna",
     "bm": "Sɛbɛn bolodala fɔlɔ kan bɛɛ la",
     "ak": "Nsaano ahorow a ɛyɛ de ma kasa biara",
-    "uz": "Har bir til uchun standart imzo"
+    "uz": "Har bir til uchun standart imzo",
+    "el": "Προεπιλεγμένη υπογραφή ανά γλώσσα",
+    "hr": "Zadani potpisi po jeziku"
   },
   "Every card in that language starts with the first signature, and you can pick another one in the card editor.": {
     "ur": "اُس زبان کا ہر کارڈ پہلے دستخط کے ساتھ شروع ہوتا ہے، اور آپ کارڈ ایڈیٹر میں دوسرا منتخب کر سکتے ہیں۔",
@@ -807,7 +841,9 @@
     "lg": "Buli kaadi mu lulimi olwo etandika n'ennyaanya esooka, era osobola okulonda endala mu nkyusa ya kaadi.",
     "bm": "Kariti bɛɛ nin kan in na bɛ daminɛ ni bolodala fɔlɔ ye, i bɛ se ka dɔ wɛrɛ sugandi kariti labɛnnɔgɔ kɔnɔ.",
     "ak": "Kaad biara wɔ saa kasa no mu fi nsaano a edi kan so, na wubetumi apaw foforo wɔ kaad editor no mu.",
-    "uz": "O'sha tildagi har bir karta birinchi imzo bilan boshlanadi, kartani tahrirlashda boshqasini tanlashingiz mumkin."
+    "uz": "O'sha tildagi har bir karta birinchi imzo bilan boshlanadi, kartani tahrirlashda boshqasini tanlashingiz mumkin.",
+    "el": "Κάθε κάρτα σε αυτή τη γλώσσα ξεκινά με την πρώτη υπογραφή και μπορείτε να επιλέξετε άλλη στον επεξεργαστή κάρτας.",
+    "hr": "Svaka kartica na tom jeziku počinje prvim potpisom, a drugi možeš odabrati u uređivaču kartice."
   },
   "Done": {
     "ur": "ہو گیا",
@@ -852,7 +888,9 @@
     "lg": "Kiwedde",
     "bm": "A banna",
     "ak": "Awie",
-    "uz": "Tayyor"
+    "uz": "Tayyor",
+    "el": "Τέλος",
+    "hr": "Gotovo"
   },
   "Search": {
     "ur": "تلاش",
@@ -897,7 +935,9 @@
     "lg": "Noonya",
     "bm": "Ɲini",
     "ak": "Hwehwɛ",
-    "uz": "Qidirish"
+    "uz": "Qidirish",
+    "el": "Αναζήτηση",
+    "hr": "Traži"
   },
   "%n parts": {
     "ur": "%n حصے",
@@ -942,7 +982,9 @@
     "lg": "%n ebitundu",
     "bm": "%n yɔrɔw",
     "ak": "%n nkyekyɛmu",
-    "uz": "%n qism"
+    "uz": "%n qism",
+    "el": "%n μέρη",
+    "hr": "%n dijelova"
   },
   "Contents": {
     "ur": "کتاب کے مندرجات",
@@ -987,7 +1029,9 @@
     "lg": "Ebiriimu",
     "bm": "A kɔnɔfɛ",
     "ak": "Ne mu nsɛm",
-    "uz": "Mundarija"
+    "uz": "Mundarija",
+    "el": "Περιεχόμενα",
+    "hr": "Sadržaj"
   },
   "A library of books introducing Islam": {
     "ur": "اسلام کا تعارف کرانے والی کتابوں کی لائبریری",
@@ -1032,7 +1076,9 @@
     "lg": "Ekitabo kya bitabo ebinyonnyola Isilaamu",
     "bm": "Islam kunnafoni gafe marayɔrɔ",
     "ak": "Nwoma ahorow a ɛkyerɛ Islam ho ade",
-    "uz": "Islomni tanishtiruvchi kitoblar kutubxonasi"
+    "uz": "Islomni tanishtiruvchi kitoblar kutubxonasi",
+    "el": "Βιβλιοθήκη βιβλίων που παρουσιάζουν το Ισλάμ",
+    "hr": "Biblioteka knjiga koje predstavljaju islam"
   },
   "Books introducing Islam, each one divided into titled parts. Open a part to read its full text, copy it, share it, or turn it into a shareable card.": {
     "ur": "اسلام کا تعارف کرانے والی کتابیں، ہر کتاب عنوان والے حصوں میں تقسیم ہے۔ حصہ کھولیں، پورا متن پڑھیں، کاپی یا شیئر کریں، یا اُس سے دعوتی کارڈ بنائیں۔",
@@ -1077,7 +1123,9 @@
     "lg": "Ebitabo ebinyonnyola Isilaamu, buli kimu kigabanyiddwa mu bitundu ebirina emitwe. Ggulawo ekitundu osome ebiwandiiko byonna, bikoppe, bigabane oba bikoleemu kaadi.",
     "bm": "Islam kunnafoni gafe minnu bɛ yen, bɛɛ bɛ dan kunnafoni siratigɛ la. Dan dɔ da wuli ka sɛbɛn bɛɛ kalan, ka a kɔpi, ka a jira mɔgɔw la, walima ka kariti kɛ a la.",
     "ak": "Nwoma ahorow a ɛkyerɛ Islam ho ade, wɔakyekyɛ biara mu akuw a ɛwɔ ti asɛm. Bue akuw bi kenkan nsɛm no nyinaa, fa kɔpi, kyɛ, anaasɛ yɛ kaad fi mu.",
-    "uz": "Islomni tanishtiruvchi kitoblar; har biri nomlangan qismlarga bo'lingan. Qismni ochib to'liq matnini o'qing, nusxa oling, ulashing yoki ulashish mumkin bo'lgan kartaga aylantiring."
+    "uz": "Islomni tanishtiruvchi kitoblar; har biri nomlangan qismlarga bo'lingan. Qismni ochib to'liq matnini o'qing, nusxa oling, ulashing yoki ulashish mumkin bo'lgan kartaga aylantiring.",
+    "el": "Βιβλία που παρουσιάζουν το Ισλάμ, το καθένα χωρισμένο σε μέρη με τίτλους. Ανοίξτε ένα μέρος για να διαβάσετε ολόκληρο το κείμενο, να το αντιγράψετε, να το μοιραστείτε ή να το μετατρέψετε σε κάρτα.",
+    "hr": "Knjige koje predstavljaju islam, svaka podijeljena na dijelove s naslovima. Otvori dio da pročitaš cijeli tekst, kopiraš ga, podijeliš ili od njega napraviš karticu."
   },
   "Copy": {
     "ur": "کاپی",
@@ -1122,7 +1170,9 @@
     "lg": "Koppa",
     "bm": "Kɔpi",
     "ak": "Kɔpi",
-    "uz": "Nusxa olish"
+    "uz": "Nusxa olish",
+    "el": "Αντιγραφή",
+    "hr": "Kopiraj"
   },
   "Parts": {
     "ur": "حصے",
@@ -1167,7 +1217,9 @@
     "lg": "Ebitundu",
     "bm": "Yɔrɔw",
     "ak": "Nkyekyɛmu",
-    "uz": "Qismlar"
+    "uz": "Qismlar",
+    "el": "Μέρη",
+    "hr": "Dijelovi"
   },
   "Copy language": {
     "ur": "کاپی کی زبان",
@@ -1212,7 +1264,9 @@
     "lg": "Olulimi lw'okukoppa",
     "bm": "Kɔpi kan",
     "ak": "Kɔpi kasa",
-    "uz": "Nusxa tili"
+    "uz": "Nusxa tili",
+    "el": "Γλώσσα αντιγραφής",
+    "hr": "Jezik kopiranja"
   },
   "Source:": {
     "ur": "ماخذ:",
@@ -1257,7 +1311,9 @@
     "lg": "Ensibuko:",
     "bm": "A bɔyɔrɔ:",
     "ak": "Fibea:",
-    "uz": "Manba:"
+    "uz": "Manba:",
+    "el": "Πηγή:",
+    "hr": "Izvor:"
   },
   "click here": {
     "ur": "یہاں کلک کریں",
@@ -1302,7 +1358,9 @@
     "lg": "nyiga wano",
     "bm": "kliki yan",
     "ak": "klik ha",
-    "uz": "bu yerga bosing"
+    "uz": "bu yerga bosing",
+    "el": "πατήστε εδώ",
+    "hr": "klikni ovdje"
   },
   "Back to search": {
     "ur": "تلاش پر واپس",
@@ -1347,7 +1405,9 @@
     "lg": "Dda ku kunoonya",
     "bm": "Segin ɲini la",
     "ak": "San kɔ hwehwɛ",
-    "uz": "Qidiruvga qaytish"
+    "uz": "Qidiruvga qaytish",
+    "el": "Πίσω στην αναζήτηση",
+    "hr": "Natrag na pretragu"
   },
   "Part %n": {
     "ur": "حصہ %n",
@@ -1392,7 +1452,9 @@
     "lg": "Ekitundu %n",
     "bm": "Yɔrɔ %n",
     "ak": "Akuw %n",
-    "uz": "%n-qism"
+    "uz": "%n-qism",
+    "el": "Μέρος %n",
+    "hr": "Dio %n"
   },
   "Display language": {
     "ur": "دکھانے کی زبان",
@@ -1437,7 +1499,9 @@
     "lg": "Olulimi olulabika",
     "bm": "Kan min bɛ jira",
     "ak": "Kasa a wɔkyerɛ",
-    "uz": "Ko'rsatish tili"
+    "uz": "Ko'rsatish tili",
+    "el": "Γλώσσα εμφάνισης",
+    "hr": "Jezik prikaza"
   },
   "Copy text": {
     "ur": "متن کاپی کریں",
@@ -1484,7 +1548,9 @@
     "lg": "Koppa ebiwandiiko",
     "bm": "Sɛbɛn kɔpi",
     "ak": "Kɔpi nsɛm no",
-    "uz": "Matnni nusxalash"
+    "uz": "Matnni nusxalash",
+    "el": "Αντιγραφή κειμένου",
+    "hr": "Kopiraj tekst"
   },
   "Copy text + title": {
     "ur": "متن اور عنوان کاپی کریں",
@@ -1531,7 +1597,9 @@
     "lg": "Koppa ebiwandiiko + omutwe",
     "bm": "Sɛbɛn + kunnafoni kɔpi",
     "ak": "Kɔpi nsɛm + ti asɛm",
-    "uz": "Matn + sarlavhani nusxalash"
+    "uz": "Matn + sarlavhani nusxalash",
+    "el": "Αντιγραφή κειμένου + τίτλου",
+    "hr": "Kopiraj tekst + naslov"
   },
   "Share": {
     "ur": "شیئر کریں",
@@ -1576,7 +1644,9 @@
     "lg": "Gabana",
     "bm": "Jira mɔgɔw la",
     "ak": "Kyɛ",
-    "uz": "Ulashish"
+    "uz": "Ulashish",
+    "el": "Κοινοποίηση",
+    "hr": "Podijeli"
   },
   "Card": {
     "ur": "کارڈ",
@@ -1621,7 +1691,9 @@
     "lg": "Kaadi",
     "bm": "Kariti",
     "ak": "Kaad",
-    "uz": "Karta"
+    "uz": "Karta",
+    "el": "Κάρτα",
+    "hr": "Kartica"
   },
   "Card design": {
     "ur": "کارڈ ڈیزائن",
@@ -1666,7 +1738,9 @@
     "lg": "Entegeka ya kaadi",
     "bm": "Kariti labɛn",
     "ak": "Kaad nhyehyɛe",
-    "uz": "Karta dizayni"
+    "uz": "Karta dizayni",
+    "el": "Σχεδιασμός κάρτας",
+    "hr": "Dizajn kartice"
   },
   "Signature (your name or page)": {
     "ur": "دستخط (آپ کا نام یا صفحہ)",
@@ -1711,7 +1785,9 @@
     "lg": "Ennyaanya (erinnya lyo oba lupapula)",
     "bm": "Bolodala (i tɔgɔ walima i ka ɲɛ)",
     "ak": "Nsaano (wo din anaasɛ wo kratafa)",
-    "uz": "Imzo (ismingiz yoki sahifangiz)"
+    "uz": "Imzo (ismingiz yoki sahifangiz)",
+    "el": "Υπογραφή (το όνομά σας ή η σελίδα σας)",
+    "hr": "Potpis (tvoje ime ili stranica)"
   },
   "Title": {
     "ur": "عنوان",
@@ -1756,7 +1832,9 @@
     "lg": "Omutwe",
     "bm": "Kunnafoni",
     "ak": "Ti asɛm",
-    "uz": "Sarlavha"
+    "uz": "Sarlavha",
+    "el": "Τίτλος",
+    "hr": "Naslov"
   },
   "Text": {
     "ur": "متن",
@@ -1801,7 +1879,9 @@
     "lg": "Ebiwandiiko",
     "bm": "Sɛbɛn",
     "ak": "Nsɛm",
-    "uz": "Matn"
+    "uz": "Matn",
+    "el": "Κείμενο",
+    "hr": "Tekst"
   },
   "Source line (optional)": {
     "ur": "ماخذ کی سطر (اختیاری)",
@@ -1846,7 +1926,9 @@
     "lg": "Olunyiriri lw'ensibuko (si buvunaanyizibwa)",
     "bm": "A bɔyɔrɔ jurow (a ka kan walima a tɛ kan)",
     "ak": "Fibea nsɛm (ɛho nhia)",
-    "uz": "Manba satri (majburiy emas)"
+    "uz": "Manba satri (majburiy emas)",
+    "el": "Γραμμή πηγής (προαιρετικό)",
+    "hr": "Red izvora (neobavezno)"
   },
   "Title size": {
     "ur": "عنوان کا سائز",
@@ -1891,7 +1973,9 @@
     "lg": "Obunene bw'omutwe",
     "bm": "Kunnafoni bonya",
     "ak": "Ti asɛm kɛse",
-    "uz": "Sarlavha o'lchami"
+    "uz": "Sarlavha o'lchami",
+    "el": "Μέγεθος τίτλου",
+    "hr": "Veličina naslova"
   },
   "Text size": {
     "ur": "متن کا سائز",
@@ -1936,7 +2020,9 @@
     "lg": "Obunene bw'ebiwandiiko",
     "bm": "Sɛbɛn bonya",
     "ak": "Nsɛm kɛse",
-    "uz": "Matn o'lchami"
+    "uz": "Matn o'lchami",
+    "el": "Μέγεθος κειμένου",
+    "hr": "Veličina teksta"
   },
   "Type a word: god, faith, jesus...": {
     "ur": "ایک لفظ لکھیں: اللہ، ایمان، عیسیٰ...",
@@ -1981,7 +2067,9 @@
     "lg": "Wandiika ekigambo: Allah, okukkiriza, Isa...",
     "bm": "Sɛbɛn dɔ kɛ: Ala, dannɛ, Isa...",
     "ak": "Kyerɛw asɛm bi: Allah, gyidi, Isa...",
-    "uz": "So'z kiriting: xudo, iymon, Iso..."
+    "uz": "So'z kiriting: xudo, iymon, Iso...",
+    "el": "Πληκτρολογήστε μια λέξη: θεός, πίστη, Ιησούς...",
+    "hr": "Upiši riječ: Bog, vjera, Isus..."
   },
   "Download image": {
     "ur": "تصویر ڈاؤن لوڈ کریں",
@@ -2026,7 +2114,9 @@
     "lg": "Kuŋŋaanya ekifaananyi",
     "bm": "Ja ta",
     "ak": "Twe mfonini",
-    "uz": "Rasmni yuklab olish"
+    "uz": "Rasmni yuklab olish",
+    "el": "Λήψη εικόνας",
+    "hr": "Preuzmi sliku"
   },
   "Share card": {
     "ur": "کارڈ شیئر کریں",
@@ -2071,7 +2161,9 @@
     "lg": "Gabana kaadi",
     "bm": "Kariti jira",
     "ak": "Kyɛ kaad no",
-    "uz": "Kartani ulashish"
+    "uz": "Kartani ulashish",
+    "el": "Κοινοποίηση κάρτας",
+    "hr": "Podijeli karticu"
   },
   "Reset": {
     "ur": "ری سیٹ",
@@ -2116,7 +2208,9 @@
     "lg": "Zzaayo",
     "bm": "Segin a fɔlɔ ma",
     "ak": "San hyehyɛ",
-    "uz": "Tiklash"
+    "uz": "Tiklash",
+    "el": "Επαναφορά",
+    "hr": "Vrati"
   },
   "Leave it empty if you do not want it": {
     "ur": "اگر نہیں چاہیں تو خالی چھوڑ دیں",
@@ -2161,7 +2255,9 @@
     "lg": "Bireke nga bikalu bw'otabikyagala",
     "bm": "To a la gansan ni i t'a fɛ",
     "ak": "Gyae hɔ kwa sɛ wopɛ a",
-    "uz": "Xohlamasangiz, bo'sh qoldiring"
+    "uz": "Xohlamasangiz, bo'sh qoldiring",
+    "el": "Αφήστε το κενό αν δεν το θέλετε",
+    "hr": "Ostavi prazno ako ne želiš"
   },
   "optional": {
     "ur": "اختیاری",
@@ -2206,7 +2302,9 @@
     "lg": "si buvunaanyizibwa",
     "bm": "a ka kan walima a tɛ kan",
     "ak": "ɛho nhia",
-    "uz": "majburiy emas"
+    "uz": "majburiy emas",
+    "el": "προαιρετικό",
+    "hr": "neobavezno"
   },
   "Signature": {
     "ur": "دستخط",
@@ -2251,7 +2349,9 @@
     "lg": "Ennyaanya",
     "bm": "Bolodala",
     "ak": "Nsaano",
-    "uz": "Imzo"
+    "uz": "Imzo",
+    "el": "Υπογραφή",
+    "hr": "Potpis"
   },
   "@copied": {
     "ur": "متن کاپی ہو گیا",
@@ -2299,7 +2399,9 @@
     "lg": "Ebiwandiiko bikoppeddwa",
     "bm": "Sɛbɛn kɔpira",
     "ak": "Wɔakɔpi nsɛm no",
-    "uz": "Matn nusxalandi"
+    "uz": "Matn nusxalandi",
+    "el": "Το κείμενο αντιγράφηκε",
+    "hr": "Tekst kopiran"
   },
   "@copiedPart": {
     "ur": "حصے کا متن کاپی ہو گیا",
@@ -2347,7 +2449,9 @@
     "lg": "Ebiwandiiko by'ekitundu bikoppeddwa",
     "bm": "Yɔrɔ sɛbɛn kɔpira",
     "ak": "Wɔakɔpi akuw no nsɛm",
-    "uz": "Qism matni nusxalandi"
+    "uz": "Qism matni nusxalandi",
+    "el": "Το κείμενο του μέρους αντιγράφηκε",
+    "hr": "Tekst dijela kopiran"
   },
   "@copyFail": {
     "ur": "کاپی نہیں ہو سکا",
@@ -2395,7 +2499,9 @@
     "lg": "Tekisobose kukoppa",
     "bm": "Kɔpi ma se ka kɛ",
     "ak": "Wɔantumi ankɔpi",
-    "uz": "Nusxa olishning iloji bo'lmadi"
+    "uz": "Nusxa olishning iloji bo'lmadi",
+    "el": "Η αντιγραφή απέτυχε",
+    "hr": "Kopiranje nije uspjelo"
   },
   "@dl": {
     "ur": "کارڈ ڈاؤن لوڈ ہو گیا",
@@ -2443,7 +2549,9 @@
     "lg": "Kaadi ekuŋŋaanyiddwa",
     "bm": "Kariti tara",
     "ak": "Wɔatwe kaad no",
-    "uz": "Karta yuklab olindi"
+    "uz": "Karta yuklab olindi",
+    "el": "Η κάρτα λήφθηκε",
+    "hr": "Kartica preuzeta"
   },
   "@imgFail": {
     "ur": "تصویر نہیں بن سکی",
@@ -2491,7 +2599,9 @@
     "lg": "Ekifaananyi tekisobose kukolebwa",
     "bm": "Ja ma se ka kɛ",
     "ak": "Wɔantumi anyɛ mfonini no",
-    "uz": "Rasmni yaratib bo'lmadi"
+    "uz": "Rasmni yaratib bo'lmadi",
+    "el": "Δεν ήταν δυνατή η δημιουργία εικόνας",
+    "hr": "Slika nije mogla biti napravljena"
   },
   "@reset": {
     "ur": "اصل ڈیزائن پر واپس",
@@ -2539,7 +2649,9 @@
     "lg": "Kizze ku ntegeka eyasooka",
     "bm": "Seginna a fɔlɔ labɛn ma",
     "ak": "Wɔasan akɔ nhyehyɛe a ɛdi kan no so",
-    "uz": "Asl dizaynga qaytildi"
+    "uz": "Asl dizaynga qaytildi",
+    "el": "Επαναφορά στον αρχικό σχεδιασμό",
+    "hr": "Vraćen izvorni dizajn"
   },
   "@offline": {
     "ur": "سائٹ آپ کے آلے میں محفوظ ہے اور انٹرنیٹ کے بغیر چلتی ہے۔",
@@ -2587,7 +2699,9 @@
     "lg": "Omukutu gweerekebwa ku kyuma kyo era gukola awatali yintaneeti.",
     "bm": "Siti mara len bɛ i ka masin kɔnɔ ani a bɛ baara kɛ internet tɛ yen.",
     "ak": "Wɔakora site no so wɔ wo mfiri so na ɛyɛ adwuma a internet nni hɔ.",
-    "uz": "Sayt qurilmangizga saqlandi va internetsiz ishlaydi."
+    "uz": "Sayt qurilmangizga saqlandi va internetsiz ishlaydi.",
+    "el": "Ο ιστότοπος αποθηκεύτηκε στη συσκευή σας και λειτουργεί χωρίς σύνδεση.",
+    "hr": "Stranica je sačuvana na tvom uređaju i radi bez interneta."
   },
   "@copiedResults": {
     "ur": "تلاش کے نتائج کاپی ہو گئے",
@@ -2635,7 +2749,9 @@
     "lg": "Ebivudde mu kunoonya bikoppeddwa",
     "bm": "Ɲini jaabi kɔpira",
     "ak": "Wɔakɔpi hwehwɛmu no",
-    "uz": "Qidiruv natijalari nusxalandi"
+    "uz": "Qidiruv natijalari nusxalandi",
+    "el": "Τα αποτελέσματα αναζήτησης αντιγράφηκαν",
+    "hr": "Rezultati pretrage kopirani"
   },
   "@results": {
     "ur": "%n نتیجہ",
@@ -2683,7 +2799,9 @@
     "lg": "%n ebivudde mu kunoonya",
     "bm": "%n jaabi",
     "ak": "%n hwehwɛmu",
-    "uz": "%n natija"
+    "uz": "%n natija",
+    "el": "%n αποτελέσματα",
+    "hr": "%n rezultata"
   },
   "@empty": {
     "ur": "کوئی نتیجہ نہیں۔ دوسرا لفظ آزمائیں۔",
@@ -2731,7 +2849,9 @@
     "lg": "Tewali kivudde mu kunoonya. Gezaako ekigambo ekirala.",
     "bm": "Jaabi tɛ yen. Ɲini kuma wɛrɛ.",
     "ak": "Hwehwɛmu biara nni hɔ. Sɔ asɛm foforo hwɛ.",
-    "uz": "Natija yo'q. Boshqa so'zni sinab ko'ring."
+    "uz": "Natija yo'q. Boshqa so'zni sinab ko'ring.",
+    "el": "Κανένα αποτέλεσμα. Δοκιμάστε άλλη λέξη.",
+    "hr": "Nema rezultata. Probaj drugu riječ."
   },
   "@hint": {
     "ur": "ہر کتاب، ہر حصہ، ہر زبان میں تلاش۔",
@@ -2779,7 +2899,9 @@
     "lg": "Inoonya mu buli kitabo, buli kitundu, mu nnimi zonna.",
     "bm": "A bɛ ɲini gafe bɛɛ, yɔrɔ bɛɛ, kan bɛɛ la.",
     "ak": "Ɛhwehwɛ nwoma biara, akuw biara, kasa nyinaa mu.",
-    "uz": "Har bir kitobda, har bir qismda, barcha tillarda qidiradi."
+    "uz": "Har bir kitobda, har bir qismda, barcha tillarda qidiradi.",
+    "el": "Αναζητά σε κάθε βιβλίο, σε κάθε μέρος, σε όλες τις γλώσσες.",
+    "hr": "Traži u svakoj knjizi, svakom dijelu, na svim jezicima."
   },
   "@pickTitle": {
     "ur": "اپنی پسند کی زبان منتخب کریں",
@@ -2827,7 +2949,9 @@
     "lg": "Londa olulimi lw'oyagala",
     "bm": "I ka kan sugandi",
     "ak": "Paw kasa a wopɛ",
-    "uz": "O'zingizga kerakli tilni tanlang"
+    "uz": "O'zingizga kerakli tilni tanlang",
+    "el": "Επιλέξτε τη γλώσσα που θέλετε",
+    "hr": "Odaberi željeni jezik"
   },
   "Paper": {
     "ur": "کاغذی",
@@ -2872,7 +2996,9 @@
     "lg": "Olupapula",
     "bm": "Papiye",
     "ak": "Krataa",
-    "uz": "Qog'oz"
+    "uz": "Qog'oz",
+    "el": "Χαρτί",
+    "hr": "Papir"
   },
   "White": {
     "ur": "سفید",
@@ -2917,7 +3043,9 @@
     "lg": "Kyera",
     "bm": "Ɲɛman",
     "ak": "Fitaa",
-    "uz": "Oq"
+    "uz": "Oq",
+    "el": "Λευκό",
+    "hr": "Bijelo"
   },
   "Cream": {
     "ur": "کریمی",
@@ -2962,7 +3090,9 @@
     "lg": "Kiriimu",
     "bm": "Kirimu",
     "ak": "Krim",
-    "uz": "Krem"
+    "uz": "Krem",
+    "el": "Κρεμ",
+    "hr": "Krem"
   },
   "Sand": {
     "ur": "رملی",
@@ -3007,7 +3137,9 @@
     "lg": "Musenyu",
     "bm": "Bɔgɔ",
     "ak": "Anwea",
-    "uz": "Qum"
+    "uz": "Qum",
+    "el": "Άμμος",
+    "hr": "Pijesak"
   },
   "Gold": {
     "ur": "سنہری",
@@ -3052,7 +3184,9 @@
     "lg": "Zaabu",
     "bm": "Saniya",
     "ak": "Sika kɔkɔɔ",
-    "uz": "Oltin"
+    "uz": "Oltin",
+    "el": "Χρυσό",
+    "hr": "Zlato"
   },
   "Mint": {
     "ur": "پودینہ",
@@ -3097,7 +3231,9 @@
     "lg": "Mint",
     "bm": "Naana",
     "ak": "Mint",
-    "uz": "Yalpiz"
+    "uz": "Yalpiz",
+    "el": "Μέντα",
+    "hr": "Metvica"
   },
   "Rose": {
     "ur": "گلابی",
@@ -3142,7 +3278,9 @@
     "lg": "Roosi",
     "bm": "Rozi",
     "ak": "Rose",
-    "uz": "Pushti"
+    "uz": "Pushti",
+    "el": "Ροζ",
+    "hr": "Ruža"
   },
   "Sky": {
     "ur": "آسمانی",
@@ -3187,7 +3325,9 @@
     "lg": "Eggulu",
     "bm": "San",
     "ak": "Ɔsoro",
-    "uz": "Osmon"
+    "uz": "Osmon",
+    "el": "Ουρανός",
+    "hr": "Nebesko plavo"
   },
   "Navy": {
     "ur": "گہرا نیلا",
@@ -3232,7 +3372,9 @@
     "lg": "Bulu ey'ekizikiza",
     "bm": "Bulu dibi",
     "ak": "Bulu tuntum",
-    "uz": "To'q ko'k"
+    "uz": "To'q ko'k",
+    "el": "Ναυτικό μπλε",
+    "hr": "Tamnoplavo"
   },
   "Green": {
     "ur": "سبز",
@@ -3277,7 +3419,9 @@
     "lg": "Kibiri",
     "bm": "Bilɛ",
     "ak": "Ahabammono",
-    "uz": "Yashil"
+    "uz": "Yashil",
+    "el": "Πράσινο",
+    "hr": "Zeleno"
   },
   "Ink": {
     "ur": "سیاہی",
@@ -3322,7 +3466,9 @@
     "lg": "Bayiro",
     "bm": "Ɛnkri",
     "ak": "Inki",
-    "uz": "Siyoh"
+    "uz": "Siyoh",
+    "el": "Μελάνι",
+    "hr": "Tinta"
   },
   "Plum": {
     "ur": "بیرج",
@@ -3367,7 +3513,9 @@
     "lg": "Prune",
     "bm": "Prun",
     "ak": "Plum",
-    "uz": "Olxo'ri"
+    "uz": "Olxo'ri",
+    "el": "Δαμασκηνί",
+    "hr": "Šljiva"
   },
   "Corners": {
     "ur": "کونے",
@@ -3412,7 +3560,9 @@
     "lg": "Ensonda",
     "bm": "Kunw",
     "ak": "Ntwea",
-    "uz": "Burchaklar"
+    "uz": "Burchaklar",
+    "el": "Γωνίες",
+    "hr": "Uglovi"
   },
   "Double frame": {
     "ur": "دوہرا فریم",
@@ -3457,7 +3607,9 @@
     "lg": "Fuleemu bbiri",
     "bm": "Kadiri fila",
     "ak": "Fremu mmienu",
-    "uz": "Ikki ramka"
+    "uz": "Ikki ramka",
+    "el": "Διπλό πλαίσιο",
+    "hr": "Dvostruki okvir"
   },
   "Arabesque": {
     "ur": "عربی نقش",
@@ -3502,7 +3654,9 @@
     "lg": "Ekipimo ky'ekiarabu",
     "bm": "Arabu jiri",
     "ak": "Arab adwinni",
-    "uz": "Arabesk"
+    "uz": "Arabesk",
+    "el": "Αραβούργημα",
+    "hr": "Arabeska"
   },
   "Stars": {
     "ur": "ستارے",
@@ -3547,7 +3701,9 @@
     "lg": "Emunyeenye",
     "bm": "Lolo",
     "ak": "Nsoromma",
-    "uz": "Yulduzlar"
+    "uz": "Yulduzlar",
+    "el": "Αστέρια",
+    "hr": "Zvijezde"
   },
   "Bars": {
     "ur": "پٹیاں",
@@ -3592,7 +3748,9 @@
     "lg": "Emigga",
     "bm": "Juru",
     "ak": "Nsensɛm",
-    "uz": "Chiziqlar"
+    "uz": "Chiziqlar",
+    "el": "Ράβδοι",
+    "hr": "Trake"
   },
   "Arcs": {
     "ur": "محرابیں",
@@ -3637,7 +3795,9 @@
     "lg": "Amakubo",
     "bm": "Kunw bɔgɔ",
     "ak": "Akwan",
-    "uz": "Yoylar"
+    "uz": "Yoylar",
+    "el": "Τόξα",
+    "hr": "Lukovi"
   },
   "Khatam": {
     "ur": "خاتم",
@@ -3682,7 +3842,9 @@
     "lg": "Khatam",
     "bm": "Khatam",
     "ak": "Khatam",
-    "uz": "Xatam"
+    "uz": "Xatam",
+    "el": "Χάταμ",
+    "hr": "Hatam"
   },
   "Dots": {
     "ur": "نقطے",
@@ -3727,7 +3889,9 @@
     "lg": "Obutono",
     "bm": "Tɔmɔw",
     "ak": "Ntokuro",
-    "uz": "Nuqtalar"
+    "uz": "Nuqtalar",
+    "el": "Κουκκίδες",
+    "hr": "Točke"
   },
   "None": {
     "ur": "بدون",
@@ -3772,7 +3936,9 @@
     "lg": "Tewali",
     "bm": "Foyi tɛ",
     "ak": "Hwee nni hɔ",
-    "uz": "Yo'q"
+    "uz": "Yo'q",
+    "el": "Κανένα",
+    "hr": "Bez"
   },
   "Diamond": {
     "ur": "معین",
@@ -3817,7 +3983,9 @@
     "lg": "Rombu",
     "bm": "Rombu",
     "ak": "Romb",
-    "uz": "Romb"
+    "uz": "Romb",
+    "el": "Ρόμβος",
+    "hr": "Romb"
   },
   "Line": {
     "ur": "لکیر",
@@ -3862,7 +4030,9 @@
     "lg": "Olunyiriri",
     "bm": "Juru",
     "ak": "Nsɛn",
-    "uz": "Chiziq"
+    "uz": "Chiziq",
+    "el": "Γραμμή",
+    "hr": "Linija"
   },
   "Star": {
     "ur": "ستارہ",
@@ -3907,7 +4077,9 @@
     "lg": "Emunyeenye",
     "bm": "Lolo",
     "ak": "Nsoromma",
-    "uz": "Yulduz"
+    "uz": "Yulduz",
+    "el": "Αστέρι",
+    "hr": "Zvijezda"
   },
   "Wave": {
     "ur": "لہر",
@@ -3952,7 +4124,9 @@
     "lg": "Amayengo",
     "bm": "Ji jiri",
     "ak": "Asorɔkye",
-    "uz": "To'lqin"
+    "uz": "To'lqin",
+    "el": "Κύμα",
+    "hr": "Val"
   },
   "Right": {
     "ur": "دائیں",
@@ -3997,7 +4171,9 @@
     "lg": "Ddyo",
     "bm": "Kinɛ",
     "ak": "Nifa",
-    "uz": "O'ng"
+    "uz": "O'ng",
+    "el": "Δεξιά",
+    "hr": "Desno"
   },
   "Center": {
     "ur": "درمیان",
@@ -4042,7 +4218,9 @@
     "lg": "Wakati",
     "bm": "Cɛma",
     "ak": "Mfinimfini",
-    "uz": "Markaz"
+    "uz": "Markaz",
+    "el": "Κέντρο",
+    "hr": "Sredina"
   },
   "Left": {
     "ur": "بائیں",
@@ -4087,6 +4265,8 @@
     "lg": "Kkono",
     "bm": "Numan",
     "ak": "Benkum",
-    "uz": "Chap"
+    "uz": "Chap",
+    "el": "Αριστερά",
+    "hr": "Lijevo"
   }
 }
