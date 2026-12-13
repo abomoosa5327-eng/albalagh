@@ -1,0 +1,512 @@
+{
+ "book": "risala-wahida",
+ "base": "ar",
+ "parts": [
+  {
+   "index": 0,
+   "title": "في صلب الموضوع",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "title": "الإله الواحد الحق الخالق",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       5,
+       37
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       6,
+       16
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       33,
+       20
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title": "هل هناك سر خفي يتعلق بحقيقة الله؟",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": [
+      [
+       45,
+       19
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title": "إذا ما الحقيقة ؟",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       22,
+       7
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       43,
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       45,
+       21
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title": "هل تذكر نصوصا أخرى تدل على وحدانية الله؟",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       17,
+       3
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       4,
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       12,
+       29
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       19,
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title": "هل تستطيع أن تسرد نصوصا واضحة من العهد الجديد تؤكد أن الله واحد؟ (وليس ثلاثة!)",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "verse",
+     "refs": [
+      [
+       112,
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "verse",
+     "refs": [
+      [
+       21,
+       25
+      ]
+     ]
+    },
+    {
+     "kind": "verse",
+     "refs": [
+      [
+       6,
+       102
+      ]
+     ]
+    },
+    {
+     "kind": "verse",
+     "refs": [
+      [
+       37,
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "verse",
+     "refs": [
+      [
+       2,
+       163
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "title": "الخاتمة",
+   "shape": [
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": [
+      [
+       43,
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "text",
+     "refs": []
+    },
+    {
+     "kind": "verse",
+     "refs": []
+    }
+   ]
+  }
+ ]
+}
