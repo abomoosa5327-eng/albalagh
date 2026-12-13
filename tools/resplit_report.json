@@ -12,14 +12,14 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 49,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
@@ -33,7 +33,7 @@
    {
     "part": 4,
     "ar": 7,
-    "tg": 6,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
@@ -47,7 +47,7 @@
    {
     "part": 6,
     "ar": 17,
-    "tg": 32,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -60,7 +60,7 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 2,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
@@ -74,35 +74,35 @@
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 11,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 6,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 7,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 39,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -115,7 +115,7 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 1,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
@@ -129,14 +129,14 @@
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 9,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
@@ -150,14 +150,14 @@
    {
     "part": 5,
     "ar": 9,
-    "tg": 7,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 26,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -170,7 +170,7 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 1,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
@@ -184,7 +184,7 @@
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
@@ -198,21 +198,21 @@
    {
     "part": 4,
     "ar": 7,
-    "tg": 10,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 11,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 20,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -232,42 +232,42 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 45,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 6,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 10,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 7,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 29,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -280,49 +280,49 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 1,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 46,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 14,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 10,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 12,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 31,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -342,62 +342,7 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 49,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 2,
-    "ar": 1,
-    "tg": 2,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 3,
-    "ar": 10,
-    "tg": 11,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 4,
-    "ar": 7,
-    "tg": 6,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 5,
-    "ar": 9,
-    "tg": 14,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 6,
-    "ar": 17,
-    "tg": 38,
-    "resplit": true,
-    "why": "ok"
-   }
-  ],
-  "ok": false
- },
- {
-  "lang": "nl",
-  "parts": [
-   {
-    "part": 0,
-    "ar": 3,
-    "tg": 5,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 1,
-    "ar": 44,
-    "tg": 57,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
@@ -411,7 +356,7 @@
    {
     "part": 3,
     "ar": 10,
-    "tg": 13,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
@@ -432,7 +377,62 @@
    {
     "part": 6,
     "ar": 17,
-    "tg": 24,
+    "tg": 17,
+    "resplit": true,
+    "why": "ok"
+   }
+  ],
+  "ok": false
+ },
+ {
+  "lang": "nl",
+  "parts": [
+   {
+    "part": 0,
+    "ar": 3,
+    "tg": 3,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 1,
+    "ar": 44,
+    "tg": 44,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 2,
+    "ar": 1,
+    "tg": 1,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 3,
+    "ar": 10,
+    "tg": 10,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 4,
+    "ar": 7,
+    "tg": 7,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 5,
+    "ar": 9,
+    "tg": 9,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 6,
+    "ar": 17,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -452,21 +452,21 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 42,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 3,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 8,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
@@ -480,14 +480,14 @@
    {
     "part": 5,
     "ar": 9,
-    "tg": 15,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 11,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -500,49 +500,49 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 1,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 45,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 9,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 9,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 11,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 20,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -562,21 +562,21 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 46,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 9,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
@@ -597,7 +597,7 @@
    {
     "part": 6,
     "ar": 17,
-    "tg": 23,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -610,49 +610,49 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 1,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 46,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 14,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 10,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 11,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 20,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -665,76 +665,21 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 7,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 38,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 3,
-    "ar": 10,
-    "tg": 7,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 4,
-    "ar": 7,
-    "tg": 6,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 5,
-    "ar": 9,
-    "tg": 6,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 6,
-    "ar": 17,
-    "tg": 43,
-    "resplit": true,
-    "why": "ok"
-   }
-  ],
-  "ok": true
- },
- {
-  "lang": "vi",
-  "parts": [
-   {
-    "part": 0,
-    "ar": 3,
     "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 1,
-    "ar": 44,
-    "tg": 45,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 2,
-    "ar": 1,
-    "tg": 2,
     "resplit": true,
     "why": "ok"
    },
@@ -755,14 +700,69 @@
    {
     "part": 5,
     "ar": 9,
-    "tg": 12,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 29,
+    "tg": 17,
+    "resplit": true,
+    "why": "ok"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "lang": "vi",
+  "parts": [
+   {
+    "part": 0,
+    "ar": 3,
+    "tg": 3,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 1,
+    "ar": 44,
+    "tg": 44,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 2,
+    "ar": 1,
+    "tg": 1,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 3,
+    "ar": 10,
+    "tg": 10,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 4,
+    "ar": 7,
+    "tg": 7,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 5,
+    "ar": 9,
+    "tg": 9,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 6,
+    "ar": 17,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -784,67 +784,12 @@
     "ar": 44,
     "tg": 7,
     "resplit": false,
-    "why": "مش قادر أوصل لـ44 بلوكات (وصلت 30)"
+    "why": "مش قادر أوصل لـ44 بلوكات (وصلت 36)"
    },
    {
     "part": 2,
     "ar": 1,
     "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 3,
-    "ar": 10,
-    "tg": 4,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 4,
-    "ar": 7,
-    "tg": 10,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 5,
-    "ar": 9,
-    "tg": 34,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 6,
-    "ar": 17,
-    "tg": 25,
-    "resplit": true,
-    "why": "ok"
-   }
-  ],
-  "ok": false
- },
- {
-  "lang": "gu",
-  "parts": [
-   {
-    "part": 0,
-    "ar": 3,
-    "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 1,
-    "ar": 44,
-    "tg": 44,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 2,
-    "ar": 1,
-    "tg": 2,
     "resplit": true,
     "why": "ok"
    },
@@ -852,116 +797,6 @@
     "part": 3,
     "ar": 10,
     "tg": 10,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 4,
-    "ar": 7,
-    "tg": 10,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 5,
-    "ar": 9,
-    "tg": 12,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 6,
-    "ar": 17,
-    "tg": 31,
-    "resplit": true,
-    "why": "ok"
-   }
-  ],
-  "ok": true
- },
- {
-  "lang": "si",
-  "parts": [
-   {
-    "part": 0,
-    "ar": 3,
-    "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 1,
-    "ar": 44,
-    "tg": 46,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 2,
-    "ar": 1,
-    "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 3,
-    "ar": 10,
-    "tg": 9,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 4,
-    "ar": 7,
-    "tg": 5,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 5,
-    "ar": 9,
-    "tg": 12,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 6,
-    "ar": 17,
-    "tg": 31,
-    "resplit": true,
-    "why": "ok"
-   }
-  ],
-  "ok": true
- },
- {
-  "lang": "ps",
-  "parts": [
-   {
-    "part": 0,
-    "ar": 3,
-    "tg": 1,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 1,
-    "ar": 44,
-    "tg": 45,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 2,
-    "ar": 1,
-    "tg": 2,
-    "resplit": true,
-    "why": "ok"
-   },
-   {
-    "part": 3,
-    "ar": 10,
-    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
@@ -975,14 +810,179 @@
    {
     "part": 5,
     "ar": 9,
-    "tg": 12,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 31,
+    "tg": 17,
+    "resplit": true,
+    "why": "ok"
+   }
+  ],
+  "ok": false
+ },
+ {
+  "lang": "gu",
+  "parts": [
+   {
+    "part": 0,
+    "ar": 3,
+    "tg": 3,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 1,
+    "ar": 44,
+    "tg": 44,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 2,
+    "ar": 1,
+    "tg": 1,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 3,
+    "ar": 10,
+    "tg": 10,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 4,
+    "ar": 7,
+    "tg": 7,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 5,
+    "ar": 9,
+    "tg": 9,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 6,
+    "ar": 17,
+    "tg": 17,
+    "resplit": true,
+    "why": "ok"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "lang": "si",
+  "parts": [
+   {
+    "part": 0,
+    "ar": 3,
+    "tg": 3,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 1,
+    "ar": 44,
+    "tg": 44,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 2,
+    "ar": 1,
+    "tg": 1,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 3,
+    "ar": 10,
+    "tg": 10,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 4,
+    "ar": 7,
+    "tg": 7,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 5,
+    "ar": 9,
+    "tg": 9,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 6,
+    "ar": 17,
+    "tg": 17,
+    "resplit": true,
+    "why": "ok"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "lang": "ps",
+  "parts": [
+   {
+    "part": 0,
+    "ar": 3,
+    "tg": 3,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 1,
+    "ar": 44,
+    "tg": 44,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 2,
+    "ar": 1,
+    "tg": 1,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 3,
+    "ar": 10,
+    "tg": 10,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 4,
+    "ar": 7,
+    "tg": 7,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 5,
+    "ar": 9,
+    "tg": 9,
+    "resplit": true,
+    "why": "ok"
+   },
+   {
+    "part": 6,
+    "ar": 17,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -997,19 +997,19 @@
     "ar": 3,
     "tg": 1,
     "resplit": false,
-    "why": "مش قادر أوصل لـ3 بلوكات (وصلت 1)"
+    "why": "مش قادر أوصل لـ3 بلوكات (وصلت 2)"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 46,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
@@ -1030,14 +1030,14 @@
    {
     "part": 5,
     "ar": 9,
-    "tg": 11,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 21,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -1064,21 +1064,21 @@
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 7,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 10,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
@@ -1092,7 +1092,7 @@
    {
     "part": 6,
     "ar": 17,
-    "tg": 20,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -1105,7 +1105,7 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 8,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
@@ -1127,15 +1127,15 @@
     "part": 3,
     "ar": 10,
     "tg": 4,
-    "resplit": false,
-    "why": "مش قادر أوصل لـ10 بلوكات (وصلت 4)"
+    "resplit": true,
+    "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
     "tg": 2,
-    "resplit": false,
-    "why": "مش قادر أوصل لـ7 بلوكات (وصلت 2)"
+    "resplit": true,
+    "why": "ok"
    },
    {
     "part": 5,
@@ -1147,7 +1147,7 @@
    {
     "part": 6,
     "ar": 17,
-    "tg": 23,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -1160,49 +1160,49 @@
    {
     "part": 0,
     "ar": 3,
-    "tg": 7,
+    "tg": 3,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 1,
     "ar": 44,
-    "tg": 25,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 2,
     "ar": 1,
-    "tg": 2,
+    "tg": 1,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 3,
     "ar": 10,
-    "tg": 9,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 4,
     "ar": 7,
-    "tg": 5,
+    "tg": 7,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 5,
     "ar": 9,
-    "tg": 8,
+    "tg": 9,
     "resplit": true,
     "why": "ok"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 28,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }
@@ -1222,7 +1222,7 @@
    {
     "part": 1,
     "ar": 44,
-    "tg": 39,
+    "tg": 44,
     "resplit": true,
     "why": "ok"
    },
@@ -1236,7 +1236,7 @@
    {
     "part": 3,
     "ar": 10,
-    "tg": 11,
+    "tg": 10,
     "resplit": true,
     "why": "ok"
    },
@@ -1252,12 +1252,12 @@
     "ar": 9,
     "tg": 7,
     "resplit": false,
-    "why": "مش قادر أوصل لـ9 بلوكات (وصلت 7)"
+    "why": "مش قادر أوصل لـ9 بلوكات (وصلت 8)"
    },
    {
     "part": 6,
     "ar": 17,
-    "tg": 24,
+    "tg": 17,
     "resplit": true,
     "why": "ok"
    }

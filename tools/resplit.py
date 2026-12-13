@@ -104,7 +104,7 @@ def cut_points(ar_lens, spans, text, prot=()):
 def _safe_cuts(block_text):
     """نقط قطع داخل بلوك بحيث النصين يفضلوا متوازنين."""
     out = []
-    for m in re.finditer(r'(?<=[.!?؟۔।…])\s+|(?<=[,،;؛])\s+', block_text):
+    for m in re.finditer(r'(?<=[.!?؟۔।…])\s+|(?<=[,،;؛])\s+|(?<=[\)\]»”"])\s+', block_text):
         i = m.end()
         if 0 < i < len(block_text):
             if _balanced(block_text[:i]) and _balanced(block_text[i:]):

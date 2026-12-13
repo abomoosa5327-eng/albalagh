@@ -614,14 +614,28 @@ LANGS = ['ar', 'en', 'es', ...new Set(books.flatMap((b) => contentLangs(b)))].fi
 /* الرموز العربية (ﷺ / ﷻ) مش موجودة في الخطوط اللاتينية — بتتحول لنص مفهوم في اللغات اللاتينية */
 const PBUH = {
   en: '(peace be upon him)', es: '(que la paz sea con él)', pt: '(que a paz esteja com ele)',
-  sw: '(amani iwe juu yake)', fr: '(que la paix soit sur lui)', tr: '(sallallahu aleyhi ve sellem)'
+  sw: '(amani iwe juu yake)', fr: '(que la paix soit sur lui)', tr: '(sallallahu aleyhi ve sellem)',
+  de: '(Friede sei mit ihm)', nl: '(vrede zij met hem)', cs: '(mír s ním)',
+  bs: '(sallallahu alejhi ve sellem)', hr: '(sallallahu alejhi ve sellem)',
+  el: '(η ειρήνη επ\' αυτόν)', id: '(shallallahu alaihi wa sallam)',
+  uz: '(sallallohu alayhi vasallam)', ha: '(sallallahu alaihi wa sallam)',
+  vi: '(cầu bình an cho người)', gu: '(સલ્લલ્લાહુ અલયહિ વસલ્લમ)',
+  th: '(ศ็อลลัลลอฮุอะลัยฮิวะซัลลัม)'
 };
-const SYMBOLS = { '\uFDFA': 'pbuh', '\uFDFB': 'swt' };
+/* اللغات اللي مفيش لها صيغة محلية: الصيغة العربية معروفة ومقروءة في كتب المسلمين هناك */
+const PBUH_FALLBACK = '(صلى الله عليه وسلم)';
+const SWT = {
+  en: '(may He be glorified)', es: '(glorificado sea)', pt: '(glorificado seja)',
+  sw: '(alíyetukuka Yeye)', tr: '(yücedir O)', de: '(erhaben ist Er)',
+  nl: '(verheven is Hij)', cs: '(oslavený budiž)', bs: '(subhanehu ve teala)',
+  hr: '(subhanehu ve teala)', el: '(δοξασμένος είναι)', id: '(subhanahu wa ta\'ala)',
+  uz: '(subhonahu va taolo)', ha: '(subhanahu wa ta\'ala)', vi: '(vinh quang thay Người)'
+};
+const SWT_FALLBACK = '(سبحانه وتعالى)';
 function fixSymbols(str, lang) {
   let out = String(str);
-  const rep = PBUH[lang] || PBUH.en;
-  out = out.replace(/[\uFDFA\u0FDA\u0FDF]a?/g, rep);
-  out = out.replace(/[\uFDFB\u0FDB]/g, lang === 'en' ? '(may He be glorified)' : (lang === 'es' ? '(glorificado sea)' : '(سبحانه وتعالى)'));
+  out = out.replace(/[\uFDFA\u0FDA\u0FDF]a?/g, PBUH[lang] || PBUH_FALLBACK);
+  out = out.replace(/[\uFDFB\u0FDB]/g, SWT[lang] || SWT_FALLBACK);
   return out;
 }
 for (const book of books) {
