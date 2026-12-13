@@ -72,6 +72,24 @@ function TL(book, fn, extraCls = '') {
   }).join('');
 }
 
+
+/* مراجع الآيات: بنلفّها في <bdi dir="ltr"> عشان الأقواس والمدى ما يتقلبوش في نص RTL */
+const REF_RE = /(\[[^\[\]]{0,80}\p{Nd}[^\[\]]{0,80}\]|\([^()]{0,80}\p{Nd}[^()]{0,80}\))/gu;
+const REF_LIKE = /\p{Nd}\s*[:\-–—,،]/u;
+const VERSE_RE = /(\uFD3F[\s\S]{1,1200}?\uFD3E)/g;
+function wrapVerses(html) {
+  return html.replace(VERSE_RE, (m) => `<span class="quran">${m}</span>`);
+}
+const AR_LETTER = /[\u0621-\u064A\u0660-\u0669\u06F0-\u06F9\u0671]/;
+function wrapRefs(html) {
+  return html.replace(REF_RE, (m) => {
+    if (!REF_LIKE.test(m)) return m;
+    m = m.replace(/ /g, '\u00a0');   // مسافات غير قابلة للكسر + تمنع تقليب الأرقام
+    // مرجع فيه كلمة عربية: نعزله بس من غير ما نغيّر اتجاهه (يقرأ صح في RTL)
+    return AR_LETTER.test(m) ? `<bdi class="ref">${m}</bdi>` : `<bdi class="ref" dir="ltr">${m}</bdi>`;
+  });
+}
+
 function blocksOf(part) {
   return part.blocks || (part.paragraphs || []).map((p) => ({ type: 'text', text: p }));
 }
@@ -408,7 +426,7 @@ function partPage(book, index) {
     const part = loc(book, l).parts[index];
     const inner = blocksOf(part).map((b) => b.type === 'heading'
       ? `<h3>${esc(b.text)}</h3>`
-      : `<p>${esc(b.text)}</p>`).join('\n');
+      : `<p>${wrapVerses(wrapRefs(esc(b.text)))}</p>`).join('\n');
     return `<div class="body ploc" data-lang="${l}" lang="${l}" dir="${LANG_DIR[l]}"${l === 'ar' ? '' : ' hidden'}>
 ${inner}
     </div>`;

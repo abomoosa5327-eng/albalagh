@@ -1,3 +1,6 @@
+@font-face{font-family:'Amiri Quran';font-style:normal;font-weight:400;font-display:swap;
+  src:url(/fonts/AmiriQuran-400-ar.woff2) format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+08E3-08FF, U+200C-200E, U+FD3E-FD3F, U+FB50-FDFF, U+FE70-FEFC;}
 /* خطوط عربية — مولّدة بواسطة tools/getfonts.mjs */
 @font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;
   src:url(/fonts/Amiri-400-ar.woff2) format('woff2');
@@ -690,6 +693,12 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
   color:var(--head);font-family:var(--f-ui);font-weight:700;font-size:17px;cursor:pointer}
 .pickbtn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .pickbtn:active{transform:translateY(1px)}
+
+
+.quran{font-family:'Amiri Quran','Amiri',serif;font-feature-settings:'ss01'}
+/* ---------- مراجع الآيات: عزل اتجاه + منع الكسر ---------- */
+.ref{unicode-bidi:isolate;white-space:nowrap;display:inline-block;max-width:100%;overflow-wrap:normal}
+.ref[dir="ltr"]{direction:ltr}
 
 /* ---------- الأوردو (نستعليق) ---------- */
 [data-lang="ur"], :lang(ur) { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', var(--f-ui), serif; }
