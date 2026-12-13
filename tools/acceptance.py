@@ -1,29 +1,56 @@
 #!/usr/bin/env python3
 """اختبار القبول الإلزامي لكل كتاب قبل النشر (قاعدة حسام الدائمة).
-يفحص: رموز غريبة، محارف تحكم، توازن الأقواس ()[]«»""﴿﴾، مراجع الآيات، مسافات مكررة.
+يفحص: رموز غريبة، محارف تحكم، توازن الأقواس ()[]﴿﴾، مسافات مكررة.
 الاستخدام: python3 tools/acceptance.py books/*.json
+exit 1 لو فيه أي لغة فيها خطأ واحد.
 """
 import json,re,sys
-BAD={'Oslash':re.compile('Ø'),'stray-v':re.compile(r'(?:^|\s)v\s+[A-Za-z«"(\[]'),
-     'zwsp':re.compile('[\u200b\u200c\u200d\ufeff]'),'ctrl':re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f]'),
-     'dblspace':re.compile(r'  +'),'ref-rev':re.compile(r'[\(\[]\s*[\w\u0600-\u06FF ]{2,40}?\s(\d{1,3}):(\d{1,3})\s*[\)\]]')}
+
+# قوائم الترقيم في الأصل مكتوبة "1)" — مش خطأ أقواس (أرقام لاتينية أو هندية أو غيرها)
+DIG='0-9\u0660-\u0669\u06f0-\u06f9\u0966-\u096f\u09e6-\u09ef\u0a66-\u0a6f\u0ae6-\u0aef\u0b66-\u0b6f\u0be6-\u0bef\u0c66-\u0c6f\u0ce6-\u0cef\u0d66-\u0d6f\u0e50-\u0e59\u0ed0-\u0ed9'
+LIST=re.compile(r'(?:^|(?<=[\s;؛,،]))([' + DIG + r']{1,2})\)(?=\s)')
+LISTSTART=re.compile(r'^([' + DIG + r']{1,2})\)')
+# لغات بتستخدم حرف v ككلمة (التشيكي وغيره): ممنوع نعتبره رمز غريب
+LATIN_V={'cs','sk','pl','sl','hr','bs','sv','tr','vi','hu','ro','sq','de','nl','en','es','pt','fr','it','id','sw','ha','uz','tl','yo','om','ln','lg','rw','ak','bm','af','da','no','fi','et','lv','lt','ca','gl','eu','mt','is','cy','ga'}
+BAD={'Oslash':re.compile('\u00d8'),
+     'zwsp':re.compile('[\u200b\u200c\u200d\ufeff]'),
+     'ctrl':re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f]'),
+     'dblspace':re.compile(r'  +')}
+STRAYV=re.compile(r'(?:^|\s)v\s+[A-Za-z«"(\[]')
+PAIRS={')':'(',']':'[','\uFD3E':'\uFD3F'}
+
+def _balanced(t):
+    st=[]
+    for ch in t:
+        if ch in '([' or ch=='\uFD3F': st.append(ch)
+        elif ch in PAIRS:
+            if st and st[-1]==PAIRS[ch]: st.pop()
+            else: return False
+    return not st
+
+def unbalanced(t):
+    """بلوك فيه قوس مش متوازن. الترقيم (1) مستثنى: بنقبل البلوك لو اتوازن بعد شيل ترقيم القوائم."""
+    if _balanced(t): return False
+    return not _balanced(LIST.sub(lambda m:m.group(1)+' ', LISTSTART.sub(lambda m:m.group(1)+' ',t)))
+
 def check(path):
     d=json.load(open(path,encoding='utf-8')); out=[]
     for l,loc in d['locales'].items():
-        txt='\n'.join(b['text'] for p in loc['parts'] for b in p['blocks'])
-        c={k:len(v.findall(txt)) for k,v in BAD.items() if k!='ref-rev'}
-        c['paren']=sum(1 for p in loc['parts'] for b in p['blocks']
-                       if b['text'].count('(')!=b['text'].count(')') or b['text'].count('[')!=b['text'].count(']')
-                       or b['text'].count('\uFD3F')!=b['text'].count('\uFD3E'))
+        blocks=[b['text'] for p in loc['parts'] for b in p['blocks']]
+        txt='\n'.join(blocks)
+        c={k:len(v.findall(txt)) for k,v in BAD.items()}
+        if l not in LATIN_V: c['stray-v']=len(STRAYV.findall(txt))
+        c['paren']=sum(1 for b in blocks if unbalanced(b))
         out.append((l,c))
     return out
+
 if __name__=='__main__':
     bad=0
     for path in sys.argv[1:]:
         rows=check(path)
         fails=[(l,c) for l,c in rows if any(c.values())]
         print(f'{path}: locales={len(rows)} failing={len(fails)}')
-        for l,c in fails[:8]: print('   ',l,c)
+        for l,c in fails[:8]: print('   ',l,{k:v for k,v in c.items() if v})
         bad+=len(fails)
     print('TOTAL FAILING LOCALES:',bad)
     sys.exit(1 if bad else 0)
