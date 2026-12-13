@@ -680,6 +680,29 @@ for (const book of books) {
   }
 }
 
+/* ---------------- صفحة 404 ---------------- */
+function notFoundPage(books) {
+  const list = books.map((b) => `<li><a href="${bookUrl(b)}">${TL(b, (l) => bookTitle(b, l))}</a></li>`).join('');
+  const body = `<main class="wrap" style="padding:56px 0 40px;text-align:center">
+  <p style="font:800 clamp(64px,18vw,140px)/1 'Lalezar',sans-serif;color:#0B3A6C;margin:0">404</p>
+  <h1 style="margin:8px 0 6px">${T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada')}</h1>
+  <p class="hint" style="max-width:520px;margin:0 auto 26px">${T('الرابط اللي فتحته مش موجود أو اتغيّر. تقدر ترجع للكتب من هنا.',
+    'The link you opened does not exist or has changed. You can go back to the books from here.',
+    'El enlace que abriste no existe o ha cambiado. Puedes volver a los libros desde aquí.')}</p>
+  <p><a class="btn btn-navy" href="/">${T('رجوع للكتب', 'Back to the books', 'Volver a los libros')}</a></p>
+  <ul style="list-style:none;padding:0;margin:34px auto 0;max-width:420px;text-align:start">${list}</ul>
+</main>`;
+  return head({
+    titles: { ar: `${T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada')} — ${SITE.name}`, en: 'Page not found — ' + SITE.name, es: 'Página no encontrada — ' + SITE.name },
+    description: T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada'),
+    bodyClass: 'page-404'
+  }) + header() + body + footer() + settingsSheet() + searchSheet() +
+  `<script src="/i18n.js"></script>
+<script src="/app.js" defer></script>
+</body></html>`;
+}
+
+write('404.html', notFoundPage(books));
 write('index.html', homePage(books));
 for (const book of books) {
   write(path.join('book', book.slug, 'index.html'), bookPage(book));
