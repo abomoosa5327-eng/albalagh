@@ -42,7 +42,7 @@
     "ar": 9,
     "tg": 7,
     "resplit": false,
-    "why": "وحدات أقل من بلوكات العربي"
+    "why": "مش قادر أوصل لـ9 بلوكات (وصلت 7)"
    },
    {
     "part": 6,
@@ -336,8 +336,8 @@
     "part": 0,
     "ar": 3,
     "tg": 1,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ3 بلوكات (وصلت 1)"
    },
    {
     "part": 1,
@@ -382,7 +382,7 @@
     "why": "ok"
    }
   ],
-  "ok": true
+  "ok": false
  },
  {
   "lang": "nl",
@@ -783,8 +783,8 @@
     "part": 1,
     "ar": 44,
     "tg": 7,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ44 بلوكات (وصلت 30)"
    },
    {
     "part": 2,
@@ -822,7 +822,7 @@
     "why": "ok"
    }
   ],
-  "ok": true
+  "ok": false
  },
  {
   "lang": "gu",
@@ -996,8 +996,8 @@
     "part": 0,
     "ar": 3,
     "tg": 1,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ3 بلوكات (وصلت 1)"
    },
    {
     "part": 1,
@@ -1042,7 +1042,7 @@
     "why": "ok"
    }
   ],
-  "ok": true
+  "ok": false
  },
  {
   "lang": "om",
@@ -1114,7 +1114,7 @@
     "ar": 44,
     "tg": 1,
     "resplit": false,
-    "why": "وحدات أقل من بلوكات العربي"
+    "why": "مش قادر أوصل لـ44 بلوكات (وصلت 1)"
    },
    {
     "part": 2,
@@ -1127,22 +1127,22 @@
     "part": 3,
     "ar": 10,
     "tg": 4,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ10 بلوكات (وصلت 4)"
    },
    {
     "part": 4,
     "ar": 7,
     "tg": 2,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ7 بلوكات (وصلت 2)"
    },
    {
     "part": 5,
     "ar": 9,
     "tg": 4,
-    "resplit": true,
-    "why": "ok"
+    "resplit": false,
+    "why": "مش قادر أوصل لـ9 بلوكات (وصلت 4)"
    },
    {
     "part": 6,
@@ -1252,7 +1252,7 @@
     "ar": 9,
     "tg": 7,
     "resplit": false,
-    "why": "وحدات أقل من بلوكات العربي"
+    "why": "مش قادر أوصل لـ9 بلوكات (وصلت 7)"
    },
    {
     "part": 6,

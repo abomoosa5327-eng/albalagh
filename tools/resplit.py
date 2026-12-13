@@ -7,7 +7,7 @@ import json, re, sys
 
 OR, CL = '\uFD3F', '\uFD3E'
 SENT = re.compile(r'.+?(?:[.!?؟۔।…]["»”\)\]]*(?=\s|$)|$)', re.S)
-CLAUSE = re.compile(r'(?<=[,،;؛:])\s+')
+CLAUSE = re.compile(r'(?<=[,،;؛])\s+')
 
 def unit_spans(text, need):
     """وحدات على شكل (بداية، نهاية) في النص الأصلي."""
@@ -64,7 +64,13 @@ def merge_verses(text, spans):
             out.append((a, b))
     return out
 
+def _balanced(t):
+    """نفس منطق اختبار القبول: ترقيم القوائم (1) مش قوس مكسور."""
+    import acceptance
+    return not acceptance.unbalanced(t)
+
 def cut_points(ar_lens, spans, text, prot=()):
+    """نقط القطع: قريبة من نسب العربي + كل بلوك لازم يطلع متوازن الأقواس."""
     m, n = len(ar_lens), len(spans)
     lens = [b - a for a, b in spans]
     total_ar = sum(ar_lens) or 1
@@ -78,79 +84,76 @@ def cut_points(ar_lens, spans, text, prot=()):
         lo, hi = prev + 1, n - (m - i)
         if lo > hi:
             hi = lo
-        best_j, best_d = None, None
-        for j in range(lo, min(hi, n) + 1):
+        cands = sorted(range(lo, min(hi, n) + 1), key=lambda j: abs(cum[j] - target))
+        chosen = None
+        for j in cands:
+            start_pos = spans[prev][0] if prev < n else len(text)
             pos = spans[j][0] if j < n else len(text)
             if any(a < pos < b for a, b in prot):
                 continue
-            d = abs(cum[j] - target)
-            if best_d is None or d < best_d:
-                best_d, best_j = d, j
-        if best_j is None:
-            best_j = lo
-        cuts.append(best_j)
-        prev = best_j
+            if not _balanced(text[start_pos:pos]):
+                continue
+            chosen = j
+            break
+        if chosen is None:
+            chosen = cands[0]
+        cuts.append(chosen)
+        prev = chosen
     return cuts
 
+def _safe_cuts(block_text):
+    """نقط قطع داخل بلوك بحيث النصين يفضلوا متوازنين."""
+    out = []
+    for m in re.finditer(r'(?<=[.!?؟۔।…])\s+|(?<=[,،;؛])\s+', block_text):
+        i = m.end()
+        if 0 < i < len(block_text):
+            if _balanced(block_text[:i]) and _balanced(block_text[i:]):
+                out.append(i)
+    return out
+
 def resplit_part(ar_blocks, tg_blocks):
-    text = '\n'.join(b['text'].strip() for b in tg_blocks)
+    """مطابقة عدد بلوكات العربي: دمج بلوكات (آمن) وتقسيم عند نقاط متوازنة."""
+    texts = [b['text'].strip() for b in tg_blocks if b['text'].strip()]
     n_ar = len(ar_blocks)
-    if len(tg_blocks) == n_ar:
-        return [b['text'].strip() for b in tg_blocks], 'ok'
-    spans = merge_verses(text, unit_spans(text, n_ar))
-    # حماية: الآيات والأقواس والاقتباسات ما تتقسمش من جوه
-    prot = protected_spans(text)
+    if not texts:
+        return None, 'مفيش نص'
+    if len(texts) == n_ar:
+        return texts, 'ok'
+    # 1) لو عندنا بلوكات أكتر: ندمج الأقرب لنسب العربي
+    while len(texts) > n_ar:
+        total_ar = sum(len(b['text']) for b in ar_blocks) or 1
+        total = sum(len(t) for t in texts) or 1
+        best_i, best_d = 0, None
+        for i in range(len(texts) - 1):
+            merged_len = len(texts[i]) + len(texts[i + 1])
+            target_i = None
+            acc = 0
+            for k, b in enumerate(ar_blocks):
+                acc += len(b['text'])
+                if acc / total_ar * total >= sum(len(t) for t in texts[:i]):
+                    target_i = k
+                    break
+            d = abs(merged_len - (len(ar_blocks[min(target_i or 0, n_ar - 1)]['text'])))
+            if best_d is None or d < best_d:
+                best_d, best_i = d, i
+        texts = texts[:best_i] + [texts[best_i] + ' ' + texts[best_i + 1]] + texts[best_i + 2:]
+    # 2) لو بلوكات أقل: نقسم أطول بلوك عند نقطة متوازنة
     guard = 0
-    while len(spans) < n_ar and guard < 400:
+    while len(texts) < n_ar and guard < 400:
         guard += 1
-        best = None
-        for i, (a, b) in enumerate(spans):
-            if b - a < 12:
-                continue
-            cuts = [(a, p0) for p0, _ in [(a, None)]]  # placeholder
-            # الفراغات المسموحة جوه الوحدة = اللي بره مناطق الحماية
-            blocked = [(max(a, p0), min(b, p1)) for p0, p1 in prot if p0 < b and a < p1]
-            blocked.sort()
-            free, cur = [], a
-            for p0, p1 in blocked:
-                if p0 > cur:
-                    free.append((cur, p0))
-                cur = max(cur, p1)
-            if cur < b:
-                free.append((cur, b))
-            free = [f for f in free if f[1] - f[0] >= 12]
-            if not free:
-                continue
-            f = max(free, key=lambda x: x[1] - x[0])
-            if best is None or (f[1] - f[0]) > best[0]:
-                best = (f[1] - f[0], i, f)
-        if not best:
+        cands = [(len(t), i) for i, t in enumerate(texts) if _safe_cuts(t)]
+        if not cands:
             break
-        _, i, (fa, fb) = best
-        a, b = spans[i]
-        mid = fa + (fb - fa) // 2
-        sp = text.rfind(' ', fa + 1, mid)
-        if sp <= fa:
-            sp = mid
-        spans = spans[:i] + [(a, sp), (sp, b)] + spans[i + 1:]
-    if len(spans) < n_ar:
-        return None, 'وحدات أقل من بلوكات العربي'
-    cuts = cut_points([len(b['text']) for b in ar_blocks], spans, text, prot)
-    segs, prev = [], 0
-    for c in cuts + [len(spans)]:
-        a = spans[prev][0]
-        b = spans[c - 1][1] if c > 0 else a
-        segs.append(text[a:b].strip())
-        prev = c
-    if len(segs) != n_ar or any(not s for s in segs):
-        return None, 'تقسيم فاشل'
-    if any(seg.count(OR) != seg.count(CL) for seg in segs):
-        return None, 'قطع جوه آية'
-    joined = re.sub(r'\s+', '', ''.join(segs))
-    orig = re.sub(r'\s+', '', text)
-    if joined != orig:
-        return None, 'النص اتغير'
-    return segs, 'ok'
+        _, i = max(cands)
+        t = texts[i]
+        cuts = _safe_cuts(t)
+        mid = cuts[len(cuts) // 2]
+        texts = texts[:i] + [t[:mid].strip(), t[mid:].strip()] + texts[i + 1:]
+    if len(texts) != n_ar:
+        return None, f'مش قادر أوصل لـ{n_ar} بلوكات (وصلت {len(texts)})'
+    if any(not _balanced(t) for t in texts):
+        return None, 'قوس مكسور بعد التقسيم'
+    return texts, 'ok'
 
 def run(book_path='books/risala-wahida.json', langs=None, apply=False):
     book = json.load(open(book_path, encoding='utf-8'))
