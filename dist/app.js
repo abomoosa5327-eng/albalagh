@@ -924,7 +924,10 @@
 
     var cls2 = $('#copyLangSel2');
     if (cls2) {
-      cls2.value = loadCopyLang() || 'ar';
+      var opts2 = Array.prototype.map.call(cls2.options, function (o) { return o.value; });
+      var want = loadCopyLang();
+      if (!want || opts2.indexOf(want) < 0) want = opts2.indexOf(currentLang()) >= 0 ? currentLang() : opts2[0];
+      cls2.value = want;
       cls2.addEventListener('change', function () { saveCopyLang(this.value); });
     }
     var clsInit = $('#copyLangSel');

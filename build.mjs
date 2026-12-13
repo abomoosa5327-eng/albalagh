@@ -419,7 +419,7 @@ ${inner}
   };
   const pagerItem = (l, i, kind) => {
     if (i < 0 || i >= loc(book, l).parts.length) {
-      return `<span class="pager-empty loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${PAGER_LABEL[kind][l]}</span>`;
+      return `<span class="pager-empty loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${PAGER_LABEL[kind][l] || PAGER_LABEL[kind].en}</span>`;
     }
     const title = loc(book, l).parts[i].title;
     return `<a class="loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'} href="${partUrl(book, i)}">${kind === 'prev'
