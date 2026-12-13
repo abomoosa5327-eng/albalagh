@@ -15,5 +15,5 @@ for lang, loc in b['locales'].items():
         cases.append({'key': f'{lang}:{i+1}', 'lang': lang, 'part': i+1,
                       'page': f'/home/sandbox/albalagh/dist/book/{bid}/{i+1}/index.html',
                       'expected': exp})
-json.dump(cases, open('/tmp/copy_cases.json', 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump(cases, open(sys.argv[2] if len(sys.argv)>2 else '/tmp/copy_cases.json', 'w', encoding='utf-8'), ensure_ascii=False)
 print('cases', len(cases), 'book', bid)

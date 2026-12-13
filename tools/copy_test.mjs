@@ -4,7 +4,7 @@ import http from 'node:http';
 import path from 'node:path';
 
 const ROOT = '/home/sandbox/albalagh/dist';
-const CASES = '/tmp/copy_cases.json';
+const CASES = process.argv[4] || '/tmp/copy_cases.json';
 const OUT = process.argv[2] || '/tmp/copy_results.jsonl';
 const LIMIT = +(process.argv[3] || 60);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
