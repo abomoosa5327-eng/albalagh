@@ -1,0 +1,410 @@
+{
+"am": {
+"pages": 23,
+"kept": 17,
+"dropped": 6,
+"paras": 92,
+"chars": 9904,
+"verses": 7
+},
+"ar": {
+"pages": 37,
+"kept": 23,
+"dropped": 14,
+"paras": 84,
+"chars": 14258,
+"verses": 6
+},
+"as": {
+"pages": 27,
+"kept": 26,
+"dropped": 1,
+"paras": 116,
+"chars": 16038,
+"verses": 10
+},
+"bg": {
+"pages": 10,
+"kept": 8,
+"dropped": 2,
+"paras": 78,
+"chars": 10115,
+"verses": 0
+},
+"bn": {
+"pages": 28,
+"kept": 25,
+"dropped": 3,
+"paras": 114,
+"chars": 14734,
+"verses": 10
+},
+"bs": {
+"pages": 20,
+"kept": 19,
+"dropped": 1,
+"paras": 41,
+"chars": 15078,
+"verses": 0
+},
+"cs": {
+"pages": 6,
+"kept": 5,
+"dropped": 1,
+"paras": 9,
+"chars": 13119,
+"verses": 0
+},
+"de": {
+"pages": 28,
+"kept": 25,
+"dropped": 3,
+"paras": 143,
+"chars": 16628,
+"verses": 7
+},
+"el": {
+"pages": 19,
+"kept": 15,
+"dropped": 4,
+"paras": 16,
+"chars": 18039,
+"verses": 4
+},
+"en": {
+"pages": 37,
+"kept": 23,
+"dropped": 14,
+"paras": 75,
+"chars": 12117,
+"verses": 5
+},
+"es": {
+"pages": 31,
+"kept": 28,
+"dropped": 3,
+"paras": 77,
+"chars": 11827,
+"verses": 6
+},
+"fi": {
+"pages": 11,
+"kept": 10,
+"dropped": 1,
+"paras": 84,
+"chars": 18033,
+"verses": 0
+},
+"fr": {
+"pages": 27,
+"kept": 23,
+"dropped": 4,
+"paras": 67,
+"chars": 12114,
+"verses": 6
+},
+"gu": {
+"pages": 19,
+"kept": 15,
+"dropped": 4,
+"paras": 16,
+"chars": 15467,
+"verses": 0
+},
+"ha": {
+"pages": 18,
+"kept": 14,
+"dropped": 4,
+"paras": 17,
+"chars": 17047,
+"verses": 5
+},
+"hr": {
+"pages": 19,
+"kept": 13,
+"dropped": 6,
+"paras": 13,
+"chars": 15254,
+"verses": 3
+},
+"id": {
+"pages": 23,
+"kept": 21,
+"dropped": 2,
+"paras": 65,
+"chars": 16053,
+"verses": 0
+},
+"it": {
+"pages": 13,
+"kept": 12,
+"dropped": 1,
+"paras": 115,
+"chars": 11697,
+"verses": 0
+},
+"ja": {
+"pages": 17,
+"kept": 1,
+"dropped": 16,
+"paras": 4,
+"chars": 399,
+"verses": 0
+},
+"km": {
+"pages": 17,
+"kept": 16,
+"dropped": 1,
+"paras": 83,
+"chars": 20825,
+"verses": 3
+},
+"kn": {
+"pages": 24,
+"kept": 18,
+"dropped": 6,
+"paras": 100,
+"chars": 14065,
+"verses": 0
+},
+"ko": {
+"pages": 33,
+"kept": 28,
+"dropped": 5,
+"paras": 85,
+"chars": 7475,
+"verses": 0
+},
+"ku": {
+"pages": 20,
+"kept": 18,
+"dropped": 2,
+"paras": 159,
+"chars": 13609,
+"verses": 10
+},
+"lg": {
+"pages": 22,
+"kept": 20,
+"dropped": 2,
+"paras": 73,
+"chars": 15914,
+"verses": 0
+},
+"lt": {
+"pages": 35,
+"kept": 33,
+"dropped": 2,
+"paras": 95,
+"chars": 11996,
+"verses": 6
+},
+"mk": {
+"pages": 29,
+"kept": 28,
+"dropped": 1,
+"paras": 57,
+"chars": 12680,
+"verses": 0
+},
+"ml": {
+"pages": 36,
+"kept": 34,
+"dropped": 2,
+"paras": 149,
+"chars": 17634,
+"verses": 0
+},
+"ne": {
+"pages": 28,
+"kept": 18,
+"dropped": 10,
+"paras": 45,
+"chars": 12306,
+"verses": 0
+},
+"nl": {
+"pages": 22,
+"kept": 20,
+"dropped": 2,
+"paras": 105,
+"chars": 13065,
+"verses": 6
+},
+"no": {
+"pages": 28,
+"kept": 24,
+"dropped": 4,
+"paras": 94,
+"chars": 8159,
+"verses": 0
+},
+"om": {
+"pages": 23,
+"kept": 18,
+"dropped": 5,
+"paras": 23,
+"chars": 14588,
+"verses": 10
+},
+"pl": {
+"pages": 13,
+"kept": 11,
+"dropped": 2,
+"paras": 49,
+"chars": 14638,
+"verses": 2
+},
+"ps": {
+"pages": 18,
+"kept": 15,
+"dropped": 3,
+"paras": 30,
+"chars": 17283,
+"verses": 6
+},
+"pt": {
+"pages": 37,
+"kept": 23,
+"dropped": 14,
+"paras": 76,
+"chars": 14542,
+"verses": 0
+},
+"ro": {
+"pages": 28,
+"kept": 23,
+"dropped": 5,
+"paras": 112,
+"chars": 14135,
+"verses": 0
+},
+"si": {
+"pages": 26,
+"kept": 21,
+"dropped": 5,
+"paras": 71,
+"chars": 16304,
+"verses": 0
+},
+"sk": {
+"pages": 35,
+"kept": 31,
+"dropped": 4,
+"paras": 125,
+"chars": 13070,
+"verses": 0
+},
+"sq": {
+"pages": 31,
+"kept": 30,
+"dropped": 1,
+"paras": 93,
+"chars": 19387,
+"verses": 0
+},
+"sr": {
+"pages": 32,
+"kept": 31,
+"dropped": 1,
+"paras": 90,
+"chars": 11490,
+"verses": 0
+},
+"sv": {
+"pages": 32,
+"kept": 30,
+"dropped": 2,
+"paras": 118,
+"chars": 12488,
+"verses": 18
+},
+"sw": {
+"pages": 16,
+"kept": 14,
+"dropped": 2,
+"paras": 22,
+"chars": 15956,
+"verses": 1
+},
+"ta": {
+"pages": 34,
+"kept": 31,
+"dropped": 3,
+"paras": 96,
+"chars": 21176,
+"verses": 0
+},
+"tg": {
+"pages": 25,
+"kept": 13,
+"dropped": 12,
+"paras": 26,
+"chars": 6561,
+"verses": 0
+},
+"th": {
+"pages": 19,
+"kept": 15,
+"dropped": 4,
+"paras": 16,
+"chars": 17992,
+"verses": 3
+},
+"tl": {
+"pages": 37,
+"kept": 0,
+"dropped": 37,
+"paras": 0,
+"chars": 0,
+"verses": 0
+},
+"tr": {
+"pages": 22,
+"kept": 19,
+"dropped": 3,
+"paras": 29,
+"chars": 15898,
+"verses": 8
+},
+"ug": {
+"pages": 27,
+"kept": 25,
+"dropped": 2,
+"paras": 99,
+"chars": 20529,
+"verses": 4
+},
+"uz": {
+"pages": 8,
+"kept": 7,
+"dropped": 1,
+"paras": 83,
+"chars": 16866,
+"verses": 10
+},
+"vi": {
+"pages": 23,
+"kept": 18,
+"dropped": 5,
+"paras": 23,
+"chars": 18602,
+"verses": 4
+},
+"yo": {
+"pages": 16,
+"kept": 13,
+"dropped": 3,
+"paras": 13,
+"chars": 15260,
+"verses": 3
+},
+"zh": {
+"pages": 21,
+"kept": 18,
+"dropped": 3,
+"paras": 157,
+"chars": 5772,
+"verses": 0
+}
+}
