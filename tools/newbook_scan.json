@@ -1,0 +1,402 @@
+[
+ {
+  "lang": "am",
+  "chars": 10839,
+  "items": 44,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "ar",
+  "chars": 10631,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": true,
+  "arabic_ratio": 0.79
+ },
+ {
+  "lang": "as",
+  "chars": 18168,
+  "items": 40,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "az",
+  "chars": 11594,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "bg",
+  "chars": 1850,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.04
+ },
+ {
+  "lang": "bm",
+  "chars": 11674,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "bn",
+  "chars": 15048,
+  "items": 44,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "bs",
+  "chars": 15913,
+  "items": 40,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "cs",
+  "chars": 14218,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "de",
+  "chars": 21035,
+  "items": 44,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "el",
+  "chars": 11149,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.76
+ },
+ {
+  "lang": "en",
+  "chars": 18083,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "es",
+  "chars": 19638,
+  "items": 1,
+  "maxN": 32,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "fa",
+  "chars": 16090,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.74
+ },
+ {
+  "lang": "fr",
+  "chars": 20400,
+  "items": 14,
+  "maxN": 44,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "ha",
+  "chars": 15970,
+  "items": 27,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "hi",
+  "chars": 19113,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "hr",
+  "chars": 15213,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "hu",
+  "chars": 10932,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.77
+ },
+ {
+  "lang": "id",
+  "chars": 22135,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "it",
+  "chars": 1512,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.05
+ },
+ {
+  "lang": "ka",
+  "chars": 16519,
+  "items": 43,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "ku",
+  "chars": 18069,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.81
+ },
+ {
+  "lang": "ky",
+  "chars": 0,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "lg",
+  "chars": 1220,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.02
+ },
+ {
+  "lang": "ln",
+  "chars": 11694,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.72
+ },
+ {
+  "lang": "ms",
+  "chars": 11687,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "nl",
+  "chars": 18482,
+  "items": 43,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "om",
+  "chars": 11683,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "ps",
+  "chars": 11683,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "pt",
+  "chars": 17765,
+  "items": 43,
+  "maxN": 44,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "ro",
+  "chars": 20516,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "ru",
+  "chars": 17932,
+  "items": 46,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "rw",
+  "chars": 11606,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "si",
+  "chars": 11561,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "sq",
+  "chars": 11665,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "sv",
+  "chars": 11628,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "sw",
+  "chars": 11409,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.74
+ },
+ {
+  "lang": "ta",
+  "chars": 11618,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "tg",
+  "chars": 11657,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "th",
+  "chars": 1416,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.04
+ },
+ {
+  "lang": "tl",
+  "chars": 22166,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "tr",
+  "chars": 11631,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "ug",
+  "chars": 16885,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.85
+ },
+ {
+  "lang": "uk",
+  "chars": 11294,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.75
+ },
+ {
+  "lang": "ur",
+  "chars": 17418,
+  "items": 44,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.75
+ },
+ {
+  "lang": "uz",
+  "chars": 11040,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.77
+ },
+ {
+  "lang": "vi",
+  "chars": 18265,
+  "items": 41,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.0
+ },
+ {
+  "lang": "yo",
+  "chars": 11670,
+  "items": 45,
+  "maxN": 45,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.73
+ },
+ {
+  "lang": "zh",
+  "chars": 5447,
+  "items": 0,
+  "maxN": 0,
+  "arabic_fallback": false,
+  "arabic_ratio": 0.01
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "lang": "am",
+  "title": "እስልምና",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ar",
+  "title": "الإسلام - نبذة موجزة عن الإسلام كما جاء في القرآن الكريم والسنة النبوية",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "as",
+  "title": "ইছলাম",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "bn",
+  "title": "আল-ইসলাম",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "bs",
+  "title": "Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "cs",
+  "title": "Islám",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "de",
+  "title": "Der Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "en",
+  "title": "Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "es",
+  "title": "El Islam.",
+  "items": 40,
+  "missing": [],
+  "parts": 0,
+  "skipped": true
+ },
+ {
+  "lang": "fa",
+  "title": "اسلام رساله ای مختصر دربارهٔ اسلام، بر اساس قرآن کریم و سنت نبوی",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "fr",
+  "title": "L'Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ha",
+  "title": "MUSULUNCI",
+  "items": 43,
+  "missing": [
+   14,
+   37
+  ],
+  "parts": 0,
+  "skipped": true
+ },
+ {
+  "lang": "hi",
+  "title": "इस्लाम",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "hr",
+  "title": "Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "id",
+  "title": "Agama Islam Risalah singkat tentang Islam berdasarkan Al-Qur`ān Al-Karīm dan As-Sunnah An-Nabawiyyah",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ka",
+  "title": "ისლამი ისლამის მოკლე აღწერა ისე, როგორც მოვიდა ის ყურანსა და სუნნაში",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ku",
+  "title": "‫ئیسلام",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "nl",
+  "title": "De Islam",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ps",
+  "title": "الإسلام - نبذة موجزة عن الإسلام كما جاء في القرآن الكريم والسنة النبوية",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "pt",
+  "title": "O ISLAM UM BREVE GUIA SOBRE O ISLAM CONFORME CONSTA NO ALCORÃO E NA SUNNAH PROFÉTICA",
+  "items": 44,
+  "missing": [],
+  "parts": 0,
+  "skipped": true
+ },
+ {
+  "lang": "ro",
+  "title": "Islamul",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ru",
+  "title": "Ислам Коротко об исламе на основе Корана и Сунны",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "tl",
+  "title": "Ang Islām Isang pinaigsing polyeto tungkol sa Islām kung paanong nasaad sa Marangal na Qur'ān at Pampropetang Sunnah.",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "ur",
+  "title": "اسلام مذہب اسلام کا ایک مختصر تعارف قرآن کریم اور سنت نبوی کی روشنی میں",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ },
+ {
+  "lang": "vi",
+  "title": "ISLAM",
+  "items": 45,
+  "missing": [],
+  "parts": 5
+ }
+]
