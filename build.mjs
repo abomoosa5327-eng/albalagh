@@ -20,8 +20,14 @@ const LANG_LABEL = {
   fa: 'فارسی', bn: 'বাংলা', zh: '中文', de: 'Deutsch', it: 'Italiano', nl: 'Nederlands',
   sv: 'Svenska', cs: 'Čeština', sq: 'Shqip', hu: 'Magyar', uk: 'Українська', bs: 'Bosanski',
   ps: 'پښتو', ka: 'ქართული', am: 'አማርኛ', as: 'অসমীয়া', th: 'ไทย', vi: 'Tiếng Việt',
-  tl: 'Tagalog', si: 'සිංහල', ug: 'ئۇيغۇرچە', bm: 'Bamanankan', ak: 'Akan', ku: 'Kurdî'
+  tl: 'Tagalog', si: 'සිංහල', ug: 'ئۇيغۇرچە', bm: 'Bamanankan', ak: 'Akan', ku: 'Kurdî',
+  gu: 'ગુજરાતી', ha: 'Hausa', ln: 'Lingála', lg: 'Luganda', rw: 'Kinyarwanda', ky: 'Кыргызча',
+  tg: 'Тоҷикӣ', az: 'Azərbaycanca', ro: 'Română', bg: 'Български', af: 'Afrikaans',
+  mn: 'Монгол', my: 'မြန်မာ', ne: 'नेपाली', uz: 'Oʻzbekcha', yo: 'Yorùbá', sn: 'chiShona',
+  wo: 'Wolof', om: 'Oromoo', ff: 'Fulfulde', ig: 'Igbo', kn: 'ಕನ್ನಡ', ta: 'தமிழ்', te: 'తెలుగు',
+  hr: 'Hrvatski', lt: 'Lietuvių', fi: 'Suomi', da: 'Dansk', mg: 'Malagasy', mn2: 'x'
 };
+delete LANG_LABEL.mn2;
 const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
 const LANG_DIR = new Proxy({}, { get: (t, k) => (RTL.indexOf(String(k)) >= 0 ? 'rtl' : 'ltr') });
 function contentLangs(book) { return Object.keys(book.locales); }
