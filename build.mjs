@@ -368,6 +368,7 @@ function bookPage(book) {
   const ar = loc(book, 'ar');
   const partsData = {};
   contentLangs(book).forEach((l) => { partsData[l] = loc(book, l).parts.map((p) => partText(p)); });
+  for (const [l, arr] of Object.entries(partsData)) write(path.join('book', book.slug, 'parts', l + '.json'), JSON.stringify(arr));
 
   const rows = ar.parts.map((p, i) => `<li class="part-row">
     <a class="part-item" href="${partUrl(book, i)}">
@@ -408,7 +409,7 @@ ${footer()}
 ${settingsSheet()}
 ${searchSheet()}
 ${langPicker()}
-<script type="application/json" id="partsData">${JSON.stringify(partsData)}</script>
+<script type="application/json" id="partsBase">{"base":"/book/${book.slug}/parts/"}</script>
 <script src="/i18n.js"></script>
 <script src="/app.js" defer></script>
 </body></html>`;
@@ -614,7 +615,15 @@ write('vercel.json', JSON.stringify({
   trailingSlash: false,
   headers: [
     { source: '/fonts/(.*)', headers: [{ key: 'Cache-Control', value: 'public,max-age=31536000,immutable' }] },
-    { source: '/assets/(.*)', headers: [{ key: 'Cache-Control', value: 'public,max-age=604800' }] }
+    { source: '/assets/(.*)', headers: [{ key: 'Cache-Control', value: 'public,max-age=604800' }] },
+    { source: '/(.*)', headers: [
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
+      { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+      { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' }
+    ] }
   ]
 }, null, 2));
 
@@ -703,7 +712,7 @@ for (const book of books) {
 write('sw.js', `const CACHE = 'albalagh-v3';
 const PRECACHE = ${JSON.stringify(precache)};
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => Promise.all(PRECACHE.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));

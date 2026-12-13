@@ -908,6 +908,25 @@
     var pdEl = document.getElementById('partsData');
     var partsData = null;
     if (pdEl) { try { partsData = JSON.parse(pdEl.textContent); } catch (e) { partsData = null; } }
+    /* نص الأجزاء بيتحمّل عند الطلب لكل لغة (بدل ما كان محشور في الصفحة) */
+    var pbEl = document.getElementById('partsBase');
+    var partsBase = null;
+    if (pbEl) { try { partsBase = JSON.parse(pbEl.textContent).base; } catch (e) { partsBase = null; } }
+    var partsCache = {};
+    function getPartText(lang, idx, cb) {
+      if (partsData) { cb((partsData[lang] || partsData.ar || [])[idx] || ''); return; }
+      if (!partsBase) { cb(''); return; }
+      var key = lang;
+      if (partsCache[key]) { cb(partsCache[key][idx] || ''); return; }
+      fetch(partsBase + encodeURIComponent(lang) + '.json').then(function (r) { return r.json(); })
+        .then(function (arr) { partsCache[key] = arr; cb(arr[idx] || ''); })
+        .catch(function () {
+          if (lang === 'ar') { cb(''); return; }
+          fetch(partsBase + 'ar.json').then(function (r) { return r.json(); })
+            .then(function (arr) { partsCache[key] = arr; cb(arr[idx] || ''); })
+            .catch(function () { cb(''); });
+        });
+    }
     $$('[data-copy-part]').forEach(function (btn) {
       btn.addEventListener('click', function (e) {
         e.preventDefault();
@@ -915,10 +934,11 @@
         var idx = parseInt(btn.getAttribute('data-copy-part'), 10) - 1;
         var cls = $('#copyLangSel2') || $('#copyLangSel');
         var l = cls ? cls.value : (loadCopyLang() || 'ar');
-        var text = partsData ? ((partsData[l] || partsData.ar || [])[idx] || '') : '';
-        if (!text) { toast(msg('copyFail')); return; }
-        copyText(text).then(function () { toast(msg('copiedPart')); })
-          .catch(function () { toast(msg('copyFail')); });
+        getPartText(l, idx, function (text) {
+          if (!text) { toast(msg('copyFail')); return; }
+          copyText(text).then(function () { toast(msg('copiedPart')); })
+            .catch(function () { toast(msg('copyFail')); });
+        });
       });
     });
 
