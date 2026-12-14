@@ -38,18 +38,29 @@ def toc_titles(pages, probe=6):
             if m:
                 t=re.sub(r'\s+',' ',m.group(1)).strip(' .')
                 if len(t)>=8: titles.append(t)
-    if titles: return titles
+    if titles: return titles, 0
+    KEYS=['содржина','содержание','indice','índice','sommaire','contents','table of contents',
+          'فهرس','محتويات','المحتويات','içindekiler','目录','目錄','สารบัญ','មាតិកា','daftar isi',
+          'inhoud','treść','sadržaj','tartalom','cuprins','περιεχόμενα','mundarija','nội dung','o daɗde']
+    for p_i, p in enumerate(pages[:probe]):
+        low=p.lower()
+        if any(k in low for k in KEYS):
+            lines=[re.sub(r'\s+',' ',l).strip() for l in p.split('\n')]
+            cand=[l for l in lines if 8 <= len(l) <= 80 and not any(k in l.lower() for k in KEYS)]
+            if cand: return cand, p_i
     # صفحة الفهرس = أكتر صفحة فيها أسطر قصيرة
     best=None; bestn=0
     for i,p in enumerate(pages[:probe]):
         lines=[re.sub(r'\s+',' ',l).strip() for l in p.split('\n')]
         cand=[l for l in lines if 8 <= len(l) <= 80]
         if len(cand) > bestn: bestn=len(cand); best=cand
-    return best or []
+    return (best or []), 0
 
 def build(pdf, lang, want, cache_dir):
     pages=ocr_all(pdf, lang, cache_dir)
-    titles=toc_titles(pages)
+    titles, toc_page = toc_titles(pages)
+    titles=[re.sub(r'\s*[\"\'“”«»\(\)\-–—\d]{1,3}\s*$','',t).strip() for t in titles]
+    titles=[t for t in titles if len(t)>=8]
     if len(titles)<want:
         return None, f'toc-{len(titles)}'
     titles=titles[:want]
@@ -58,7 +69,7 @@ def build(pdf, lang, want, cache_dir):
         k=norm(t)[:26]
         pos=None
         for i,p in enumerate(pages):
-            if i < 2: continue
+            if i <= toc_page: continue
             if k and k in norm(p):
                 pos=i; break
         starts.append(pos)
