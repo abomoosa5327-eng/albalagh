@@ -29,7 +29,7 @@ def clean(path, out, drop_headers=()):
             if m and len(m.group(3)) > 3:
                 keep[i] = m.group(1) + m.group(3)
         newpages.append('\n'.join(keep))
-    txt = BIDI.sub('', '\f'.join(newpages))
+    txt = BIDI.sub('', '\f'.join(newpages)).replace('\f', '\n\n')
     txt = re.sub(r'([A-Za-zÀ-ÿ])-\n([a-zà-ÿ])', r'\1\2', txt)
     # تصليح الحروف الكبيرة المتباعدة (small caps) في العناوين
     for _ in range(4):
