@@ -1,0 +1,164 @@
+{
+ "es": {
+  "parts": 5,
+  "blocks": 468,
+  "chars": 201588,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1- La palabra del monoteísmo (No hay dio",
+   "4- Los pilares del Islam",
+   "5- Los pilares de la fe:",
+   "6- Las enseñanzas del Islam y sus modale"
+  ]
+ },
+ "ff": {
+  "parts": 7,
+  "blocks": 294,
+  "chars": 188988,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1- Konngol Tawhiid (La Ilaha Illa",
+   "2- Muhammadu ko nulaaɗo Allah:",
+   "3- Muhamadu Nelaaɗo Alla woni",
+   "4- Tugaale Islaamu ɗen:",
+   "5- Tugaale gomɗinal ngal:",
+   "6- Tinndinooje e jikkuuji Lislaamu"
+  ]
+ },
+ "fr": {
+  "parts": 7,
+  "blocks": 233,
+  "chars": 239023,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1 - La Parole du monothéisme : Il n'est",
+   "2- Mouḥammad, le Messager d'Allah :",
+   "3 - Mouḥammad, le Messager d'Allah",
+   "4 - Les piliers de l'Islam :",
+   "5 - Les piliers de la foi :",
+   "6 - Les enseignements de l'Islam et ses"
+  ]
+ },
+ "ha": {
+  "parts": 7,
+  "blocks": 383,
+  "chars": 144698,
+  "how": "body",
+  "titles": [
+   "Intro",
+   "1- DALILIN SHAHADAR CEWA (BABU ABIN",
+   "2- MUHAMMADU MANZON ALLAH NE:",
+   "3-MUHAMMADU               MANZON        ",
+   "4- Rukunnan Musulunci",
+   "5-RUKUNNAN IMANI",
+   "6- KOYARWA DA LADUBBAN MUSULUNCI"
+  ]
+ },
+ "hi": {
+  "parts": 7,
+  "blocks": 87,
+  "chars": 142246,
+  "how": "body",
+  "titles": [
+   "Intro",
+   "1- इस्लतम की उन मल",
+   "2- जहताँ र्क संभव हो, संबक्षप्त से कतम ल",
+   "3- इस्लतम को उसके मल",
+   "4- अली बिन अिू र्तबलि",
+   "5- ईमान के स्तंभ",
+   "6- इस्लाम़ी लशक्षाए ाँ तर्ा इस्लाम़ी आचर"
+  ]
+ },
+ "mos": {
+  "parts": 6,
+  "blocks": 306,
+  "chars": 219706,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1-Wẽn-yembgã koεεgã, lɑɑ ɭlɑɑhɑ ɩllɑl",
+   "3-A Mʋhammad sẽn yaa Wẽnd Tẽn-",
+   "4-Lɩslaoongã zẽng-raadã",
+   "5- Sɩd-kũunã zeng-raadã",
+   "6-Lɩslaoongã sɑglsã la a zʋgdo"
+  ]
+ },
+ "ru": {
+  "parts": 3,
+  "blocks": 272,
+  "chars": 150684,
+  "how": "body",
+  "titles": [
+   "Intro",
+   "3) ‘Усман ибн ‘Аффан;",
+   "4. Поведение некоторых мусульман и их не"
+  ]
+ },
+ "sw": {
+  "parts": 0,
+  "how": "none"
+ },
+ "tl": {
+  "parts": 7,
+  "blocks": 537,
+  "chars": 256916,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1. Ang Kahulugan ng Pangungusap",
+   "2. Si Muḥammad, ang Sugo ni Allāh",
+   "3. Si Muḥammad, ang Sugo ni Allāh",
+   "4. Ang mga Haligi ng Islām",
+   "5. Ang mga Haligi ng",
+   "6. Ang mga Katuruan ng Islām at ang"
+  ]
+ },
+ "ur": {
+  "parts": 0,
+  "how": "none"
+ },
+ "vi": {
+  "parts": 7,
+  "blocks": 628,
+  "chars": 232585,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "1- Lời Tawhid “Laa i laa ha il lol loh”",
+   "2- Muhammad là Thiên Sứ của",
+   "3- Muhammad Thiên Sứ của Allah",
+   "4- Các trụ cột của Islam",
+   "5- Các trụ cột của Iman (đức tin)",
+   "6- Giáo dục và đạo đức Islam"
+  ]
+ },
+ "yo": {
+  "parts": 4,
+  "blocks": 779,
+  "chars": 393693,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "3- Wipe àwọn ọna ipepe mìíràn, gẹgẹ bii ",
+   "4- Awọn origun Isilaamu.",
+   "5- AWỌN ORIGUN IGBAGBỌ \" ..............."
+  ]
+ },
+ "zh": {
+  "parts": 6,
+  "blocks": 453,
+  "chars": 107885,
+  "how": "page",
+  "titles": [
+   "Intro",
+   "2-真主命令我们传达祂的宗教和启示，如同祂降示的一样。没有命令我们",
+   "3- 穆罕默德是真主的使者（封印的",
+   "4- 伊斯兰的支柱",
+   "5- 信仰的要素",
+   "6- 伊斯兰教教义和道德"
+  ]
+ }
+}
