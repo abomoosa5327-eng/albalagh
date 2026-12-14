@@ -69,6 +69,7 @@ for p in parts:
                 p['blocks'][i] = b.replace(a, c)
                 log.append({'part': p['title'], 'from': a[:40], 'to': c[:40]})
 for p in parts:
+    p['title'] = re.sub(r'\s+([:،؛.])', r'\1', p['title']).strip()
     p['blocks'] = [{'text': b} for b in p['blocks']]
 if log:
     import os

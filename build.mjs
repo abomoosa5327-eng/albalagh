@@ -373,7 +373,7 @@ function bookPage(book) {
   const rows = ar.parts.map((p, i) => `<li class="part-row">
     <a class="part-item" href="${partUrl(book, i)}">
       <span class="pnum">${i + 1}</span>
-      <span class="ptxt"><span class="porig">${TL(book, (l) => loc(book, l).parts[i].title)}</span>
+      <span class="ptxt">${ar.parts[i].sub ? `<span class="porig">${TL(book, (l) => loc(book, l).parts[i].title)}</span>` : ''}
       <h3>${TL(book, (l) => loc(book, l).parts[i].sub || loc(book, l).parts[i].title)}</h3></span>
       <span class="chev" aria-hidden="true">‹</span>
     </a>
