@@ -29,7 +29,7 @@ const LANG_LABEL = {
   mk: 'Македонски', lo: 'ລາວ', ml: 'മലയാളം', mos: 'Mooré', pl: 'Polski', prs: 'دری', sr: 'Српски', mn2: 'x'
 };
 delete LANG_LABEL.mn2;
-Object.assign(LANG_LABEL, { km: 'ខ្មែរ', kn: 'ಕನ್ನಡ' });
+Object.assign(LANG_LABEL, { km: 'ខ្មែរ', kn: 'ಕನ್ನಡ', ja: '日本語', ko: '한국어', sk: 'Slovenčina', no: 'Norsk' });
 const LANG_NAME = (l) => LANG_LABEL[l] || l;
 const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
 const LANG_DIR = new Proxy({}, { get: (t, k) => (RTL.indexOf(String(k)) >= 0 ? 'rtl' : 'ltr') });
