@@ -50,6 +50,9 @@ def build(pdf, tess_lang, want, ar_titles, cache):
             if pno == c['page'] and k and j>used and i>0 and not any(key(x['title'])[:18] in key(t) for x in ch[:i]):
                 continue
             if pno > c['page']: idx=j; break
+        if idx is None:
+            for j,(pno,t) in enumerate(paras):
+                if j>used and pno>=c['page']: idx=j; break
         if idx is None: idx = used+1 if used+1 < len(paras) else None
         starts.append(idx)
     starts=[s for s in starts]
