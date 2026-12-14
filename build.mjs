@@ -29,6 +29,8 @@ const LANG_LABEL = {
   mk: 'Македонски', lo: 'ລາວ', ml: 'മലയാളം', mos: 'Mooré', pl: 'Polski', prs: 'دری', sr: 'Српски', mn2: 'x'
 };
 delete LANG_LABEL.mn2;
+Object.assign(LANG_LABEL, { km: 'ខ្មែរ', kn: 'ಕನ್ನಡ' });
+const LANG_NAME = (l) => LANG_LABEL[l] || l;
 const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
 const LANG_DIR = new Proxy({}, { get: (t, k) => (RTL.indexOf(String(k)) >= 0 ? 'rtl' : 'ltr') });
 function contentLangs(book) { return Object.keys(book.locales); }
@@ -134,7 +136,7 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
 
 function header(active = '') {
   const HDR_LABEL = { id: 'Indonesia' };
-  const opts = LANGS.map((l) => `<option value="${l}">${HDR_LABEL[l] || LANG_LABEL[l]}</option>`).join('');
+  const opts = LANGS.map((l) => `<option value="${l}">${HDR_LABEL[l] || LANG_NAME(l)}</option>`).join('');
   return `<header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="${SITE.name}">
     ${ICON}
@@ -283,7 +285,7 @@ function langPicker() {
     am: 'አማርኛ', ha: 'Hausa', yo: 'Yorùbá', ps: 'پښتو', ku: 'Kurdî', az: 'Azərbaycanca', uz: 'Oʻzbekcha',
     kk: 'Қазақша', bs: 'Bosanski', sq: 'Shqip', nl: 'Nederlands', it: 'Italiano', th: 'ไทย', vi: 'Tiếng Việt',
     fil: 'Filipino', ms: 'Bahasa Melayu', ne: 'नेपाली', si: 'සිංහල', ka: 'ქართული', hy: 'Հայերեն', tg: 'Тоҷикӣ' };
-  const btns = LANGS.map((l) => `<button type="button" class="pickbtn" data-pick-lang="${l}" dir="${LANG_DIR[l]}">${names[l] || LANG_LABEL[l] || l}</button>`).join('');
+  const btns = LANGS.map((l) => `<button type="button" class="pickbtn" data-pick-lang="${l}" dir="${LANG_DIR[l]}">${names[l] || LANG_NAME(l)}</button>`).join('');
   return `<div class="sheet" id="langPick" role="dialog" aria-modal="true">
   <div class="pickbox">
     <div class="picktitle" id="pickTitle">اختر اللغة التي تفضلها</div>
