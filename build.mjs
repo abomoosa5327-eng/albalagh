@@ -378,7 +378,7 @@ function bookPage(book) {
   const EXT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></svg>`;
   const srcLangs = contentLangs(book);
   const srcHref = (l) => `https://byenah.com/${srcLangs.indexOf(l) >= 0 ? l : 'ar'}/discover-islam/${src.id}`;
-  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}</div>` : '';
+  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}<p class="srcnote">${T('النص على الموقع فيه تعديلات بسيطة على الأصل.', 'The text on this site has minor edits from the original.', 'El texto de este sitio tiene pequeñas modificaciones respecto al original.')}</p></div>` : '';
 
   const body = `${header()}
 <main><div class="wrap">

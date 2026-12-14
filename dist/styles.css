@@ -726,3 +726,4 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
 .srclink:hover{transform:translateY(-1px);box-shadow:0 6px 0 var(--navy-deep)}
 .srclink:active{transform:translateY(4px);box-shadow:0 1px 0 var(--navy-deep)}
 .srclink svg{width:19px;height:19px;flex:none;opacity:.95}
+.srcnote{margin:12px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-soft)}
