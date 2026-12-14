@@ -157,3 +157,8 @@ ko: الرؤية رجّعت عناوين الفصول أرقام رومانية 
 ملاحظة عرض: متصفح الاسكرين شوت مش فيه خط كوري، فصفحة ko بتطلع مربعات فاضية في الصورة بس (HTML فيه النص الكوري صح).
 آخر نشر: albalagh، والموقع الحي بيقول 35 لغة. البوابة: 0 failing، 160/160.
 المتبقي: 15 لغة (ug, ml, ta, bn, tl, sr, sk, zh, no, sq, sv, bg, tg, lg, as).
+
+## ١:٣٨ ص — خط كوري مشروط
+app.js: ensureScriptFont(l) بيضيف <link> لـ Google Fonts (Noto Sans KR/JP/SC) بس لما اللغة المعروضة تبقى ko/ja/zh،
+وبيحط data-cjk على <html>، والـCSS بيطبّق الخط على body/.ptxt/h1/h2/select/option/button/label.
+الرئيسية مش بتحمّل أي خط زيادة (مفيش tag لـ fonts.googleapis في index.html). اتأكدت بالاسكرين شوت لكوريا.
