@@ -307,6 +307,16 @@ ${ATTR('ph', 'اكتب كلمة: الله، الإيمان، عيسى...', 'Type
 </div>`;
 }
 
+/* عدد اللغات المتاحة فعليًا لكل كتاب — من بيانات الكتاب نفسها */
+function langChip(book) {
+  const n = contentLangs(book).length;
+  const arPhrase = n === 1 ? 'لغة واحدة' : n === 2 ? 'لغتان' : (n >= 3 && n <= 10) ? `${n} لغات` : `${n} لغة`;
+  const enPhrase = n === 1 ? '1 language' : `${n} languages`;
+  const esPhrase = n === 1 ? '1 idioma' : `${n} idiomas`;
+  const GL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 2.6 15.4 0 18-2.6-2.6-2.6-15.4 0-18z"/></svg>`;
+  return `<span class="chip chip-lang">${GL}${T(arPhrase, enPhrase, esPhrase)}</span>`;
+}
+
 /* ---------------- الصفحة الرئيسية ---------------- */
 function homePage(books) {
   const cards = books.map((b) => {
@@ -315,7 +325,7 @@ function homePage(books) {
       ${cover(b)}
       <div class="book-info">
         <h3>${TL(b, (l) => bookTitle(b, l))}</h3>
-        <div class="meta"><span class="chip">${T(`${n} أجزاء`, '%n parts', `${n} partes`).replace(/%n/g, n)}</span></div>
+        <div class="meta"><span class="chip">${T(`${n} أجزاء`, '%n parts', `${n} partes`).replace(/%n/g, n)}</span>${langChip(b)}</div>
       </div>
       <div class="toc-wrap">
         <span class="toc-title">${T('عناصر الكتاب', 'Contents', 'Contenido')}</span>
@@ -389,6 +399,7 @@ function bookPage(book) {
       <h1>${TL(book, (l) => bookTitle(book, l))}</h1>
       <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
         <span class="chip">${T(`${ar.parts.length} أجزاء`, '%n parts', `${ar.parts.length} partes`).replace(/%n/g, ar.parts.length)}</span>
+        ${langChip(book)}
       </div>
     </div>
   </div>
