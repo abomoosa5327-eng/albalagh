@@ -729,3 +729,7 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
 .srcnote{margin:12px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-soft)}
 .chip-lang{gap:6px;display:inline-flex;align-items:center}
 .chip-lang svg{width:15px;height:15px;opacity:.8;flex:none}
+
+html[data-cjk="ko"] body,html[data-cjk="ko"] .ptxt,html[data-cjk="ko"] h1,html[data-cjk="ko"] h2,html[data-cjk="ko"] .porig{font-family:'Noto Sans KR',system-ui,sans-serif}
+html[data-cjk="ja"] body,html[data-cjk="ja"] .ptxt,html[data-cjk="ja"] h1,html[data-cjk="ja"] h2{font-family:'Noto Sans JP',system-ui,sans-serif}
+html[data-cjk="zh"] body,html[data-cjk="zh"] .ptxt,html[data-cjk="zh"] h1,html[data-cjk="zh"] h2{font-family:'Noto Sans SC',system-ui,sans-serif}

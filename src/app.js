@@ -50,12 +50,26 @@
     return LANGS.indexOf(l) >= 0 ? l : 'ar';
   }
 
+  var CJK_FONT = { ko: 'Noto Sans KR', ja: 'Noto Sans JP', zh: 'Noto Sans SC' };
+  function ensureScriptFont(l) {
+    var fam = CJK_FONT[l];
+    if (!fam) return;
+    var id = 'font-' + l;
+    if (!document.getElementById(id)) {
+      var link = document.createElement('link');
+      link.id = id; link.rel = 'stylesheet';
+      link.href = 'https://fonts.googleapis.com/css2?family=' + fam.replace(/ /g, '+') + ':wght@400;700&display=swap';
+      document.head.appendChild(link);
+    }
+    document.documentElement.setAttribute('data-cjk', l);
+  }
   function setLang(l) {
     if (LANGS.indexOf(l) < 0) l = 'ar';
     var root = document.documentElement;
     root.setAttribute('data-lang', l);
     root.setAttribute('lang', l);
     root.setAttribute('dir', LANG_DIR[l]);
+    ensureScriptFont(l);
     $$('.loc').forEach(function (el) {
       if (el.classList.contains('ploc')) return;
       el.hidden = el.getAttribute('data-lang') !== l;
