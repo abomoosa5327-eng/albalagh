@@ -1,0 +1,320 @@
+{
+ "ar": {
+  "pages": 60,
+  "paras": 39,
+  "chars": 281622,
+  "heads": []
+ },
+ "es": {
+  "pages": 88,
+  "paras": 321,
+  "chars": 175353,
+  "heads": [
+   [
+    9,
+    "1- La palabra del monoteísmo (No hay dios"
+   ],
+   [
+    50,
+    "4- Los pilares del Islam"
+   ],
+   [
+    54,
+    "5- Los pilares de la fe:"
+   ],
+   [
+    59,
+    "6- Las enseñanzas del Islam y sus modales:"
+   ],
+   [
+    61,
+    "4- La generosidad y la inversión en el buen camino:"
+   ],
+   [
+    64,
+    "12. Por lo tanto, es obligatorio que un musulmán sea de buen carácter "
+   ],
+   [
+    69,
+    "2- La brujería, la adivinación y reclamar saber lo oculto:"
+   ],
+   [
+    75,
+    "12- La tacañería:"
+   ],
+   [
+    86,
+    "7- La agresión contra la gente: ......................................"
+   ]
+  ]
+ },
+ "fa": {
+  "pages": 60,
+  "paras": 39,
+  "chars": 281622,
+  "heads": []
+ },
+ "ff": {
+  "pages": 141,
+  "paras": 276,
+  "chars": 325775,
+  "heads": [
+   [
+    9,
+    "1- Konngol Tawhiid (La Ilaha Illa"
+   ],
+   [
+    24,
+    "2- Muhammadu ko nulaaɗo Allah:"
+   ],
+   [
+    68,
+    "3- Muhamadu Nelaaɗo Alla woni"
+   ],
+   [
+    86,
+    "4- Tugaale Islaamu ɗen:"
+   ],
+   [
+    91,
+    "5- Tugaale gomɗinal ngal:"
+   ],
+   [
+    103,
+    "6- Tinndinooje e jikkuuji Lislaamu"
+   ]
+  ]
+ },
+ "fr": {
+  "pages": 129,
+  "paras": 204,
+  "chars": 309443,
+  "heads": [
+   [
+    9,
+    "1 - La Parole du monothéisme : Il n'est"
+   ],
+   [
+    23,
+    "2- Mouḥammad, le Messager d'Allah :"
+   ],
+   [
+    59,
+    "3 - Mouḥammad, le Messager d'Allah"
+   ],
+   [
+    77,
+    "4 - Les piliers de l'Islam :"
+   ],
+   [
+    82,
+    "5 - Les piliers de la foi :"
+   ],
+   [
+    91,
+    "6 - Les enseignements de l'Islam et ses"
+   ]
+  ]
+ },
+ "ha": {
+  "pages": 144,
+  "paras": 321,
+  "chars": 156988,
+  "heads": []
+ },
+ "hi": {
+  "pages": 96,
+  "paras": 91,
+  "chars": 174916,
+  "heads": []
+ },
+ "mos": {
+  "pages": 173,
+  "paras": 286,
+  "chars": 345331,
+  "heads": [
+   [
+    11,
+    "1-Wẽn-yembgã koεεgã, lɑɑ ɭlɑɑhɑ ɩllɑl"
+   ],
+   [
+    76,
+    "3-A Mʋhammad sẽn yaa Wẽnd Tẽn-"
+   ],
+   [
+    99,
+    "1-Abʋʋ Bakr Aṣṣiddiiƙ."
+   ],
+   [
+    101,
+    "4-Lɩslaoongã zẽng-raadã"
+   ],
+   [
+    108,
+    "5- Sɩd-kũunã zeng-raadã"
+   ],
+   [
+    120,
+    "6-Lɩslaoongã sɑglsã la a zʋgdo"
+   ],
+   [
+    169,
+    "3-A Mʋhammad sẽn yaa Wẽnd Tẽn-tʋʋma (nebiyaam-"
+   ]
+  ]
+ },
+ "ru": {
+  "pages": 120,
+  "paras": 240,
+  "chars": 170097,
+  "heads": []
+ },
+ "sw": {
+  "pages": 179,
+  "paras": 214,
+  "chars": 228535,
+  "heads": []
+ },
+ "tl": {
+  "pages": 131,
+  "paras": 478,
+  "chars": 360116,
+  "heads": [
+   [
+    11,
+    "1. Ang Kahulugan ng Pangungusap"
+   ],
+   [
+    25,
+    "2. Si Muḥammad, ang Sugo ni Allāh"
+   ],
+   [
+    56,
+    "3. Si Muḥammad, ang Sugo ni Allāh"
+   ],
+   [
+    71,
+    "3. Na siya noon ay nag-angat ng mga kamay niya sa langit habang"
+   ],
+   [
+    75,
+    "4. Ang mga Haligi ng Islām"
+   ],
+   [
+    81,
+    "5. Ang mga Haligi ng"
+   ],
+   [
+    90,
+    "6. Ang mga Katuruan ng Islām at ang"
+   ]
+  ]
+ },
+ "ur": {
+  "pages": 112,
+  "paras": 134,
+  "chars": 205345,
+  "heads": []
+ },
+ "vi": {
+  "pages": 143,
+  "paras": 557,
+  "chars": 321420,
+  "heads": [
+   [
+    11,
+    "1- Lời Tawhid “Laa i laa ha il lol loh”"
+   ],
+   [
+    27,
+    "2- Muhammad là Thiên Sứ của"
+   ],
+   [
+    63,
+    "3- Muhammad Thiên Sứ của Allah"
+   ],
+   [
+    83,
+    "4- Các trụ cột của Islam"
+   ],
+   [
+    88,
+    "5- Các trụ cột của Iman (đức tin)"
+   ],
+   [
+    98,
+    "6- Giáo dục và đạo đức Islam"
+   ]
+  ]
+ },
+ "yo": {
+  "pages": 141,
+  "paras": 335,
+  "chars": 353049,
+  "heads": [
+   [
+    5,
+    "3- Wipe àwọn ọna ipepe mìíràn, gẹgẹ bii sisọrọ pupọ"
+   ],
+   [
+    80,
+    "4- Awọn origun Isilaamu."
+   ],
+   [
+    97,
+    "2- Ẹlẹẹkeji: Dida awọn nnkan afipamọ-sini-lọwọ"
+   ],
+   [
+    98,
+    "3- Ẹẹkẹta: Mimaa tẹriba ati aiṣe igberaga:"
+   ],
+   [
+    120,
+    "7- Ẹlẹẹkeje: Títayọ ààlà lórí àwọn ènìyàn."
+   ],
+   [
+    127,
+    "14- Ẹlẹẹkẹrinla: Igbéraga, àti ẹtanjẹ, àti motómotó:\""
+   ],
+   [
+    139,
+    "5- AWỌN ORIGUN IGBAGBỌ \" ....................................... 85"
+   ]
+  ]
+ },
+ "zh": {
+  "pages": 91,
+  "paras": 239,
+  "chars": 209059,
+  "heads": [
+   [
+    5,
+    "2-真主命令我们传达祂的宗教和启示，如同祂降示的一样。没有命令我们"
+   ],
+   [
+    8,
+    "1- 认主独一的言词（除真主外，绝"
+   ],
+   [
+    18,
+    "2- 穆罕默德是真主的使者："
+   ],
+   [
+    43,
+    "3- 穆罕默德是真主的使者（封印的"
+   ],
+   [
+    54,
+    "4- 伊斯兰的支柱"
+   ],
+   [
+    57,
+    "5- 信仰的要素"
+   ],
+   [
+    64,
+    "6- 伊斯兰教教义和道德"
+   ]
+  ]
+ }
+}
