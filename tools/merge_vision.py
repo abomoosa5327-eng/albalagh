@@ -5,8 +5,22 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '..', 'books', 'risala-wahida.json')
 
-def clean(t):
-    t = t.replace('\u200b', '').replace('\u200e', '').replace('\u200f', '')
+
+def source_has_zwj(lang):
+    """هل محرف ZWNJ/ZWJ موجود في طبقة نص الـPDF الأصلي؟ (الأصل هو الحكم)"""
+    try:
+        import pymupdf
+        d = pymupdf.open(f'/tmp/pdfbook/risala-wahida/{lang}.pdf')
+        t = ''.join(pg.get_text() for pg in d)
+        return (t.count('\u200c') + t.count('\u200d')) > 0
+    except Exception:
+        return False
+
+def clean(t, keep=False):
+    if keep:
+        t = t.replace('\u200b', '').replace('\u200e', '').replace('\u200f', '')
+    else:
+        t = t.replace('\u200b', '').replace('\u200c', '').replace('\u200d', '').replace('\u200e', '').replace('\u200f', '')
     t = re.sub(r'^[\s\-–—\.·]{2,}', '', t)
     t = re.sub(r'[\.·]{4,}', '', t)
     t = re.sub(r'\s{2,}', ' ', t).strip()
@@ -27,6 +41,9 @@ def short_title(t, fallback):
     return (t.rstrip(' -–—:,;') or fallback)
 
 def merge(lang, rebalance=True):
+    keep_zwj = source_has_zwj(lang)
+    if keep_zwj:
+        print(lang, 'ZWNJ موجود في المصدر → هيتساب')
     res = json.load(open(f'/tmp/vparts/{lang}.json', encoding='utf-8'))
     if res.get('verdict') not in ('ok', 'fail'):
         print(lang, 'skip', res.get('verdict')); return False
@@ -38,7 +55,7 @@ def merge(lang, rebalance=True):
     for p in parts:
         out = []
         for b in p['blocks']:
-            t = clean(b['text'])
+            t = clean(b['text'], keep=keep_zwj)
             if good(t): out.append({'text': t})
         p['blocks'] = out
     # عناوين قصيرة من عناوين الفصول المكتشفة
