@@ -16,7 +16,6 @@
      "title": "تعريف الإسلام: الاستسلام لله وحده",
      "blocks": [
       {
-       "type": "text",
        "text": "الإسلام هو الاستسلام لله خالق الكون ومدبره، والانقياد له محبة وتعظيماً، وأساس الإسلام هو الإيمان بالله، وأنه هو الخالق وكل ما سواه مخلوق، وأنه المستحق للعبادة وحده لا شريك له، لا معبود بحق إلا هو، له الأسماء الحسنى والصفات العلى، وله الكمال المطلق بلا نقص، لم يلد ولم يولد ولم يكن له كفواً ولا مثيلاً، لا يحل ولا يتجسد في شيء من خلقه."
       }
      ]
@@ -25,7 +24,6 @@
      "title": "الإسلام دين الله الذي جاء به الأنبياء جميعًا",
      "blocks": [
       {
-       "type": "text",
        "text": "والإسلام هو دين الله تعالى الذي لا يقبل من الناس ديناً غيره، وهو الدين الذي جاء به جميع الأنبياء عليهم السلام."
       }
      ]
@@ -34,7 +32,6 @@
      "title": "الإيمان بالرسل وكتبهم وخاتمهم والقرآن الكريم",
      "blocks": [
       {
-       "type": "text",
        "text": "ومن أصول الإسلام الإيمان بجميع الرسل، وبأن الله أرسل الرسل ليبلغوا أوامره لعباده وأنزل إليهم كتباً، وكان آخرهم محمداً عليه السلام، أرسله الله بالشريعة الإلهية الخاتمة الناسخة لشرائع الرسل قبله، أيده الله بالآيات العظيمة، وأعظمها القرآن الكريم، كلام رب العالمين، أعظم كتاب عرفته البشرية، معجز في مضمونه ولفظه ونظمه، فيه الهداية للحق الموصل للسعادة في الدنيا والآخرة، وهو محفوظ إلى اليوم باللغة العربية التي نزل بها، لم يغير ولم يبدل فيه ولا حرف واحد،"
       }
      ]
@@ -43,7 +40,6 @@
      "title": "الإيمان بالملائكة واليوم الآخر والقدر",
      "blocks": [
       {
-       "type": "text",
        "text": "ومن أصول الإسلام الإيمان بالملائكة، والإيمان باليوم الآخر وفيه يبعث الله الناس من قبورهم يوم القيامة ليحاسبهم على أعمالهم، فمن عمل الصالحات وهو مؤمن فله النعيم المقيم في الجنة، ومن كفر وعمل السيئات فله العذاب العظيم في النار، ومن أصول الإسلام الإيمان بما قدره الله من خير أو شر."
       }
      ]
@@ -52,7 +48,6 @@
      "title": "عيسى عليه السلام عبد الله ورسوله",
      "blocks": [
       {
-       "type": "text",
        "text": "ويؤمن المسلمون أن عيسى عبد الله ورسوله وأنه ليس ابن الله؛ لأن الله عظيم لا يمكن أن يكون له زوجة أو ولد، ولكن الله أخبرنا في القرآن أن عيسى كان نبيا أعطاه الله الكثير من المعجزات وأن الله أرسله لدعوة قومه لعبادة الله وحده لا شريك له وأخبرنا أن عيسى لم يطلب من الناس أن يعبدوه بل كان هو يعبد خالقه."
       }
      ]
@@ -61,7 +56,6 @@
      "title": "الإسلام دين الفطرة والمساواة",
      "blocks": [
       {
-       "type": "text",
        "text": "والإسلامُ دين متوافق مع الفِطْرة والعقول السليمة، وتَقْبَلُه النفوس السويَّة، شرعه الخالق العظيم لخلقه، وهو دينُ الخير والسعادة للناس جميعًا، لا يميز عِرْقاً على عِرْق، ولا لوناً على لون، والناس فيه سواسية، لا يتميز أحدٌ في الإسلام على غيره إلا بقدر عمله الصالح."
       }
      ]
@@ -70,7 +64,6 @@
      "title": "وجوب الإيمان بالله وبالإسلام وبمحمد ﷺ",
      "blocks": [
       {
-       "type": "text",
        "text": "ويجب على كل إنسان عاقل أن يؤمن بالله رباً، وبالإسلام ديناً، وبمحمد ﷺ رسولاً، وهذا أمر ليس للإنسان فيه اختيار؛ لأن الله سيسأله يوم القيامة عما أجاب به الرسل؛ فإن كان مؤمناً فله الفوز والفلاح العظيم، وإن كان كافراً فله الخسران المبين."
       }
      ]
@@ -79,7 +72,6 @@
      "title": "كيف يدخل الإنسان في الإسلام (الشهادتان)",
      "blocks": [
       {
-       "type": "text",
        "text": "ومن أراد الدخول في الإسلام فعليه أن يقول: (أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله)، عالماً بمعناها ومؤمناً بها، وبهذا يصير مسلمًا؛ ثم يتعلم بقية شرائع الإسلام شيئاً فشيئاً؛ ليقوم بما أوجبه الله عليه."
       }
      ]
@@ -99,7 +91,6 @@
      "title": "What Islam means: submission to Allah alone",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam is submission to Allah, the Creator of the universe and the Disposer of its affairs, and obedience to Him through love and reverence. The basis of Islam is believing in Allah as the Creator, and everything other than Him is His creation. He is the only One worthy of worship, with no associates. He is the only true Deity. To Him belong the best names and sublime attributes, and to Him belong the absolute, flawless perfection. He neither begets nor was He begotten, and there is no equivalent or counterpart to Him. He is neither incarnated nor immanent in any of His creatures."
       }
      ]
@@ -108,7 +99,6 @@
      "title": "Islam is Allah's religion, brought by all the prophets",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam is the religion of Allah, the Almighty, Who accepts no other religion from people and it is the religion that Allah revealed to all prophets."
       }
      ]
@@ -117,7 +107,6 @@
      "title": "Belief in the messengers, their books, and the final Quran",
      "blocks": [
       {
-       "type": "text",
        "text": "Among the founding principles of Islam is belief (having Iman) in all the prophets and messengers sent by Allah to His servants to convey His commands, and to whom He revealed His Scriptures (divine books). The last of the messengers was Muhammad (peace be upon him), sent by Allah with the final divine law (Sharia) that abrogated the laws of the preceding prophets. Allah has supported him with great miracles, the greatest of which is the Holy Quran—the speech of Allah and the most remarkable book humanity has ever known. It is miraculous in its meaning and content, in its words and diction (eloquence), and in its prosody and versification. Inherent in it is the guidance to the truth leading to happiness in this life and the hereafter. The Holy Quran has been preserved until our present day in the exact Arabic language in which it was originally revealed—no single letter was ever changed or altered."
       }
      ]
@@ -126,7 +115,6 @@
      "title": "Belief in the angels, the Last Day, and divine decree",
      "blocks": [
       {
-       "type": "text",
        "text": "The founding tenets of Islam additionally include belief in the angels and the Day of Judgment when Allah resurrects people from their graves to hold them accountable for their deeds. Thereupon, those who believe and do righteous deeds will be rewarded with eternal bliss in Heaven, while those who deny the message and commit wrongdoing shall be tormented in the Hellfire. Furthermore, a fundamental principle of Islam is to accept whatever Allah decrees, whether favorable or unfavorable."
       }
      ]
@@ -135,7 +123,6 @@
      "title": "Jesus (peace be upon him) is Allah's servant and messenger",
      "blocks": [
       {
-       "type": "text",
        "text": "Muslims believe that Prophet Jesus is Allah's servant and Messenger. He is not Allah's son, for Allah is great and cannot have a wife or a son. Allah told us in the Qur'an that He granted Prophet Jesus miracles and sent him to call his people to worship Him alone, with no partner. Also, He told us that Jesus did not ask his people to worship him; rather, he himself worshiped God, His Creator."
       }
      ]
@@ -144,7 +131,6 @@
      "title": "Islam is the religion of sound nature and equality",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam is a religion congruent with common sense and rational thinking, naturally embraced by unspoiled souls. Allah has ordained Islam for His creatures as the religion of goodness and happiness for mankind. It does not discriminate a race over another or color over another. All people are equal; no one has superiority over another except by piety and virtuous deeds."
       }
      ]
@@ -153,7 +139,6 @@
      "title": "Everyone must believe in Allah, in Islam, and in Muhammad (peace be upon him)",
      "blocks": [
       {
-       "type": "text",
        "text": "A wise person should believe in Allah as his God, in Islam as his religion, and in Muhammad as his messenger. There are no other alternatives, as Allah will ask everyone on the Day of Judgment about their response to the divine messages. If they have believed, they will be rewarded with great attainment and supreme success. If they otherwise have disbelieved and denied the messages, the manifest loss will be their recompense."
       }
      ]
@@ -162,7 +147,6 @@
      "title": "How a person enters Islam: the two testimonies",
      "blocks": [
       {
-       "type": "text",
        "text": "Whoever wants to embrace Islam should say: Ash-hadu an la ilaha illa Allah, Wa ash-hadu anna Muhammadan Rasulu-Allah (I bear witness that there is no God but Allah, and Muhammad is the Messenger of Allah), knowing what it means and believing in it. With this testimony said, a person becomes Muslim, and subsequently, they should gradually acquaint themselves with Islamic legislation to conscientiously fulfill their obligations."
       }
      ]
@@ -182,7 +166,6 @@
      "title": "Qué significa el islam: la entrega a Dios solo",
      "blocks": [
       {
-       "type": "text",
        "text": "El islam se fundamenta en la entrega y devoción total hacia Dios, el Creador y Administrador del universo, bajo un manto de amor y profundo respeto. Su esencia radica en la fe inequívoca en Dios, reconociéndolo como el único creador, merecedor exclusivo de adoración, sin compañeros en su divinidad. Él es el único digno de veneración, dotado de los atributos más nobles y una perfección inigualable, sin principio ni fin, sin paralelo ni semejanza en su creación, inmune a la encarnación o representación física en el mundo que ha forjado."
       }
      ]
@@ -191,7 +174,6 @@
      "title": "El islam es la religión de Dios, traída por todos los profetas",
      "blocks": [
       {
-       "type": "text",
        "text": "El islam representa la fe prescrita por Dios el Altísimo, quien no admite ninguna otra creencia entre la humanidad. Esta es la religión que todos los profetas, la paz sea con todos ellos, han enseñado."
       }
      ]
@@ -200,7 +182,6 @@
      "title": "La fe en los mensajeros, sus libros y el Corán",
      "blocks": [
       {
-       "type": "text",
        "text": "Entre los fundamentos del islam se encuentra la creencia en todos los mensajeros enviados por Dios, cuya misión fue comunicar Sus mandamientos a Sus siervos y revelarles las escrituras sagradas. Muhammad, la paz y las bendiciones de Dios sean con él, es el último de estos mensajeros, enviado con la ley divina definitiva que reemplaza las normas establecidas por los profetas anteriores. Dios lo respaldó con milagros, siendo el Corán, la palabra del Señor de los Mundos, el más sublime. Este libro, incomparable en su contenido, forma y estructura, ofrece guía hacia la verdad que conduce a la felicidad en esta vida y la otra. Hasta hoy, se preserva intacto en el idioma árabe original en que fue revelado, sin alteración alguna en su texto."
       }
      ]
@@ -209,7 +190,6 @@
      "title": "La fe en los ángeles, el Día del Juicio y el decreto divino",
      "blocks": [
       {
-       "type": "text",
        "text": "Dentro de los fundamentos del islam se encuentra la creencia en los ángeles y el Día del Juicio, cuando Dios resucitará a las personas de sus tumbas para juzgarlas según sus acciones. Los que hayan obrado bien y perseverado en su fe serán recompensados con el gozo perpetuo en el paraíso. Por el contrario, aquellos que hayan negado la fe y se hayan entregado a las malas acciones sufrirán un castigo severo en el infierno. Asimismo, aceptar el decreto divino dispuesto por Dios, ya sea este favorable o adverso, constituye uno de los pilares esenciales del islam."
       }
      ]
@@ -218,7 +198,6 @@
      "title": "Jesús (la paz sea con él) es siervo y mensajero de Dios",
      "blocks": [
       {
-       "type": "text",
        "text": "Los musulmanes creen que Jesús fue un siervo y mensajero de Dios, y no su hijo, dado que Dios, en su magnificencia, no tiene cónyuge ni descendencia. El Corán nos revela que Jesús fue un profeta al que Dios dotó de numerosos milagros, enviado específicamente para llamar a su pueblo a la adoración exclusiva de Dios, sin asociados. Nos enseña además que Jesús nunca solicitó ser adorado; al contrario, él mismo adoraba a su Creador."
       }
      ]
@@ -227,7 +206,6 @@
      "title": "El islam es la religión de la naturaleza innata y la igualdad",
      "blocks": [
       {
-       "type": "text",
        "text": "El islam se alinea con la naturaleza innata del hombre y el discernimiento sano, por lo que es aceptado por las almas puras. El islam fue establecido por el Creador para sus seres creados y se erige como la fe promotora del bienestar y la alegría universal, sin discriminación alguna por raza o color. Dentro del islam, la igualdad prevalece entre todos los individuos, distinguiéndose unos de otros exclusivamente por el mérito de sus acciones virtuosas."
       }
      ]
@@ -236,7 +214,6 @@
      "title": "Es deber creer en Dios, en el islam y en Muhammad (la paz sea con él)",
      "blocks": [
       {
-       "type": "text",
        "text": "Es esencial para toda persona dotada de razón aceptar a Dios como su Creador, el islam como su camino de fe y a Muhammad como su enviado. Esta decisión trasciende la mera elección individual, dado que, en el Día del Juicio, Dios preguntará a cada uno sobre su respuesta al llamado de sus profetas. Aquellos que afirmen su fe recibirán una recompensa grandiosa y éxito eterno; mientras que los que la rechacen enfrentarán una derrota y perdición evidentes."
       }
      ]
@@ -245,7 +222,6 @@
      "title": "Cómo entra una persona en el islam: las dos testificaciones",
      "blocks": [
       {
-       "type": "text",
        "text": "Para aquellos que aspiran a abrazar el islam, es necesario pronunciar con convicción la profesión de fe: \"Atestiguo que no existe ninguna divinidad aparte de Dios y que Muhammad es su mensajero\", entendiendo plenamente su significado y creyendo en ello con sinceridad. Al hacerlo, se convierten en musulmanes. Posteriormente, deben adentrarse poco a poco en el estudio y práctica de las demás prescripciones islámicas, cumpliendo así con los deberes que Dios ha dispuesto."
       }
      ]
@@ -259,7 +235,6 @@
      "title": "እስልምና ምን ማለት ነው፦ ለአላህ ብቻ መገዛት",
      "blocks": [
       {
-       "type": "text",
        "text": "እስልምና ማለት አጽናፈ ዓለሙን ለፈጠረውና ላስተናበረው አላህ በመውደድና በማላቅ እጅ መስጠትና መታዘዝ ማለት ነው። የእስልምና መሰረቱ በአላህ ማመን ነው። እርሱ ፈጣሪ መሆኑን፤ ከርሱ ውጪ ያሉት ባጠቃላይ ፍጡር መሆናቸውን ማመን፤ እርሱ ብቸኛ አምልኮ የሚገባውና አጋር የሌለው መሆኑንና ከርሱ በቀር በእውነት የሚመለክ እንደሌለ ማመን ነው።"
       }
      ]
@@ -268,7 +243,6 @@
      "title": "እስልምና በሁሉም ነቢያት የመጣው የአላህ ሃይማኖት ነው",
      "blocks": [
       {
-       "type": "text",
        "text": "እስልምና ከርሱ ውጭ ያለው ሃይማኖት አላህ ከሰዎች የማይቀበለው የሆነ ብቸኛው ሃይማኖት ነው። እስልምና ሁሉም ነቢያቶች ሰላም ይስፈንባቸውና ይዘውት የመጡት ሃይማኖት ነው።"
       }
      ]
@@ -277,7 +251,6 @@
      "title": "በመልእክተኞች፣ በመጻሕፍታቸውና በቁርአን ማመን",
      "blocks": [
       {
-       "type": "text",
        "text": "ከእስልምና መሰረቶች መካከል በሁሉም መልዕክተኞች ማመን እና አላህ ትእዛዙን ለባሮቹ እንዲያስተላልፉ መልእክተኞችን እንደላከ እና መጽሐፎችን እንዳወረደላቸው ማመን ነው። የመጨረሻው መልዕክተኛም ሙሐመድ ሰላም ይስፈንባቸውና ናቸው። ከርሳቸው በፊት የነበሩትን የመልክተኞች ህግጋት በሚሽርና በመለኮታዊ ህግ ልኳቸዋል። በታላላቅ ተዓምራትም አግዟቸዋል። ከነዚህም ውስጥ ታላቁ የዓለማት ጌታ ንግግር የሆነው የተከበረው ቁርኣን ነው። የሰው ልጅ ካወቀው መጽሐፍ በሙሉ ትልቁ መፅሀፍ ነው። በይዘቱ፣ በቃላቱ እና በአደረጃጀቱ ሁሉ ተአምራዊ ነው። በውስጡም ወደ ሐቅ የሚመራና ለዱንያም ሆነ ለመጨረሻው ዓለም ደስታ የሚያደርስ የሆነን መመርያ ይዟል። እስከ ዛሬ ድረስም በወረደበት ዐረብኛ ቋንቋ ተጠብቆ ይገኛል። ከርሱም አንድ ፊደል እንኳ አልተለወጠምም፣ አልተቀየረምም።"
       }
      ]
@@ -286,7 +259,6 @@
      "title": "በመላእክት፣ በመጨረሻው ቀንና በዕጣ ፈንታ ማመን",
      "blocks": [
       {
-       "type": "text",
        "text": "በመላዕክቱ ማመንና በመጨረሻው ቀን በዕለተ ትንሳኤ ሰዎች እንደሰሩት ስራ አይነት ሊመነዳቸው ዘንድ ሰዎችን ከየመቃብራቸው እንደሚቀሰቅሳቸው ማመንም ከእስልምና መሰረቶች ናቸው። አማኝ ሆኖ ስራውም መልካም የሆነ ሰው ጀነት ውስጥ ዘላቂ ፀጋ አለለት፤ የካደና ስራው ክፉ የሆነ ደሞ እሳት ውስጥ ከባድ ቅጣት አለለት። በጎም ይሁን መጥፎ አሏህ በፃፈው ቀደር ማመንም ከእስልምና መሰረቶች መካከል አንዱ ነው።"
       }
      ]
@@ -295,7 +267,6 @@
      "title": "ኢሳ (ሰላም በእሱ ላይ) የአላህ ባሪያና መልእክተኛ ነው",
      "blocks": [
       {
-       "type": "text",
        "text": "ሙስሊሞች ዒሳ የአላህ ባሪያ እና መልዕክተኛው እንደሆኑ ያምናሉ። የአላህ ልጅ እንዳልሆኑም ያምናሉ። አላህ ታላቅ ነውና ሚስትም ልጅም ሊኖረው አይችልም። ነገር ግን አላህ በቁርኣን ውስጥ ለኢየሱስ በርካታ ተዓምራትን የሰጣቸው ነብይ እንደሆኑ እና አላህን ምንም ሳያጋሩበት በብቸኝነት እንዲያመልኩ ህዝቡን እንዲጠሩ አላህ የላካቸው መሆናቸውን ነግሮናል። ኢየሱስ ሰዎች እንዲያመልኳቸው አልጠየቁም ይልቁንም እራሳቸውም ፈጣሪያቸውን ያመልኩ እንደነበር ነግሮናል።"
       }
      ]
@@ -304,7 +275,6 @@
      "title": "እስልምና የተፈጥሮና የእኩልነት ሃይማኖት ነው",
      "blocks": [
       {
-       "type": "text",
        "text": "እስልምና ከጤነኛ ተፈጥሮና አእምሮ ጋር የሚስማማ፣ የተስተካከሉ ነፍሶች የሚቀበሉትና ታላቁ ፈጣሪ ለፍጡራኑ የደነገገው ሃይማኖት ነው። ለሁሉም ሰው ባጠቃላይ የመልካም እና የደስታ ምንጭ የሆነ ሃይማኖት ነው። አንዱን ዘር ከአንዱ ዘር ወይም አንዱን ቀለም ከአንዱ ቀለም አይለይም። እስልምና ውስጥ ሰዎች እኩል ናቸው። በእስልምና ውስጥ ማንም ከሌላው በመልካም ስራው መጠን ካልሆነ በስተቀር አይለይም።"
       }
      ]
@@ -313,7 +283,6 @@
      "title": "እያንዳንዱ ሰው በአላህ፣ በእስልምናና በመሐመድ (ሰ.ዐ.ወ) ማመን አለበት",
      "blocks": [
       {
-       "type": "text",
        "text": "ማንኛውም አይምሮ ያለው ሰው ሁሉ በአላህ ጌትነት፣ በእስልምና ሃይማኖትነት፣ በሙሐመድ መልዕክተኛነት የማመን ግዴታ አለበት። ይህ ደግሞ ለሰው አማራጭ የሌለው ጉዳይ ነው። ምክንያቱም አላህ በትንሳኤ ቀን ለመልእክተኞቹ ስለሰጠው መልስ ይጠይቀዋልና። አማኝ ከሆነ ለርሱ ትልቅ ድልና ስኬት አለለት፤ ከሓዲ ከሆነ ደግሞ ለርሱ ግልጽ ኪሳራ ይጠብቀዋል።"
       }
      ]
@@ -322,7 +291,6 @@
      "title": "ሰው ወደ እስልምና እንዴት ይገባል፦ ሁለቱ ምስክሮች",
      "blocks": [
       {
-       "type": "text",
        "text": "ወደ እስልምና ሃይማኖት መግባት የፈለገ ሰው ትርጉሟን አውቆና አምኖባት እንዲህ ማለት ነው የሚጠበቅበት: \"አሽሃዱ አን ላ ኢላሃ ኢለሏህ ወአሽሃዱ አነ ሙሐመደን ረሱሉሏህ\" (ትርጉሟም: ከአሏህ በቀር በእውነት ሊመለክ የሚገባው አምላክ እንደሌለና ሙሐመድም የአላህ መልዕክተኛ እንደሆኑ እመሰክራለሁ ማለት ነው።) በዚህም ሙስሊም ይሆናል። ቀጥሎ አላህ ግዴታ ያደረገበትን ለመተግበር የተቀሩትን የእስልምና ድንጋጌዎች አንድ በአንድ መማር ይጠበቅበታል።"
       }
      ]
@@ -336,7 +304,6 @@
      "title": "ইছলামৰ অৰ্থ: কেৱল আল্লাহৰ ওচৰত আত্মসমৰ্পণ",
      "blocks": [
       {
-       "type": "text",
        "text": "ইছলামৰ হৈছে, বিশ্বজগতৰ স্ৰষ্টা তথা পৰিচালক আল্লাহৰ ওচৰত আত্মসমৰ্পন কৰা, লগতে মুহাব্বত আৰু শ্ৰদ্ধাৰ সৈতে তেওঁৰ আনুগত্য কৰা তথা তেওঁৰ ওচৰত নত স্বীকাৰ কৰাৰ নাম। ইছলামৰ মূল ভিত্তি হৈছে আল্লাহৰ প্ৰতি ঈমান। অৰ্থাৎ এই বিশ্বাস পোষণ কৰা যে, আল্লাহেই হৈছে সৃষ্টিকৰ্তা আৰু তেওঁৰ বাহিৰে সকলোৱে হৈছে মখলুক বা সৃষ্টি। একমাত্ৰ তেৱেঁই ইবাদতৰ উপযুক্ত, তেওঁৰ কোনো অংশীদাৰ নাই। তেওঁৰ বাহিৰে আন কোনো সত্য উপাস্য নাই। তেওঁৰ আছে সুন্দৰ সুন্দৰ নাম আৰু সৰ্বোচ্চ গুণাৱলী। লগতে তেৱেঁই ত্ৰুটিহীন নিঃ চৰ্ত পৰিপূৰ্ণতাৰ অধিকাৰী। তেওঁ কাকো জন্ম দিয়া নাই আৰু তেৱোঁ কাৰো পৰা জন্ম লোৱা নাই। তেওঁৰ কোনো সমকক্ষ বা সমতুল্য নাই। তেওঁ কোনো সৃষ্টিৰ ভিতৰত প্ৰৱেশ নকৰে আৰু কাৰো আকাৰো ধাৰণ নকৰে।"
       }
      ]
@@ -345,7 +312,6 @@
      "title": "ইছলাম আল্লাহৰ দ্বীন, যি সকলো নবীই আনিছে",
      "blocks": [
       {
-       "type": "text",
        "text": "ইছলাম হৈছে মহান আল্লাহ প্ৰদত্ত ধৰ্ম। এই ধৰ্মৰ বাহিৰে মানুহৰ পৰা আল্লাহে আন কোনো ধৰ্ম গ্ৰহণ নকৰিব। সকলো নবীয়েই এই ধৰ্মৰ মূলমন্ত্ৰৰ বাৰ্তা লৈ আগমন কৰিছিল।"
       }
      ]
@@ -354,7 +320,6 @@
      "title": "ৰাছুল, তেওঁলোকৰ কিতাপ আৰু কোৰআনত বিশ্বাস",
      "blocks": [
       {
-       "type": "text",
        "text": "ইছলামৰ অন্যতম আন এটা ভিত্তি হৈছে সকলো ৰাছুলৰ প্ৰতি ঈমান পোষণ কৰা। অৰ্থাৎ এই বিশ্বাস পোষণ কৰা যে, মহান আল্লাহে ৰাছুলসকলক প্ৰেৰণ কৰিছে তেওঁৰ নিৰ্দেশসমূহ মানুহৰ ওচৰলৈ পৌঁচাই দিয়াৰ উদ্দেশ্যে, লগতে তেওঁলোকৰ প্ৰতি কিতাবসমূহ অৱতীৰ্ণ কৰিছে। তেওঁলোকৰ মাজৰে সৰ্বশেষ ৰাছুল হৈছে মুহাম্মদ চাল্লাল্লাহু আলাইহি অছাল্লাম। মহান আল্লাহে তেখেতক সৰ্বশেষ ঐশী চৰীয়তসহ প্ৰেৰণ কৰিছে, যি চৰীয়তে তেখেতৰ পূৰ্বে অহা ৰাছুলসকলৰ চৰীয়তসমূহক ৰহিত কৰিছে। মহান আল্লাহে তেখেতক ডাঙৰ ডাঙৰ নিদৰ্শনৰ দ্বাৰা শক্তিশালী কৰিছে। তাৰে মাজৰ সৰ্বশ্ৰেষ্ঠ নিদৰ্শন হৈছে আল-কোৰআনুল কাৰীম, এইটো হৈছে বিশ্বজগতৰ প্ৰতিপালক আল্লাহৰ বাণী। এইখন হৈছে মানৱজাতিয়ে জনা সৰ্বশ্ৰেষ্ঠ গ্ৰন্থ। ভাষা শৈলী, বিষয়বস্তু, শব্দ গঠন আদিৰ ক্ষেত্ৰত ই হৈছে এটা মুজিঝা (অলৌকিকতা)। ইয়াত আছে পৃথিৱী আৰু আখিৰাতত সৌভাগ্যৰ পথ দেখুৱাব পৰা সত্যৰ হিদায়ত। এইখন আজিলৈকে সেই আৰবী ভাষাতে সংৰক্ষিত হৈ আছে, যি ভাষাত এইখন অৱতীৰ্ণ হৈছিল, ইয়াৰ মাজত এটা আখৰো পৰিবৰ্তন হোৱা নাই, তথা বিকৃত হোৱা নাই।"
       }
      ]
@@ -363,7 +328,6 @@
      "title": "ফিৰিস্তা, কিয়ামত আৰু তাকদিৰত বিশ্বাস",
      "blocks": [
       {
-       "type": "text",
        "text": "ইছলামৰ মূলনীতিসমূহৰ অন্যতম হৈছে ফিৰিস্তাসকলৰ প্ৰতি ঈমান পোষণ কৰা আৰু শেষ দিৱসৰ প্ৰতি বিশ্বাস কৰা, যেতিয়া ক্বিয়ামতৰ দিনা আল্লাহে মানুহক সিহঁতৰ কবৰৰ পৰা উত্থিত কৰিব সিহঁতৰ কৰ্মৰ হিচাপ নিকাচৰ বাবে। গতিকে যিয়ে ঈমান পোষণ কৰিছে আৰু সৎকৰ্ম কৰিছে তেওঁ জান্নাতত চিৰস্থায়ী সুখ লাভ কৰিব। আনহাতে যিয়ে কুফৰী কৰিছে আৰু অসৎকৰ্ম কৰিছে সি জাহান্নামত মহা শাস্তি ভোগ কৰিব। এইদৰে ইছলামৰ আন এটা মূলনীতি হৈছে আল্লাহে নিৰ্ধাৰণ কৰা তাক্বদীৰৰ প্ৰতি ঈমান পোষণ কৰা, সেয়া ভাল হওক বা বেয়া।"
       }
      ]
@@ -372,7 +336,6 @@
      "title": "ঈছা (আঃ) আল্লাহৰ বান্দা আৰু ৰাছুল",
      "blocks": [
       {
-       "type": "text",
        "text": "মুছলিমসকলে বিশ্বাস কৰে যে, ঈছা হৈছে আল্লাহৰ বান্দা আৰু তেওঁৰ ৰাছুল, তেওঁ আল্লাহৰ পুত্ৰ নহয়। কাৰণ আল্লাহ হৈছে মহান, তেওঁৰ স্ত্ৰী বা পুত্ৰ থকাটো অসম্ভৱ। কিন্তু পৱিত্ৰ কোৰআনত আল্লাহে আমাক জনাইছে যে, ঈছা হৈছে এজন নবী, যাক আল্লাহে বহুতো মুজিঝা (অলৌকিকতা) প্ৰদান কৰিছিল। মহান আল্লাহে তেওঁক এই উদ্দেশ্যে প্ৰেৰণ কৰিছিল যে, তেওঁ যাতে তেওঁৰ জাতিৰ লোকসকলক একমাত্ৰ আল্লাহৰ ইবাদতৰ প্ৰতি আহ্বান কৰে, যাৰ কোনো অংশীদাৰ নাই। এই কথাও জনাইছে যে, ঈছাই কেতিয়াও মানুহৰ পৰা এইটো বিচৰা নাছিল যে, মানুহে তেওঁৰ ইবাদত কৰক, বৰং তেওঁ নিজেই সৃষ্টিকৰ্তাৰ ইবাদত কৰিছিল।"
       }
      ]
@@ -381,7 +344,6 @@
      "title": "ইছলাম ফিতৰত আৰু সমতাৰ দ্বীন",
      "blocks": [
       {
-       "type": "text",
        "text": "ইছলাম হৈছে সাধাৰণ প্ৰকৃতি আৰু সুস্থ বিবেকৰ সৈতে সামঞ্জস্য থকা এটা ধৰ্ম। পক্ষপাতহীন অন্তৰসমূহে অতি সহজে ইয়াক গ্ৰহণ কৰে। মহান সৃষ্টিকৰ্তাই তেওঁৰ সৃষ্টিসকলৰ বাবে ইয়াক বিধি-বদ্ধ কৰিছে। এইটো গোটেই মানৱজাতিৰ বাবে কল্যাণ আৰু সুখৰ ধৰ্ম। ইছলামত কোনো ভেদাভেদ নাই, কোনো জাতিৰ ওপৰত কোনো জাতিৰ আৰু কোনো বৰ্ণৰ ওপৰত কোনো বৰ্ণৰ প্ৰাধান্য নাই। ইয়াত সকলো মানুহ সমান। ইছলামত সৎকৰ্মৰ পৰিমাণৰ বাহিৰে বেলেগ কোনো ক্ষেত্ৰতে কোনেও কাৰো ওপৰত প্ৰাধান্য লাভ কৰিব নোৱাৰে।"
       }
      ]
@@ -390,7 +352,6 @@
      "title": "প্ৰত্যেকেই আল্লাহ, ইছলাম আৰু মুহাম্মদ (সাঃ)ত বিশ্বাস কৰিব লাগে",
      "blocks": [
       {
-       "type": "text",
        "text": "গতিকে প্ৰতিজন বিবেকৱান ব্যক্তিৰ বাবেই জৰুৰী মহান আল্লাহক ৰব্ব হিচাপে, ইছলামক দ্বীন হিচাপে আৰু মুহাম্মদ চাল্লাল্লাহু আলাইহি অছাল্লামক ৰাছুল হিচাপে বিশ্বাস কৰা। এইটো হৈছে এনেকুৱা বিষয়, যাৰ কোনো বিকল্প নাই। কিয়নো আল্লাহে কিয়ামতৰ দিনা সোধ-পোচ কৰিব যে, সি ৰাছুলসকলৰ আহ্বানত কেনেকুৱা সঁহাৰি দিছিল। এতেকে যদি তেওঁ মুমিন হয়, তেন্তে তেওঁ মহা বিজয় তথা মহা সফলতা অৰ্জন কৰিব। আনহাতে যদি সি কাফিৰ হয় তেন্তে স্পষ্ট ক্ষতিৰ সন্মুখীন হ'ব।"
       }
      ]
@@ -399,7 +360,6 @@
      "title": "মানুহে কেনেকৈ ইছলামত প্ৰৱেশ কৰে: দুটা সাক্ষ্য",
      "blocks": [
       {
-       "type": "text",
        "text": "এতেকে যিয়ে ইছলাম গ্ৰহণ কৰিব বিচাৰে, তাৰ কৰ্তব্য হৈছে, এই বাক্যৰ স্বীকৃতি দিয়া যে, أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله \"আশ্বহাদু আল লা ইলাহা ইল্লাল্লাহ, অ আশ্বাহাদু আন্না মুহাম্মাদাৰ ৰাছুলুল্লাহ\"। (অৰ্থাৎ মই সাক্ষ্য দিওঁ যে, আল্লাহৰ বাহিৰে আন কোনো সত্য উপাস্য নাই আৰু সাক্ষ্য দিওঁ যে, মুহাম্মদ চাল্লাল্লাহু আলাইহি অছাল্লাম হৈছে আল্লাহৰ ৰাছুল।) ইয়াৰ অৰ্থ জানি বুজি আৰু ইয়াৰ প্ৰতি ঈমান পোষণ কৰি স্বীকৃতি প্ৰদান কৰিলেই তেওঁ মুছলিম হিচাপে বিবেচিত হ'ব। ইয়াৰ পিছত লাহে লাহে চৰীয়তৰ যাৱতীয় বিধি-বিধান সম্পৰ্কে জ্ঞান অৰ্জন কৰিব লাগিব, যাতে আল্লাহে যিবোৰ বিষয় অনিবাৰ্য কৰিছে সেইবোৰ তেওঁ সুচাৰুৰূপে পালন কৰিব পাৰে।"
       }
      ]
@@ -413,7 +373,6 @@
      "title": "İslam nə deməkdir: yalnız Allaha təslim olmaq",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam kainatın yaradıcısı və onu idarə edən Allaha təslim olmaq, Ona sevərək və təzim edərək tabe olmaqdır. İslamın əsası Allaha, Onun Yaradıcı olduğuna və Ondan başqa olan hər bir şeyin yaradıldığına, yalnız Onun ibadətə layiq tək və şəriki olmayan ilah olduğuna iman etməkdir. Həmçinin ən gözəl adlar və ən kamil sifətlər, heç bir nöqsan olmadan mütləq kamillik Ona məxsusdur. O, nə doğmayıb, nə də doğulmayıb, Onun heç bir tayı və bənzəri də yoxdur. O, heç bir məxluqatına daxil olmayıb və onlarda da təcəssüm etməmişdir."
       }
      ]
@@ -422,7 +381,6 @@
      "title": "İslam bütün peyğəmbərlərin gətirdiyi Allah dinidir",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam, Allahın insanlardan qəbul edəcəyi yeganə dindir və o həmçinin bütün peyğəmbərlərin- onlara Allahın salamı olsun- gətirdiyi dindir."
       }
      ]
@@ -431,7 +389,6 @@
      "title": "Peyğəmbərlərə, onların kitablarına və Qurana iman",
      "blocks": [
       {
-       "type": "text",
        "text": "İslamın əsaslarından biri bütün elçilərə iman etmək, həmçinin Allahın bu elçiləri Onun əmrlərini qullarına çatdırmaq üçün göndərdiyinə və onlara kitablar nazil etdiyinə iman etməkdir. Bu elçilərin sonuncusu Muhəmməddir (Allahın dua və salamı üzərinə olsun). Allah onu əvvəlki elçilərin şəriətlərinə son qoyan və onları nəsx edən(hökmünü qaldıran) ilahi bir şəriətlə göndərmişdir. Allah onu əzəmətli dəlillərlə dəstəkləmişdir ki, bu dəlillərin də ən böyüyü Qurani-Kərimdir. O, aləmlərin Rəbbinin sözüdür, bəşəriyyətin tanıdığı ən əzəmətli kitabdır və o, məzmununda, ləfzində və nəzmində möcüzəvidir. Dünya və axirət səadətinə aparan haqqa hidayət ondadır. Endirildiyi ərəb dilində bir hərfi belə dəyişdirilmədən günümüzə qədər qorunaraq gəlmişdir."
       }
      ]
@@ -440,7 +397,6 @@
      "title": "Mələklərə, Qiyamət gününə və qədərə iman",
      "blocks": [
       {
-       "type": "text",
        "text": "İslamın əsaslarından biri də mələklərə və axirət gününə iman etməkdir. O gün-qiyamət günü Allah insanları etdikləri əməllərə görə hesaba çəkmək üçün qəbirlərdən dirildəcək. Kim mömin olduğu halda saleh əməllər işləyərsə, onun üçün cənnətdə qalıcı(əbədi) nemətlər vardır. Və kim kafir olub pis işlər görərsə, onun üçün isə cəhənnəmdə böyük əzab vardır.İmanın əsaslarından biri də Allahın xeyir və şərr olaraq təqdir etdiklərinə iman etməkdir."
       }
      ]
@@ -449,7 +405,6 @@
      "title": "İsa (əleyhissəlam) Allahın qulu və elçisidir",
      "blocks": [
       {
-       "type": "text",
        "text": "Müsəlmanlar İsanın Allahın qulu və rəsulu olduğuna, Allahın oğlu olmadığına iman edirlər. Çünki Allah əzəmətlidir, onun həyat yoldaşının və ya oğlunun olması mümkün deyildir. Lakin Allah bizə Quranda İsanın Allahın çoxlu möcüzələr verdiyi bir peyğəmbər olduğunu və Allahın onu öz qövmünü heç bir şəriki olmayan, tək olan Allaha ibadət etməyə çağırması üçün göndərdiyini xəbər vermişdir. Həmçinin Allah, İsanın insanlardan özünə ibadət etmələrini istəmədiyini, əksinə, özünün Yaradanına ibadət etdiyini xəbər vermişdir."
       }
      ]
@@ -458,7 +413,6 @@
      "title": "İslam fitrət və bərabərlik dinidir",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam, fitrətə və sağlam ağıla uyğun olan, normal nəfslərin(insanların) qəbul etdiyi bir dindir ki, Böyük Yaradan onu məxluqatı üçün şəriət etmişdir. İslam bütün insanlar üçün xeyir və xoşbəxtlik dinidir. O, heç bir kəsi irqinə və ya rənginə görə digərindən fərqləndirmir və insanlar bu dində bərabərdirlər. İslam dinində insan yalnız saleh əməlləri miqdarında digərlərindən fərqlənir."
       }
      ]
@@ -467,7 +421,6 @@
      "title": "Hər kəs Allaha, İslama və Muhəmmədə (s.a.v.) iman etməlidir",
      "blocks": [
       {
-       "type": "text",
        "text": "Ağıl sahibi olan hər bir insanın Rəbb olaraq Allaha, din olaraq İslama,rəsul olaraq Muhəmmədə (Allahın dua və salamı üzərinə olsun) iman etməsi vacibdir və bu, insanın seçim haqqı olmadığı bir məsələdir. Çünki, Uca Allah Qiyamət günü ondan göndərdiyi elçilərin dəvətinə necə tabe olduğunu soruşacaq. Əgər mömindirsə, onun üçün böyük zəfər və nicat vardır. Yox əgər kafirdirsə, açıq-aşkar zərərə uğrayacaq."
       }
      ]
@@ -476,7 +429,6 @@
      "title": "İnsan İslama necə girir: iki şəhadət",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam dinini qəbul etmək istəyən kəs mənasını bilərək və ona inanaraq : Əşhədu əllə iləhə illəllah və əşhədu ənnə Muhəmmədən rasulullah (Şahidlik edirəm ki, Allahdan başqa ibadətə layiq haqq ilah yoxdur və şahidlik edirəm ki, Muhəmməd Allahın Rəsuludur) deməlidir və beləliklə o, müsəlman olur. Sonra isə Allahın ona vacib etdiyi şeyləri yerinə yetirmək üçün İslamın qalan hökmlərini yavaş-yavaş öyrənməlidir."
       }
      ]
@@ -490,7 +442,6 @@
      "title": "Какво означава ислямът: подчинение само на Аллах",
      "blocks": [
       {
-       "type": "text",
        "text": "Исмямът е отдаване на Бог - Аллах, Създателят и Владетелят на вселената, и подчинение на Него чрез обич и възвеличение. Фундаментът на исляма е да се вярва в Аллах и че Той е Сътворителят, а всичко друго освен Него е творения, и че Той единствено заслужава да бъде обожествяван чрез богослужения, няма Той съдружник и няма друг истински бог, освен Него. Негови са прекрасните имена и съвършените качества, Той е напълно съвършен и няма недостатъци, не е раждал и не е роден, няма Той съдружник, съпруга или подобен, не се въплътява и не приема формата, на което и да било от своите творения."
       }
      ]
@@ -499,7 +450,6 @@
      "title": "Ислямът е религията на Аллах, донесена от всички пророци",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислямът е религията на Всевишния Аллах, Аллах не приема друга религия от хората, освен нея. Това е религията, с която са дошли всички пророци."
       }
      ]
@@ -508,7 +458,6 @@
      "title": "Вяра в пратениците, в техните книги и в Корана",
      "blocks": [
       {
-       "type": "text",
        "text": "От основите на исляма е да се вярва във всички пратеници, да се вярва, че Аллах ги е изпратил, за да оповестят повелите Му на Неговите раби и им е низпослал свещени книги. Последният от тях е Мухаммед ﷺ, Бог го изпратил с последния божествен закон, който отменя всички божествени закони преди него. Аллах го подкрепил с велики знмения, най-великото от тях е свещеният Коран, който е Словата на Господа, Бога на световете. Той е най-великата книга, която човечеството е виждало, удивителна в съдържанието, словата и подредбата си, в нея се съдържа напътствието към истината, която води до земното и отвъдното щастие. Тя е запазена на арабски език, така, както е низпослана, чак до ден днешен, не е промемена или заменена дори една буква от нея."
       }
      ]
@@ -517,7 +466,6 @@
      "title": "Вяра в ангелите, в Съдния ден и в предопределението",
      "blocks": [
       {
-       "type": "text",
        "text": "От основите на исляма е вярата в меляикетата - ангелите, както и вярата в Сетния ден - Деня на страшния съд, през който Аллах ще съживи хората от гробовете им, за да им направи на Съдния ден равносмета за делата. Който е бил вярващ и е вършел праведни дела, той ще бъде в непреходно блажентсво в Дженета - Рая, а който не е вярвал и е вършел злини, за него ще има огромно наказание и огъня на Ада. И от основните неща на исляма е да се вярва в това, което Аллах е предписал от добро и лошо."
       }
      ]
@@ -526,7 +474,6 @@
      "title": "Иса (мир нему) е раб и пратеник на Аллах",
      "blocks": [
       {
-       "type": "text",
        "text": "Мюсюлманите вярват, че Исус е раб Божи и негов пратеник, и че Исус не е божи син, защото Бог - Аллах, е превелик и не е допустимо да има съпруга или син. Но въпреки това Бог - Аллах, ни съобщава в Корана, че Исус е пророк, на когото е дарил много чудеса, и че Бог - Аллах, го е изпратил, за да призовава своя народ да служи единствено на Аллах, няма Той съдружник. Съобщава ни също, че Исус не е искал от хората да му служат и да го обожествяват, а самият той е служел на Сътворилия го и Го обожествявал."
       }
      ]
@@ -535,7 +482,6 @@
      "title": "Ислямът е религията на естествената природа и равенството",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислямът е религия, която е съвместима със здравия разум и неопетнените умове, той се приема от уравновесените души. Той е узаконената религия от Великия Създател за творенията Му и е религията на доброто и щастието за всички хора. Той не издига определена раса над друга или определен цвят на кожата над друг, при него хората са равни в това. Никой не се отличава в исляма от другите, освен със степента на праведните си дела."
       }
      ]
@@ -544,7 +490,6 @@
      "title": "Всеки трябва да вярва в Аллах, в исляма и в Мухаммед (с.а.с.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Дълг на всеки разумен човек е да вярва, че Аллах е Господът, ислямът е религията и Мухаммед е пратеник. Това е нещо, за което човек няма дадено право да избира, защото в Деня на равносметката ще бъде питан дали е откликнал на призива на пророците. И ако той е бил вярващ, за него ще има спасение и велик успех, но ако не е вярвал, за него ще има явна загуба."
       }
      ]
@@ -553,7 +498,6 @@
      "title": "Как човек влиза в исляма: двете свидетелства",
      "blocks": [
       {
-       "type": "text",
        "text": "Всеки, който пожелае да приеме исляма, трябва да каже: ,,Ешхеду елля иляхе илляллах уе ешхеду енне Мухаммеден расулюллах\" - ,,Засвидетелствам, че няма друг [истински] бог освен Аллах и засвидетелствам, че Мухаммед е пратеник на Аллах\"."
       }
      ]
@@ -567,7 +511,6 @@
      "title": "Islam kɔrɔ ye mun? ka i yɛrɛ di Ala ma dɔrɔn",
      "blocks": [
       {
-       "type": "text",
        "text": "Silamɛya ye yɛrɛkolon de ye Ala ye duniya danbaa n'a kow latigɛbaa,ani yɛrɛkolon a ye kanu ni bonya boloma,silamɛya sun ye limaniya de ye Ala ye,ani k'a le de ye danbaa ye, a tàna bɛɛ ye danfɛn ye, a le dɔrɔn de ni bàto ka kan farankan t'a la, tɔgɔ sanumanw b'a la ani mankutu kɔrɔtalenw, dafalenya dafalen y'a ta ye nàgasi tɛ min na, a ma bɔ fɛn na fɛn ma bɔ a la,sangaɲɔgɔn ma kɛ a la wali ɲɔgɔn na, a t'a ka danfɛn foyi bɔnfɛɲɔgɔnya."
       }
      ]
@@ -576,7 +519,6 @@
      "title": "Islam ye Ala ka diinɛ ye, annabi bɛɛ nana ni a ye",
      "blocks": [
       {
-       "type": "text",
        "text": "Silamaya ye Ala kɔrɔtalen ka diinɛ de ye dɔwɛrɛ tɛ minɛ min kɔ mɔgɔw bolo, a le de ye diinɛ ye Nabiɲuman tɛmɛnenw bɛɛ na na ni min ye kisi b'u ye."
       }
      ]
@@ -585,7 +527,6 @@
      "title": "Laadanɲɛ ni ciraw, u ka gafe n'an Qur'an na",
      "blocks": [
       {
-       "type": "text",
        "text": "Limaniya cidenw bɛɛ la o bɛ silamaya liliw la, a ni ko Ala ye cidenw ci u k'a ka yamaruyakan lase a ka jɔnw ma, a ye gafew jigi u kan, ka u laban ke kira Mamadu ye kisi b'a ye, Ala y'a ci ni Ala ka sariyaw ye min ye dafali kɛ ka ciden tɛmɛnenw ka sariyaw dosi,Ala y'a dɛmɛ ni kabako belebelew ye,u la belebeleba ye kurana sanuman ɲi ye,duniya bɛɛ tìgi kumakan,hadamadenya ye gafɛbá min dɔn, a kɔnɔfɛn n'a daɲɛ n'a sinfoya toko bɛ mɔgɔ kabakoya, kanda b'a kɔnɔ ka taa tiɲɛ ma min bɛ laseli kɛ ka taa kunandiya ma duniya ni lahara, ka see bin ma a tàngalen do arabukan na a jìgìna o min na, a ma yɛlɛma sɛbɛndenkelen fana ma falen a la."
       }
      ]
@@ -594,7 +535,6 @@
      "title": "Laadanɲɛ ni mɛlɛkɛw, laban don n'an tariku na",
      "blocks": [
       {
-       "type": "text",
        "text": "Limaniya mɛlɛkɛw la o bɛ silamaya liliw la,a ni limaniya don laban na, o don Ala bɛ mɔgɔw lakunu ka bɔ u kaburu kɔnɔ kiyamadon k'u fɛsɛfɛsɛ u ka baaraw la, ni mɔgɔ min ye baaraɲuman kɛ k'a sɔrɔ limaniyajɔn do nɛɛma duumɛlen b'o ye alijana kɔnɔ,ni min kaafiriya la ka baarajugu kɛ ɲankata belebele bɛ kɛ o ye tasuma kɔnɔ,limaniya Ala ka latigɛ hɛɛrɛma n'a tɔɔrɔman na o fana bɛ silamaya liliw la."
       }
      ]
@@ -603,7 +543,6 @@
      "title": "Isa (here bɛ a kan) ye Ala ka jɔn ni a ka ciraw ye",
      "blocks": [
       {
-       "type": "text",
        "text": "Silamɛ bɛ limaniya ko kira Isa ye Ala ka jɔn ye a ka ciden do Ala den tɛ! Ala ye màsabá de ye den tɛ sɛ ka k'a fɛ wali muso, n ka Ala y'an ladɔnniya kurana kɔnɔ ko Isa tun ye Nabiɲuman de ye Ala ye kabako caman di a ma, wa Ala y'a ci k'a mànton weele ka ta Ala kelen bàto ma filanan t'a la, a y'an ladɔnniya k'a fɔ Isa ma a bàtoli ɲini mɔgɔsi fɛ , o bila a yɛrɛ tun bɛ min bàto o y'a yɛrɛ Danbaa ye."
       }
      ]
@@ -612,7 +551,6 @@
      "title": "Islam ye danbe diinɛ ni ɲɔgɔnnyɔgɔn ye",
      "blocks": [
       {
-       "type": "text",
        "text": "Silamɛya ye diinɛ ye min bɛnnen bɛ dancogo ni hakili dafalen ma, Nin tilennenw bɛ sɔn a la, danbaa belebele n y'a sariya a ka danfɛnw ye, hɛrɛ ni kunandiya diinɛ de do bɛɛ ye,a tɛ siya woloma siya kan,jànko kɔlɔ kɔlɔ dɔ kan, hadamadenw bɛɛ ye kelen ye a kɔnɔ, silamaya tɛ mɔgɔ fusaya mɔgɔ kan fo n'a kɛra a ka baara ɲuman hakɛ ye."
       }
      ]
@@ -621,7 +559,6 @@
      "title": "Mɔgɔ bɛɛ ka kan ka la Ala, Islam ni Muhammad (s.a.w.) la",
      "blocks": [
       {
-       "type": "text",
        "text": "Limaniya bɛ waajibiya hakilima bɛɛ kan danbaa la k'a fɔ ko má don, ani silamaya diinɛ,ani Mamadu ka ciden ya,o ye fɛn ye Sugantili tɛ mɔgɔ bolo min na; k'a d'a kan Ala bɛ na a ɲininka kiyamadon a ye cidenw jaabi ni min ye; n'a kɛra limaniyajɔn ye sésɔrɔ ni kisi belebele b'a ye, n'a kɛra fitiriwale ye bɔnɛ bangenen bɛ k'a ye."
       }
      ]
@@ -630,7 +567,6 @@
      "title": "Cogo min mɔgɔ bɛ don Islam kɔnɔ: seedali fila",
      "blocks": [
       {
-       "type": "text",
        "text": "Ni mɔgɔ min b'a fɛ ka don silamaya la a b'a fɔ:(n bɛ seereya ko má foyi tɛ yen fo Ala n bɛ seereya ko kira Mamadu y'a ka ciden ye), a limaniyalen a la a b'a kɔrɔdɔn, a bɛ kɛ silama ye ni o ye ; o kɔfɛ a bɛ silamɛ sariya tɔw kalan dɔnni dɔnni ; Ala ye min waajibiya a kan a k'o kɛ."
       }
      ]
@@ -644,7 +580,6 @@
      "title": "ইসলামের অর্থ: একমাত্র আল্লাহর কাছে আত্মসমর্পণ",
      "blocks": [
       {
-       "type": "text",
        "text": "ইসলাম হলো বিশ্বজগতের স্রষ্টা ও নির্বাহক আল্লাহর কাছে আত্মসমর্পণ করা এবং ভালোবাসা ও শ্রদ্ধার সাথে তাঁর জন্য অনুগত হওয়া। ইসলামের ভিত্তি হল আল্লাহতে ঈমান আনয়ন করা, তিনিই হলেন স্রষ্টা এবং তিনি ব্যতীত অন্য সব কিছু সৃষ্ট মাখলূক। একমাত্র তিনি ইবাদতের হকদার, তাঁর কোনো অংশীদার নেই। তিনি ছাড়া কেউ সত্যিকারের মাবূদ (উপাস্য) নেই। তাঁর রয়েছে সবচেয়ে সুন্দরতম নামসমূহ এবং সুউচ্চ গুণাবলি। তাঁর রয়েছে নিঃশর্ত পরিপূর্ণতা, এতে কোন অপূর্ণতা নেই। তিনি কাউকে জন্ম দেননি এবং তাঁকেও কেউ জন্ম দেয়নি। তাঁর সমকক্ষ ও সমতুল্য কেউ নেই। তিনি তাঁর কোন সৃষ্টির কোনো জিনিসের মধ্যে প্রবেশ করেন না এবং সৃষ্টিকুলের শরীরও গ্রহণ করেন না।"
       }
      ]
@@ -653,7 +588,6 @@
      "title": "ইসলাম আল্লাহর দ্বীন, যা جميع নবীগণ এনেছেন",
      "blocks": [
       {
-       "type": "text",
        "text": "ইসলাম হলো মহান আল্লাহ তা'আলার ধর্ম, যা ছাড়া অন্য কোনো ধর্ম মানুষের কাছ থেকে তিনি গ্রহণ করবেন না। এটি সেই ধর্ম যা নিয়ে সকল নবী আলাইহিমুস সালাম আগমন করেছেন।"
       }
      ]
@@ -662,7 +596,6 @@
      "title": "রাসূলগণ, তাঁদের কিতাব ও কুরআনে বিশ্বাস",
      "blocks": [
       {
-       "type": "text",
        "text": "ইসলামের মূল ভিত্তির মধ্যে রয়েছে রাসূলদের প্রতি ঈমান আনয়ন করা। আল্লাহ তাঁর বান্দাদের কাছে তাঁর আদেশগুলো পৌঁছে দেওয়ার জন্য রাসূলদের (বার্তাবাহকদের) পাঠিয়েছেন এবং তাদের কাছে কিতাব নাযিল করেছেন। তাদের মধ্যে সর্বশেষ ছিলেন মুহাম্মাদ আলাইহিস সালাম। আল্লাহ তাঁকে তাঁর পূর্বের রাসলূদের শরীয়ত রহিতকারী আল্লাহর সর্বশেষ শরীয়ত দিয়ে পাঠিয়েছেন। আল্লাহ তাঁকে অনেক বড় নিদর্শন দ্বারা শক্তিশালী করেছেন, যার মধ্যে সর্বশ্রেষ্ঠ হল বিশ্বজগতের রবের (প্রভুর) বাণী আল-কুরআনুল কারীম। মানব জাতির জানা সর্বশ্রেষ্ঠ গ্রন্থ। এটি তাঁর বিষয়বস্তু, শব্দ গঠন এবং বাক্য বিন্যাসে মুজিযা (অক্ষমকারী)। এতে রয়েছে দুনিয়া ও আখিরাতে সৌভাগ্যের পথ নির্দেশকারী সত্যের হিদায়েত। এটি আজ পর্যন্ত তার নাযিল হওয়া আরবী ভাষায় সংরক্ষিত রয়েছে। তার একটি অক্ষরও বিকৃত ও পরিবর্তন করা হয়নি।"
       }
      ]
@@ -671,7 +604,6 @@
      "title": "ফেরেশতা, কিয়ামত দিবস ও তাকদীরে বিশ্বাস",
      "blocks": [
       {
-       "type": "text",
        "text": "আর ইসলামের মৌলিক নীতির মধ্যে রয়েছে ফিরিশতা ও শেষ দিনের প্রতি বিশ্বাস। কিয়ামাতের সেদিন আল্লাহ তাদেরকে তাদের কৃতকর্মের হিসাব নেওয়ার জন্য কবর থেকে পুনরুত্থিত করবেন। সুতরাং যে ব্যক্তি মুমিন অবস্থায় সৎকাজ করবে, তার জন্যে রয়েছে জান্নাতের চিরস্থায়ী সুখ। পক্ষান্তরে যে ব্যক্তি কুফুরী (অবিশ্বাস) করবে ও মন্দ কাজ করবে, তার জন্য রয়েছে জাহান্নামের কঠিন শাস্তি। ইসলামের ভিত্তিগুলোর মধ্যে আরো রয়েছে যে, আল্লাহ যা ভালো বা মন্দ তাকদীর নির্ধারণ করেছেন, তাতে বিশ্বাস করা।"
       }
      ]
@@ -680,7 +612,6 @@
      "title": "ঈসা (আঃ) আল্লাহর বান্দা ও রাসূল",
      "blocks": [
       {
-       "type": "text",
        "text": "মুসলিমরা বিশ্বাস করে যে, ঈসা 'আলাইহিস সালাম আল্লাহর বান্দা এবং তাঁর রাসূল এবং তিনি আল্লাহর পুত্র নন। কারণ আল্লাহ মহান, তাঁর স্ত্রী বা পুত্র থাকতে পারে না। তবে আল্লাহ কুরআনে আমাদের বলেছেন যে, ঈসা 'আলাইহিস একজন নবী ছিলেন, যাকে আল্লাহ অনেক অলৌকিক ঘটনা দিয়েছেন এবং আল্লাহ তাঁকে তাঁর কওমের লোকেদেরকে একমাত্র আল্লাহর ইবাদত (উপাসনা) করার জন্য আহ্বান করতে পাঠিয়েছেন, যার কোনো শরীক নেই। তিনি আমাদের বলেছেন যে, ঈসা 'আলাইহিস সালাম মানুষদেরকে তাঁর ইবাদত (উপাসনা) করতে বলেননি; বরং তিনি নিজেই তাঁর স্রষ্টার ইবাদত (উপাসনা) করেছেন।"
       }
      ]
@@ -689,7 +620,6 @@
      "title": "ইসলাম ফিতরাত ও সমতার দ্বীন",
      "blocks": [
       {
-       "type": "text",
        "text": "ইসলাম সাধারণ প্রকৃতি এবং সুস্থ মনের সাথে সামঞ্জস্যপূর্ণ একটি ধর্ম। পক্ষপাতহীন অন্তরসমূহ সহজে এটি গ্রহণ করে। মহান সৃষ্টিকর্তা তাঁর সৃষ্টির জন্য এটি মনোনীত করেছেন এবং এটি সমস্ত মানুষের জন্য কল্যাণ ও সুখের ধর্ম। ইসলাম এক জাতিকে অপর জাতির ওপর এবং এক বর্ণকে অপর বর্ণের ওপর প্রাধান্য দেয় না। ইসলামের ভেতর মানুষ তার ভাল কাজের পরিমাণ ছাড়া অন্যদের থেকে বৈশিষ্ট্য মণ্ডিত হয় না।"
       }
      ]
@@ -698,7 +628,6 @@
      "title": "প্রত্যেককে আল্লাহ, ইসলাম ও মুহাম্মদ (সাঃ)-এ বিশ্বাস করতে হবে",
      "blocks": [
       {
-       "type": "text",
        "text": "প্রত্যেক বিবেক সম্পন্ন ব্যক্তিকে অবশ্যই আল্লাহকে রব হিসাবে, ইসলামকে দীন (ধর্ম) হিসেবে এবং মুহাম্মদ সাল্লাল্লাহু 'আলাইহি ওয়াসাল্লামকে রাসূল হিসাবে বিশ্বাস করা ফরয। এটি মেনে নেওয়া এমন একটি ফরয, যার উপর কোন ব্যক্তির কোনো স্বাধীনতা নেই। কেননা সে রাসূলগণকে কী উত্তর দিয়েছে সে সম্পর্কে আল্লাহ কিয়ামতের দিন তাকে জিজ্ঞাসা করবেন। যদি সে মুমিন (বিশ্বাসী) হয়, তবে তার জন্য রয়েছে মহান বিজয় ও সফলতা। আর যদি সে কাফির (অবিশ্বাসী) হয়, তবে তার জন্য রয়েছে স্পষ্ট ধ্বংস ও ক্ষতি।"
       }
      ]
@@ -707,7 +636,6 @@
      "title": "কীভাবে মানুষ ইসলামে প্রবেশ করে: দুটি সাক্ষ্য",
      "blocks": [
       {
-       "type": "text",
        "text": "আর যে ব্যক্তি ইসলামে প্রবেশ করার ইচ্ছা করে, তার কর্তব্য হলো নিম্নোক্ত কালিমার অর্থ জেনে এবং তার প্রতি বিশ্বাস রেখে বলা: أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله 'আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ব্যতীত কোনো প্রকৃত ইলাহ নেই এবং মুহাম্মাদ আল্লাহর রাসূল।' এভাবে সে একজন মুসলিম হয়ে যাবে। এরপরে ধীরে ধীরে শরী'আতের বাকি বিধি-বিধান শিখবে, যাতে করে আল্লাহ তার উপরে যা আবশ্যক করেছেন তা সে পালন করতে পারে।"
       }
      ]
@@ -721,7 +649,6 @@
      "title": "Šta islam znači: predanost samo Allahu",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam predstavlja predanost Allahu, Stvoritelju svemira i njegovom Upravitelju, te pokornost Njemu kroz ljubav i veličanje. Osnova islama je vjerovanje u Allaha, da je On Stvoritelj, a da je sve osim Njega stvoreno, kao i to da je On Jedini Koji zaslužuje da bude obožavan, i nema sudruga. Nema istinskog Boga koji zaslužuje ibadet osim Njega. On ima najljepša imena i najuzvišenije osobine, On je apsolutno savršen. On nije rodio i nije rođen, niko Mu ravan nije, i niko Mu sličan nije. On se ne utjelovljuje u bilo šta, niti se sjedinjuje s bilo čim."
       }
      ]
@@ -730,7 +657,6 @@
      "title": "Islam je Allahova vjera koju su donijeli svi poslanici",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam je vjera Allaha Uzvišenog Koji od ljudi neće prihvatiti bilo koju vjeru mimo nje. To je vjera kojoj su pozivali svi vjerovjesnici, Allahov mir i spas neka je s njima."
       }
      ]
@@ -739,7 +665,6 @@
      "title": "Vjerovanje u poslanike, njihove knjige i Kur'an",
      "blocks": [
       {
-       "type": "text",
        "text": "Jedan od temelja islama jeste vjerovanje u sve poslanike, kao i vjerovanje da ih je Allah slao kako bi ljudima prenijeli Njegove zapovijedi, te vjerovanje da im je On objavljivao knjige. Posljednji od njih je Muhammed, neka je mir na njega, kojeg je Allah poslao sa konačnim božanskim zakonom koji dokida zakone poslanika prije njega. Allah mu je pružio velika znamenja, a najveće od njih je Kur'an, riječ Gospodara svjetova, najveličanstvenija knjiga koju je čovječanstvo ikada imalo. Kur'an je nadnaravan u svome sadržaju, izrazu i stilu, te se u njemu nalazi uputa koja vodi ka sreći na ovom i na budućem svijetu. Kur'an je do današnjeg dana sačuvan na arapskom jeziku na kojem je i objavljen, bez bilo kakve izmjene, pa makar se radilo o jednom jedinom slovu."
       }
      ]
@@ -748,7 +673,6 @@
      "title": "Vjerovanje u meleke, Sudnji dan i odredbu",
      "blocks": [
       {
-       "type": "text",
        "text": "Jedan od temelja islama jeste i vjerovanje u meleke, te u Sudnji dan kada će Allah oživjeti ljude i izvesti ih iz grobova, kako bi im sudio za djela koja su radili. Onaj ko je činio dobra djela i vjerovao, vječno će uživati u Džennetu, a onaj ko je uznevjerovao i činio zlodjela, imat će silnu kaznu u Džehennemu. Osim toga, jedan od temelja islama je i vjerovanje u Božiju odredbu, bilo da je dobra ili loša."
       }
      ]
@@ -757,7 +681,6 @@
      "title": "Isa (mir s njim) je Allahov rob i poslanik",
      "blocks": [
       {
-       "type": "text",
        "text": "Muslimani vjeruju da je Isa (Isus) Allahov rob i poslanik, a ne Njegov sin, jer On je Uzvišeni i ne priliči mu da ima suprugu ili dijete. Allah nas je u Kur'anu obavijestio da je Isa bio poslanik kojem je On dao mnoge mudžize (čuda), te da je poslan da poziva svoj narod da obožavaju samo Njega, bez bilo kakve primjese širka. Pored toga, obaviješteni smo putem kur'anskih tekstova da Isa nije zahtijevao od ljudi da ga obožavaju. Naprotiv, on je sam obožavao samo svoga Stvoritelja."
       }
      ]
@@ -766,7 +689,6 @@
      "title": "Islam je vjera iskonske prirode i jednakosti",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam je vjera koja je u skladu s prirodom i zdravim razumom, te je kao takvu neiskvarene duše prihvataju. Islamski zakon propisao je Uzvišeni Stvoritelj u korist Svojih stvorenja. To je vjera dobra i sreće za sve ljude, ona ne pravi razliku na osnovu rase ili boje, jer svi su ljudi u islamu jednaki i niko nema prednost nad drugim osim po pobožnosti i dobrim djelima."
       }
      ]
@@ -775,7 +697,6 @@
      "title": "Svako mora vjerovati u Allaha, islam i Muhammeda (s.a.v.s.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Svaka razumna osoba treba vjerovati u Allaha kao Gospodara, u islam kao vjeru, i u Muhammeda kao poslanika. Ovo nije stvar izbora, jer će Allah na Sudnjem danu pitati ljude da li su se odazvali na pozive poslanika. Ko je bio vjernik, čeka ga veliki uspjeh i spas, a ko je bio nevjernik, njemu je neminovna propast."
       }
      ]
@@ -784,7 +705,6 @@
      "title": "Kako čovjek ulazi u islam: dva šehadeta",
      "blocks": [
       {
-       "type": "text",
        "text": "Onaj ko želi prihvatiti islam, treba kazati: \"Svjedočim da nema istinskog Boga osim Allaha i svjedočim da je Muhammed Njegov poslanik.\" Ove riječi treba izgovoriti uz poznavanje njihovog značenja i vjerujući u njih. Na taj način čovjek postaje musliman, a poslije se treba podučiti, korak po korak, ostalim vjerskim propisima, kako bi ispunio obaveze kojima Ga je Allah zadužio."
       }
      ]
@@ -798,7 +718,6 @@
      "title": "Co znamená islám: odevzdání se jedinému Alláhu",
      "blocks": [
       {
-       "type": "text",
        "text": "Islám znamená odevzdat se Bohu, Stvořiteli tohoto světa, který ho také řídí, a být vůči Němu poslušný s láskou a úctou. Základem islámu je víra v Boha, že On je Stvořitel a vše ostatní je Jím stvořené a že On jediný bez společníků si zaslouží být uctíván, nikdo jiný, a že má překrásná jména a vznešené vlastnosti, je zcela dokonalý, neplodil a nebyl zplozen a nikdo mu není roven ani podoben a ani se nevtěluje do žádného ze Svých stvoření."
       }
      ]
@@ -807,7 +726,6 @@
      "title": "Islám je Alláhovo náboženství, přinesené všemi proroky",
      "blocks": [
       {
-       "type": "text",
        "text": "Islám je náboženstvím Všemohoucího Boha, který od lidí nepřijme žádné jiné náboženství. A je to náboženství, se kterým přišli všichni proroci (mír s nimi)."
       }
      ]
@@ -816,7 +734,6 @@
      "title": "Víra v posly, jejich knihy a Korán",
      "blocks": [
       {
-       "type": "text",
        "text": "Do základů islámu patří víra ve všechny posly a že Bůh poslal posly, aby předali Jeho rozkazy Jeho služebníkům, a také jim seslal knihy. Posledním poslem byl Muhammad (mír s ním), kterého Bůh seslal s Božím zákonem, který zrušil všechny Jeho předešlé zákony. Bůh ho také posílil zázraky, největším z nich je Korán, slova Pána všech světů, který je nejvelkolepější knihou, kterou lidstvo poznalo. Je zázračný svým jazykem i obsahem, je v něm správné vedení k pravdě, které vede ke štěstí na tomto i v budoucím světě. Tato kniha je ochráněna v arabském jazyce, ve kterém byla seslána, a nebylo v ní změněno ani ztraceno ani jediné písmeno."
       }
      ]
@@ -825,7 +742,6 @@
      "title": "Víra v anděly, v Den poslední a v boží rozhodnutí",
      "blocks": [
       {
-       "type": "text",
        "text": "Do základů islámu patří víra v anděly a víra v soudný den, kdy Bůh vzkřísí lidi z jejich hrobů, aby jim zúčtoval jejich činy, a tomu, kdo konal dobré skutky a byl věřícím, se dostane věčné blaženosti v ráji, zatímco tomu, kdo nevěřil a konal špatné skutky, se dostane velkých muk v ohni. Do základů islámu také patří víra v osud, který určil Bůh, ať je dobrý, nebo špatný."
       }
      ]
@@ -834,7 +750,6 @@
      "title": "Ježíš (mír s ním) je Alláhův služebník a posel",
      "blocks": [
       {
-       "type": "text",
        "text": "Muslimové věří, že Ježíš je Božím služebníkem a poslem a že není synem Božím, protože Bůh je tak velkolepý, že nemůže mít ženu nebo syna. Ale Bůh v Koránu oznámil, že Ježíš byl prorokem, kterému Bůh dal mnoho zázraků, a že ho Bůh poslal, aby vyzýval svůj lid k uctívání jediného Boha, který nemá žádného společníka. A oznámil nám, že Ježíš nežádal po lidech, aby ho uctívali, naopak on sám uctíval svého Stvořitele."
       }
      ]
@@ -843,7 +758,6 @@
      "title": "Islám je náboženství přirozenosti a rovnosti",
      "blocks": [
       {
-       "type": "text",
        "text": "Islám je náboženství, které je v souladu s přirozeností a zdravým rozumem, a normální lidé ho přijímají. Toto náboženství seslal velký Stvořitel Svému stvoření a je to náboženství dobra a štěstí pro všechny lidi, bez rozdílu rasy nebo barvy. Všichni lidé jsou si v něm rovni a liší se pouze tím, kolik kdo činí dobrých skutků."
       }
      ]
@@ -852,7 +766,6 @@
      "title": "Každý musí věřit v Alláha, islám a Muhammada (s.a.v.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Je povinné, aby rozumný člověk uvěřil v Boha jako svého Pána, v islám jako své náboženství a v Muhammada jako posla. V tomto člověk nemá na výběr, protože Bůh se ho v soudný den zeptá, zda odpověděl na výzvu poslů, a pokud byl věřícím, dostane se mu úspěchu a velké blaženosti, zatímco pokud byl nevěřícím, dostane se mu jasné prohry."
       }
      ]
@@ -861,7 +774,6 @@
      "title": "Jak vstoupit do islámu: dvě svědectví",
      "blocks": [
       {
-       "type": "text",
        "text": "A tomu, kdo chce vstoupit do islámu, stačí, aby řekl: (Není boha kromě Boha a Muhammad je posel Boží) a věděl, co to znamená, a věřil tomu. Tak se stane muslimem a pak se může postupně naučit ostatní islámská nařízení, aby mohl vykonávat to, co mu Bůh nařídil."
       }
      ]
@@ -875,7 +787,6 @@
      "title": "Was Islam bedeutet: Hingabe an Allah allein",
      "blocks": [
       {
-       "type": "text",
        "text": "Der Islam ist die Ergebung zu Allah, dem Schöpfer und Planer dieses Universums, und der Gehorsam Ihm gegenüber aus Liebe und Ehrerweisung. Die Grundlage des Islams ist der Glaube an Allah und daran, dass Er der Schöpfer ist und alles außer Ihm Geschöpfe sind, sowie daran, dass Ihm alleine die Anbetung zusteht ohne einen Teilhaber neben Ihm. Niemand wird zu Recht angebetet außer Er und Ihm gehören die schönsten Namen und höchsten Eigenschaften. Ihm gehört die gesamte Vollkommenheit ohne jeglichen Mangel. Er hat nicht gezeugt und ist nicht gezeugt worden und niemand ist Ihm jemals ebenbürtig oder gleich. Er löst und verkörpert sich nicht in etwas von Seiner Schöpfung."
       }
      ]
@@ -884,7 +795,6 @@
      "title": "Islam ist Allahs Religion, die alle Propheten brachten",
      "blocks": [
       {
-       "type": "text",
        "text": "Der Islam ist die Religion Allahs - erhaben ist Er - und Er nimmt von den Menschen keine andere Religion an. Es ist die Religion, mit der alle Propheten - Friede sei auf ihnen - gekommen sind."
       }
      ]
@@ -893,7 +803,6 @@
      "title": "Glaube an die Gesandten, ihre Bücher und den Koran",
      "blocks": [
       {
-       "type": "text",
        "text": "Zu den Grundlagen des Islams gehört auch der Glaube an alle Gesandten und daran, dass Allah die Gesandten entsandte, damit sie Seinen Dienern Seine Befehle übermitteln, und dass Er ihnen Büchern offenbarte. Der letzte dieser Gesandten ist Muhammad - Friede sei auf ihm. Diesen entsandte Allah mit der abschließenden, göttlichen Gesetzgebung, welche die Gesetzgebungen der Gesandten vor ihm aufhebt. Allah stützte ihn durch gewaltige Zeichen und das gewaltigste dieser Zeichen ist der edle Quran, die Worte des Herrn der Weltenbewohner. Er ist das gewaltigste Buch, welches die Menschheit je kannte, und wundersam in seinem Inhalt, seinem Ausdruck und seiner Dichtung. In ihm befindet sich die Rechtleitung zur Wahrheit, welche zur Glückseligkeit im Dies- und Jenseits führt. Er wird bis zum Tag der Auferstehung in der arabischen Sprache, in der er offenbart wurde, bewahrt bleiben, und kein einziger Buchstabe darin wird verändert oder vertauscht."
       }
      ]
@@ -902,7 +811,6 @@
      "title": "Glaube an die Engel, den Jüngsten Tag und die Vorherbestimmung",
      "blocks": [
       {
-       "type": "text",
        "text": "Zu den Grundlagen des Islams gehört auch der Glaube an die Engel und den Jüngsten Tag, an dem Allah die Menschen alle am Tag der Auferstehung aus ihren Gräbern auferstehen lässt, damit Er sie für ihre Taten zur Rechenschaft zieht. Wer gute Taten verrichtete und dabei gläubig war, erhält die beständigen Gnaden im Paradies. Und wer ungläubig war und üble Taten verrichtete, der erhält die gewaltige Strafe im Höllenfeuer. Zu den Grundsätzen des Islam gehört außerdem der Glaube an das, was Allah an Gutem oder Schlechtem vorherbestimmt hat."
       }
      ]
@@ -911,7 +819,6 @@
      "title": "Jesus (Friede sei mit ihm) ist Allahs Diener und Gesandter",
      "blocks": [
       {
-       "type": "text",
        "text": "Die Muslime glauben daran, dass 'Isa ein Diener und Gesandter Allahs ist, und nicht dass er der Sohn Allahs ist, da Allah allmächtig ist und es nicht möglich ist, dass Er eine Ehefrau oder einen Sohn hat. Jedoch berichtete Allah uns im Quran, dass 'Isa ein Prophet war, dem Allah zahlreiche Wunder gab und den Allah entsandte, damit er sein Volk zur alleinigen Anbetung Allahs, ohne einen Teilhaber neben Ihm, aufruft. Er berichtete uns auch, dass 'Isa niemals von den Menschen erwartet hat, dass sie ihm dienen. Vielmehr hat er selbst auch seinem Schöpfer gedient!"
       }
      ]
@@ -920,7 +827,6 @@
      "title": "Islam ist die Religion der natürlichen Veranlagung und Gleichheit",
      "blocks": [
       {
-       "type": "text",
        "text": "Der Islam ist eine Religion, die mit der natürlichen Veranlagung und dem gesunden Verstand übereinstimmt und die von den unversehrten Seelen akzeptiert wird. Der allmächtige Schöpfer legte ihn für Seine Schöpfung fest. Er ist die Religion des Guten und der Glückseligkeit für alle Menschen. Er bevorzugt keine Ethnie gegenüber einer anderen und keine Hautfarbe gegenüber einer anderen. Die Menschen sind gleichgestellt und zeichnen sich im Islam nur entsprechend ihrer guten Taten ab."
       }
      ]
@@ -929,7 +835,6 @@
      "title": "Jeder muss an Allah, den Islam und Muhammad (s.a.w.) glauben",
      "blocks": [
       {
-       "type": "text",
        "text": "Jeder Mensch bei Verstand muss an Allah als Herrn, an den Islam als Religion und an Muhammad als Gesandten glauben. Der Mensch hat bei diesem Befehl keine Wahl, da Allah ihn am Tag der Auferstehung darüber fragen wird, wie er den Gesandten antwortete. Wenn er gläubig war, steht ihm der Gewinn und der gewaltige Erfolg zu. War er jedoch ungläubig, steht ihm der deutliche Verlust zu."
       }
      ]
@@ -938,7 +843,6 @@
      "title": "Wie man den Islam annimmt: die zwei Glaubenszeugnisse",
      "blocks": [
       {
-       "type": "text",
        "text": "Wer den Islam annehmen möchte, der muss sagen: „Asch-hadu an la ilaha illa Allah, wa asch-hadu anna Muhammadan Rasulullah\" (Ich bezeuge, dass es keinen anbetungswürdigen Gott außer Allah gibt, und ich bezeuge, dass Muhammad der Gesandte Allahs ist.), an die Bedeutung davon glauben und danach handeln. Dadurch wird er ein Muslim. Daraufhin kann er die restlichen Vorschriften des Islams Stück für Stück erlernen, damit er das ausführen kann, wozu Allah ihn verpflichtete."
       }
      ]
@@ -952,7 +856,6 @@
      "title": "اسلام یعنی چه: تسلیم شدن به الله تنها",
      "blocks": [
       {
-       "type": "text",
        "text": "اسلام یعنی تسلیم شدن در برابر آفریدگار هستی و تدبیر کنندهٔ آن و سر سپردن به او از روی محبت و بزرگداشت. اساس اسلام، ایمان آوردن به الله است و اینکه او آفریدگار است و هر چه جز اوست آفریدهٔ او، و اوست که به تنهایی و بدون شریک شایستهٔ عبادت است. معبودی به حق جز او نیست، دارای نامهای نیک و صفات والاست، دارای کمال مطلق و بدون نقص است، نه زاده و نه زاده شده و همتا و همانند ندارد و در هیچ یک از بندگانش حلول نمییابد و در بدن هیچ یک از آفریدگانش شکل نمیگیرد."
       }
      ]
@@ -961,7 +864,6 @@
      "title": "اسلام دین الله است که همه پیامبران آن را آوردند",
      "blocks": [
       {
-       "type": "text",
        "text": "اسلام همان دینی است که الله تعالی دینی جز آن را نمیپذیرد و همان دینی است که همهٔ پیامبران آوردهاند."
       }
      ]
@@ -970,7 +872,6 @@
      "title": "ایمان به پیامبران، کتاب‌هایشان و قرآن",
      "blocks": [
       {
-       "type": "text",
        "text": "یکی از اصول اسلام، ایمان به همهٔ پیامبران است و اینکه الله پیامبران را فرستاده تا دستورات او را به بندگانش برسانند و کتابهایی را بر آنها نازل کرده و آخرین آنان، محمد صلی الله علیه وسلم است که خداوند او را با آخرین شریعت الهی که خاتمه دهنده و ناسخ شرایع پیامبران پیشین است فرستاده و او را با نشانههای بزرگ که بزرگترینش قرآن کریم یعنی کلام پروردگار جهانیان است تایید کرده است. این کتاب بزرگترین کتابی است که بشریت آن را شناخته است و در مضمون و لفظ و نظمش معجزه است و شامل هدایت به حقی است که به سعادت در دنیا و آخرت میرساند. این کتاب تا امروز به همان زبان عربی که به آن نازل شده موجود است، بدون آنکه حتی یک حرف از آن دچار تغییر و تبدیل شود."
       }
      ]
@@ -979,7 +880,6 @@
      "title": "ایمان به فرشتگان، روز قیامت و تقدیر",
      "blocks": [
       {
-       "type": "text",
        "text": "یکی از اصول اسلام، ایمان به ملائکه و ایمان به روز آخرت است، چنانکه خداوند مردم را در روز قیامت از قبرهایشان برانگیخته میسازد تا آنان را برای کارهایی که انجام دادهاند محاسبه کند، پس هرکه کارهای نیک انجام داده باشد و مؤمن باشد در بهشت زندگی پرنعمت ابدی خواهد داشت و کسی که کفر ورزد و کارهای بد انجام دهد در آتش دوزخ دچار عذاب بزرگ خواهد شد. و از اصول اسلام، ایمان به خیر و شر مقدّر شده از سوی الله متعال است."
       }
      ]
@@ -988,7 +888,6 @@
      "title": "عیسی علیه‌السلام بنده و پیامبر الله است",
      "blocks": [
       {
-       "type": "text",
        "text": "مسلمانان به این ایمان دارند که عیسی -علیه السلام- پیامبر و بندهٔ الله است و نه فرزند او؛ زیرا الله چنان عظیم است که ممکن نیست همسر و فرزند داشته باشد. پروردگار در قرآن به ما گفته است که عیسی پیامبری بوده که خداوند معجزات بسیاری به او داده بود و او را برای دعوت قومش به سوی عبادت الله فرستاد و بیان کرده که عیسی از مردم نخواسته که او را عبادت کنند، بلکه او خود خالقش را عبادت میکرد."
       }
      ]
@@ -997,7 +896,6 @@
      "title": "اسلام دین فطرت و برابری است",
      "blocks": [
       {
-       "type": "text",
        "text": "اسلام دینی است هماهنگ با فطرت و عقل سلیم که هر نفس سالم و متعادلی آن را میپذیرد و پروردگار بزرگ این دین را برای آفریدگان خود قرار داده است. و دینی است برای خیر و سعادت همهٔ مردم، و هیچ نژادی را بر نژاد دیگر و رنگی را بر رنگ دیگر برتری نمیدهد، و مردم در آن برابر هستند و در اسلام کسی بر دیگری جز به اندازهٔ اعمال نیک خود برتری نمییابد."
       }
      ]
@@ -1006,7 +904,6 @@
      "title": "هر کس باید به الله، اسلام و محمد ﷺ ایمان بیاورد",
      "blocks": [
       {
-       "type": "text",
        "text": "بر هر انسان عاقلی واجب است که به پروردگاری الله متعال و دین اسلام و پیامبری محمد -صلی الله علیه وسلم- ایمان بیاورد و انسان در انتخاب یا عدم انتخاب این امر صاحب اختیار نیست، زیرا الله تعالی در روز قیامت از او دربارهٔ پاسخش به پیامبران خواهد پرسید، پس اگر مؤمن باشد پیروز شده و به رستگاری بزرگ دست یافته و اگر کافر باشد گرفتار خسران آشکار شده است."
       }
      ]
@@ -1015,7 +912,6 @@
      "title": "چگونه انسان به اسلام وارد می‌شود: دو شهادت",
      "blocks": [
       {
-       "type": "text",
        "text": "کسی که قصد ورود به اسلام دارد، باید با ایمان و آگاهی کامل بگوید: «أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله». پس از بر زبان آوردن این دو جمله، شخص مسلمان میشود، سپس باید بقیهٔ شرایع اسلام را به تدریج فرا گیرد تا بتواند آنچه را الله برای او واجب ساخته انجام دهد."
       }
      ]
@@ -1029,7 +925,6 @@
      "title": "Ce que signifie l'islam : la soumission à Allah seul",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam, c'est la soumission à Allah, le Créateur et l'Agenceur de l'Univers. C'est le fait de se soumettre à Lui par amour et vénération. La base de l'Islam est de croire en Allah, qu'Il est le Créateur et que tout en dehors de Lui est une créature. Il est Celui qui mérite l'adoration, Seul et sans associé, et rien ni personne ne mérite d'être adoré excepté Lui. Il possède les plus beaux Noms, les plus hauts Attributs, de même qu'Il est caractérisé par la perfection absolue et sans aucun manquement. Il n'a pas enfanté, n'a pas été enfanté, rien ne Lui est égal, ni semblable. Il ne s'unit, ne fusionne, ni ne s'incarne en qui ou quoi que ce soit de Sa création, Gloire et Pureté à Lui et qu'Il soit Exalté."
       }
      ]
@@ -1038,7 +933,6 @@
      "title": "L'islam est la religion d'Allah, apportée par tous les prophètes",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam est La religion d'Allah, Exalté soit-Il, et Il n'accepte aucune autre religion de la part des gens. Et c'est la religion apportée par l'ensemble des Prophètes (que la paix soit sur eux )."
       }
      ]
@@ -1047,7 +941,6 @@
      "title": "La foi aux messagers, à leurs livres et au Coran",
      "blocks": [
       {
-       "type": "text",
        "text": "Parmi les fondements de l'Islam, il y a la foi en l'ensemble des Messagers, qu'Allah les a envoyés afin qu'ils transmettent Ses ordres à Ses serviteurs, qu'Il leur a envoyé des Livres, et que le dernier de ces Messagers fut Mouḥammad ﷺ. Allah lui a envoyé une Législation divine qui scelle et abroge celles des Messagers venus avant lui. Allah l'a soutenu par d'immenses prodiges dont le plus considérable est le Noble Coran, qui est la Parole du Seigneur des mondes. C'est le plus majestueux des Livres que l'Humanité ait connus, c'est un miracle tant par son contenu, que par son expression et son organisation. La guidée vers la vérité, qui mène au bonheur ici-bas et dans l'au-delà, s'y trouve. Il a été préservé, en langue arabe, dans laquelle il a été révélé, jusqu'à nos jours. Il n'a jamais changé ni été modifié, ne serait-ce que d'une seule lettre."
       }
      ]
@@ -1056,7 +949,6 @@
      "title": "La foi aux anges, au Jour dernier et au décret divin",
      "blocks": [
       {
-       "type": "text",
        "text": "Parmi les fondements de l'Islam, il y a la foi en les Anges et la foi en le Jour Dernier, et que ce Jour-là, Allah ressuscitera les gens de leurs tombes afin de les juger selon leurs œuvres. Ainsi, quiconque aura accompli les bonnes œuvres, tout en étant croyant, jouira de la félicité permanente au Paradis, et quiconque aura mécru et accompli les mauvaises actions, subira l'immense châtiment en Enfer. Parmi les fondements de l'Islam, il y a la foi en ce qu'Allah a décrété, qu'il s'agisse d'un bien ou d'un mal."
       }
      ]
@@ -1065,7 +957,6 @@
      "title": "Jésus (paix sur lui) est serviteur et messager d'Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Les musulmans croient que Jésus est le serviteur d'Allah et Son Messager et qu'il n'est certainement pas le fils d'Allah ; ceci car Allah est Immense et Majestueux, et il n'est pas possible qu'Il ait une épouse ou un enfant. Cependant, dans le Coran, Allah nous a informés que Jésus était un Prophète, qu'Il lui a accordé de nombreux miracles et qu'Il l'a envoyé afin qu'il appelle son peuple à adorer Allah, Seul et sans associé. Il nous a aussi informés que Jésus n'a jamais demandé aux gens de l'adorer ; bien au contraire, Jésus adorait son Créateur."
       }
      ]
@@ -1074,7 +965,6 @@
      "title": "L'islam est la religion de la nature originelle et de l'égalité",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam est une religion compatible avec la prédisposition naturelle de l'homme et la raison saine, et les âmes droites l'acceptent aisément. Elle a été légiférée par l'Immense et Majestueux Créateur à l'attention de Ses créatures. C'est la religion du bien et du bonheur pour l'humanité entière, on n'y distingue pas les gens en fonction de leur origine ou de leur couleur, et les hommes y sont égaux. En Islam, les gens ne se distinguent les uns des autres qu'en fonction de leur piété et des bonnes œuvres qui en découlent."
       }
      ]
@@ -1083,7 +973,6 @@
      "title": "Chacun doit croire en Allah, en l'islam et en Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Il incombe à toute personne douée de raison de croire en Allah comme Seigneur, en l'Islam comme religion et en Mouḥammad ﷺ comme Messager. C'est un ordre au sujet duquel l'homme n'a aucun choix, parce qu'au Jour de la Résurrection, Allah l'interrogera concernant ce qu'il aura répondu aux Messagers. Ainsi, s'il était croyant, il aura la réussite et l'immense succès ; mais s'il était mécréant, il aura la perte manifeste."
       }
      ]
@@ -1092,7 +981,6 @@
      "title": "Comment entrer dans l'islam : les deux témoignages",
      "blocks": [
       {
-       "type": "text",
        "text": "il doit prononcer cela en connaissant sa signification et en y croyant. Et c'est ainsi qu'une personne devient musulmane. Ensuite, elle doit apprendre petit à petit le reste des préceptes de l'Islam afin d'être en mesure de s'acquitter de ce qu'Allah lui a rendu obligatoire."
       }
      ]
@@ -1106,7 +994,6 @@
      "title": "Ma'anar Musulunci: mika wuya ga Allah shi kadai",
      "blocks": [
       {
-       "type": "text",
        "text": "Musulunci shine miƙa wuya ga Allah Mahaliccin kasantacce kuma Mai jujjuya al'amiransa, da jawuwa gareShi dan so da kuma girmamawa, tushen Musulunci shine imani da Allah, kuma cewa Shine Mahalicci, dukkan wanda baShi ba abin halitta ne, kuma cewa Shi Shine wanda Ya can-canci bauta Shi kaɗai baShi da abokin tarayya, babu wani abin bauta da gaskiya sai Shi, yana da sunaye kyawawa, da siffofi maɗaukaka, cika tsantsa ta Sa ce, batare da tawaya ba, Bai haifaba kuma ba'a haifeShi ba, kuma baShi da wani kini ko tamka, baYa sauka baya jikintuwa a cikin wani abu daga halittarsa."
       }
      ]
@@ -1115,7 +1002,6 @@
      "title": "Musulunci addinin Allah ne, dukan annabawa suka kawo shi",
      "blocks": [
       {
-       "type": "text",
        "text": "Musulunci shine addinin Allah - Maɗaukakin sarki - wanda baYa karɓar wani addini waninsa daga mutane, shine addinin da dukkanin annabawa - aminci ya tabbata agare su - sukazo da shi."
       }
      ]
@@ -1124,7 +1010,6 @@
      "title": "Imani da manzanni, littattafansu da Alkur'ani",
      "blocks": [
       {
-       "type": "text",
        "text": "Yana daga tushen musulunci yin imani da dukkan manzanni, kuma cewa Allah Ya aiko manzanni dan su isar da umarce-umarcensa ga bayinsa, kuma Ya saukar musu da littattafai, na ƙarshensu ya kasance (Annabi) Muhammad ne - aminci ya tabbata agare shi -, Allah Ya aikoshi da shari'ar Allah mai cikewa mai shafe shari'un manzannin da ke gabansa, Allah Ya ƙarfafeshi da Mu'ujizoji masu girma, kuma mafi girmansu al-Kur'ani mai girma, zancen Ubangijin talikai, mafi girman littafin da mutum ya sanshi, mai gijiyarwa a abinda ya ƙunsa da lafazinsa da tsarinsa, a cikinsa akwai shiriyarwa zuwa gaskiya mai sadarwa ga arziƙin duniya da lahira, shi abin kiyayewa ne har zuwa yau din nan da harshen larabcin da ya sauka da shi, ba a canza ko jirkita koda harafi ɗaya a cikisa ba."
       }
      ]
@@ -1133,7 +1018,6 @@
      "title": "Imani da mala'iku, ranar karshe da kaddara",
      "blocks": [
       {
-       "type": "text",
        "text": "Yana daga tushen Musulunci, imani da mala'iku, da imani da ranar alƙiyama, a cikinta ne Allah Zai tayar da mutane daga ƙaburburansu a ranar alƙiyama, domin yi musu hisabin ayyukan su, wanda ya aikata kyawawan ayyuka alhalin shi yana mumini, to shi yana da tabbatacciyar ni'ima a aljanna, wanda kuma ya kafirta ya aikata ayyuka munana, to yana da azaba mai girma a cikin wuta.Yana daga tushen musulunci cewa kayi imani da abinda Allah Ya ƙaddara shi na alheri ko na sharri."
       }
      ]
@@ -1142,7 +1026,6 @@
      "title": "Isa (ams) bawan Allah ne kuma manzonsa",
      "blocks": [
       {
-       "type": "text",
        "text": "Musulmai suna imani cewa (Annabi) Isa bawan Allah ne kuma manzonSa ne, kuma shi ba ɗan Allah bane; domin cewa Allah Mai girma bazaiyiwu Ya zama Yana da mata ko da ba, sai dai Allah Ya bamu labari a cikin al-Kur'ani cewa (Annabi) Isa ya kasance annabi ne da Allah Ya ba shi mu'ujizoji masu yawa, kuma Allah Ya aikoshi dan kiran mutanensa zuwa ga bautar Allah Shi kaɗai baShi da abokin tarayya, kuma Ya bamu labari cewa (Annabi) Isa bai nemi mutane su bauta masa ba, a'a ya kasance shine yake bautawa mahaliccinsa."
       }
      ]
@@ -1151,7 +1034,6 @@
      "title": "Musulunci addinin dabi'a ce da daidaito",
      "blocks": [
       {
-       "type": "text",
        "text": "Musulunci addini ne mai dacewa da ɗabi'a da kuɓutattun hankula, kuma rayuka madaidaita suna karɓarsa, Mahalicci Mai girma Ya shara'antashi ga halittarsa, shine addinin alheri da tsira ga mutane baki ɗaya, baya banbance wani asali akan wani asali, ko launi akan wani launin, mutane a cikinsa madaidaita ne, wani baya banbanta a musulumnci akan waninsa sai da gwargwadan aikinsa na gari."
       }
      ]
@@ -1160,7 +1042,6 @@
      "title": "Dole kowa ya yi imani da Allah, Musulunci da Muhammadu (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Yana wajaba akan kowane mutum mai hankali yayi imani da Allah Ubangiji, da musulunci (a mtsayin) addini, da (Annabi) Muhammad (a matsayin) manzo, wannan wani al'amari ne babu wani zaɓi ga mutum acikinsa domin cewa Allah Zai tambayeshi ranar al-Kiyama abisa abin da ya amsawa manzanni da shi; idan ya kasance mumini ne to rabo da tsira mai girma ya tabbata gare shi, idan kuma ya kasance kafiri ne, to taɓewa mabayyaniya ta tabbata gare shi."
       }
      ]
@@ -1169,7 +1050,6 @@
      "title": "Yadda mutum ke shiga Musulunci: shaidu biyu",
      "blocks": [
       {
-       "type": "text",
        "text": "Wanda yake son shiga Musulunci to ya wajaba a kansa ya ce: (Ina shaidawa babu abin bautawa da gaskiya sai Allah, ina shaidawa cewa (Annabi) Muhammad manzon Allah ne), yana mai sanin ma'anar ta, yana kuma yin imani da ita.To da wannan ne zai zamo musulmi; sannan ya koyi sauran dokokin Musulunci a hankali a hankali, domin ya aiwatar da abinda Allah Ya wajabta shi akansa."
       }
      ]
@@ -1183,7 +1063,6 @@
      "title": "Mit jelent az iszlám: alávetés egyedül Allahnak",
      "blocks": [
       {
-       "type": "text",
        "text": "Az Iszlám (jelentése): önkéntes és teljes alávetettség Allah-nak (parancsainak és tiltásainak) - a lét és az univerzum Teremtőjének és Fenntartójának, és engedelmeskedés Neki őszinte szeretettel és magasztalással.Az Iszlám alapja: hit Allah-ban; Kizárólag Ő a Teremtő és minden ami Rajta kívül van, az teremtett. Egyedül Ő jogosult az imádatra, és Ő az Akinek nincs társa! Nincs más jogosan imádható isten csak Ő! A legszebb Nevek és a Magasztos Tulajdonságok csak Őt illetik meg. Ő az abszolút tökéletesség és teljesség Birtokosa - mindenféle hiba és hiányosság nélkül. Nem nemzett és nem nemzetett, senki és semmi nem hasonló és mérhető Őhozzá. Semmilyen teremtményben nem tartózkodik és nem testesül meg semmiben a teremtményei közül."
       }
      ]
@@ -1192,7 +1071,6 @@
      "title": "Az iszlám Allah vallása, amelyet minden próféta elhozott",
      "blocks": [
       {
-       "type": "text",
        "text": "Az Iszlám az a vallás, amit a Magasztos Allah elfogad, ezen kívül semmilyen más vallást nem fogad el az emberektől. Az Iszlám az, amit az összes Próféta (béke reájuk) megkapott és hirdetett."
       }
      ]
@@ -1201,7 +1079,6 @@
      "title": "Hit a küldöttekben, könyveikben és a Koránban",
      "blocks": [
       {
-       "type": "text",
        "text": "Az Iszlám alapelveihez tartozik: hit az összes Küldöttben. És abban a tényben, hogy Allah azért küldte a Küldötteket, hogy továbbítsák a parancsait az embereknek, illetve (Allahtól való) Könyveket is kinyilatkoztatott nekik. Az utolsó küldött közülük, a sorukat lezáró Muḥammad (béke reá).Őt Allah az utolsó Isteni Törvénykezéssel küldte és bízta meg, amely eltörli a korábbi küldöttek törvénykezéseit. Allah őt hatalmas Jelekkel támogatta, amelyek között a leghatalmasabb - a Kegyes Korán, amely a Világok Urának Szava. Ez a legtökéletesebb és leghatalmasabb Könyv, amelyet az emberiség látott és megismerhet. Utánozhatatlan, tartalmát, szavait és kifejezéseit és szerkezetét tekintve egyaránt! Abban megtalálható az Igazsághoz vezető útmutatás, amely elvezet a földi életbeli boldoguláshoz és a Túlvilágon történő boldoguláshoz egyaránt. Mind a mai napig arab nyelven őriztetik meg, amelyen kinyilatkoztatott. Nem változott meg és nem cserélődött fel abban egyetlen betű sem!"
       }
      ]
@@ -1210,7 +1087,6 @@
      "title": "Hit az angyalokban, a végítélet napjában és a végzetben",
      "blocks": [
       {
-       "type": "text",
        "text": "Az Iszlám alapelveihez tartozik: hit az Angyalokban.Hit az Utolsó Napban (Feltámadás Napja), amikor Allah feltámasztja az embereket a sírjaikból, hogy számon kérje őket a (korábbi) tetteikért. Aki jótetteket cselekedett, hívőként, annak a folyamatos és örök boldogság jár a Paradicsomban. De aki hitetlen volt és bűnösen élt, annak hatalmas büntetés jár a Tűzben.Úgyszintén az Iszlám alapelveihez tartozik: hit az Elrendelésben (abban, amit Allah elrendelt), annak jó és rossz részében egyaránt."
       }
      ]
@@ -1219,7 +1095,6 @@
      "title": "Jézus (béke vele) Allah szolgája és küldötte",
      "blocks": [
       {
-       "type": "text",
        "text": "A muszlimok hisznek abban, hogy ᶜĪsā (Jézus) - Allah szolgája és az Ő Küldötte; ám ő nem Allah fia! Hiszen Allah annyira felette van mindennek és olyan hatalmas, mentes minden hiányosságtól, ezért is nincs felesége vagy gyermeke. Ám Allah tudatja velünk a Koránban, hogy Jézus próféta volt, akinek számos csodát adományozott. És Allah azért küldte őt, hogy felszólítsa a saját népét Allah egyedüli és kizárólagos szolgálatára - Akinek nincs társa! Szintén tudatja velünk (Allah), hogy Jézus nem kérte az emberektől, hogy őt istenítve szolgálják, ellenben ő maga (is) a Teremtőjét szolgálta."
       }
      ]
@@ -1228,7 +1103,6 @@
      "title": "Az iszlám a természetes hajlam és az egyenlőség vallása",
      "blocks": [
       {
-       "type": "text",
        "text": "Az Iszlám az a Vallás, amely tökéletes összhangban van a tiszta, romlatlan velünk született egyistenhitben (a fiṭra) és a józan ésszel. A tiszta és romlatlan lelkek az Iszlám vallást fogadják el! A Hatalmas Teremtő ezt rendelte el a teremtményei számára vallásként. Ez a jóság és a boldogság vallása minden ember számára. Az Iszlám nem tesz különbséget származások, bőrszínek között, ezekben az emberek egyformák és egyenlőek. Az Iszlámban egyik ember sem lesz különb a másiknál - csupán a kegyes cselekedetek terén!"
       }
      ]
@@ -1237,7 +1111,6 @@
      "title": "Mindenkinek hinnie kell Allahban, az iszlámban és Mohamedben (s.a.v.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Minden értelemmel bíró ember kötelező feladata, hogy higgyen Allah-ban, mint Urában, az Iszlámban, mint Vallásában és Muḥammad-ban mint Küldöttében. Ez egy parancs, amivel kapcsolatban az embernek engedelmeskednie kell, ellenvetés nélkül. Mivel Allah, majdan a Feltámadás Napján, meg fogja kérdezni őt, hogyan felelt a Küldöttek által közvetített parancsokra. Ha hívő volt, neki sikerben és győzelemben és hatalmas boldogságban lesz része. Ha hitetlen volt, neki a nyilvánvaló veszteség és kárvallottság jár."
       }
      ]
@@ -1246,7 +1119,6 @@
      "title": "Hogyan lép be az ember az iszlámba: a két tanúbizonyság",
      "blocks": [
       {
-       "type": "text",
        "text": "Aki elfogadja az Iszlámot és be akar lépni, annak csupán annyit kell tennie, hogy elmondja: (Ash-hadu an la ilaha illa Allah, Wa ash-hadu anna Muhammadan Raszulu-Allah - Tanúságot teszek arról, hogy Nincs más jogosan imádható isten csak Allah! És tanúságot teszek arról, hogy Muḥammad - Allah Küldötte!), tudva és felfogva ennek tartalmát és értelmét, szilárd hittel. Ezáltal már muszlimmá is vált; ezt követően, apránként, el is kezdheti tanulmányozni és megismerni az Iszlám további vallásjogi előírásait, szabályozásait és tanításait, hogy azok ismerete által úgy és azt cselekedhesse, amit Allah szabott meg a számára."
       }
      ]
@@ -1260,7 +1132,6 @@
      "title": "Apa arti Islam: berserah diri hanya kepada Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam adalah berserah diri kepada Allah, Sang Pencipta dan Pengatur alam semesta, serta patuh kepada-Nya atas dasar cinta dan pengagungan. Pilar agama Islam ialah beriman kepada Allah; bahwa Dialah Maha Pencipta, sedangkan selain-Nya adalah makhluk; Dialah semata yang berhak terhadap ibadah, tiada sekutu bagi-Nya, tidak ada sembahan yang benar kecuali Dia; Dia memiliki nama-nama yang indah dan sifat-sifat yang tinggi; Dia memiliki kesempurnaan mutlak, tanpa ada suatu kekurangan; Dia tidak melahirkan dan tidak pula dilahirkan; Dia tidak memiliki tandingan dan misalan; dan Dia tidak menitis maupun menyatu pada sebagian makhluk-Nya."
       }
      ]
@@ -1269,7 +1140,6 @@
      "title": "Islam adalah agama Allah yang dibawa semua nabi",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam adalah agama Allah -Ta'ālā-. Dia tidak akan menerima agama lain selainnya dari seluruh manusia. Ia juga merupakan agama yang diajarkan oleh seluruh para nabi -'alaihimussalām-."
       }
      ]
@@ -1278,7 +1148,6 @@
      "title": "Iman kepada para rasul, kitab-kitab mereka dan Al-Qur'an",
      "blocks": [
       {
-       "type": "text",
        "text": "Di antara pilar Islam ialah beriman kepada seluruh rasul, yaitu meyakini bahwa Allah telah mengutus rasul-rasul untuk menyampaikan perintah-perintah-Nya kepada para hamba-Nya serta menurunkan kepada mereka kitab-kitab. Rasul paling terakhir di antara mereka ialah Muhammad ﷺ. Allah mengutusnya dengan syariat Allah yang menjadi penutup dan pembatal syariat para rasul sebelumnya. Allah mengukuhkannya dengan bukti-bukti yang besar. Bukti paling besar itu ialah Al-Qur`an Al-Karim yang merupakan kalam Tuhan alam semesta, kitab paling agung yang diketahui oleh manusia, sekaligus kitab yang mengandung mukjizat pada kandungan, lafal, dan susunannya. Di dalamnya terkandung petunjuk kepada kebenaran yang mengantarkan kepada kebahagiaan di dunia dan akhirat. Ia terus terjaga hingga hari ini dalam bentuk bahasa Arab yang merupakan bahasa aslinya. Tidak ada yang diubah maupun diganti di dalamnya walaupun satu huruf."
       }
      ]
@@ -1287,7 +1156,6 @@
      "title": "Iman kepada malaikat, hari akhir dan takdir",
      "blocks": [
       {
-       "type": "text",
        "text": "Di antara pilar Islam ialah beriman kepada para malaikat dan hari Kiamat. Pada hari Kiamat itulah, Allah membangkitkan manusia dari kuburan untuk melakukan hisab terhadap amal mereka. Siapa yang mengerjakan amal saleh sedang dia beriman, baginya nikmat yang kekal di dalam surga. Sebaliknya, siapa yang kafir dan mengerjakan keburukan, baginya siksa yang besar di dalam neraka. Termasuk pilar Islam ialah mengimani takdir Allah, yang baik ataupun yang buruk."
       }
      ]
@@ -1296,7 +1164,6 @@
      "title": "Isa (alaihissalam) adalah hamba dan rasul Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Umat Islam meyakini Isa sebagai hamba dan utusan Allah, bukan anak Allah, karena Allah Mahaagung, tidak mungkin memiliki istri ataupun anak. Bahkan, Allah mengabari kita dalam Al-Qur`an bahwa Isa adalah seorang nabi yang Allah anugerahi banyak mukjizat dan Dia utus untuk mengajak kaumnya agar beribadah kepada Allah semata yang tiada sekutu bagi-Nya. Allah juga mengabari kita bahwa Isa tidak pernah meminta manusia untuk menyembah dirinya, bahkan ia sendiri menyembah Allah."
       }
      ]
@@ -1305,7 +1172,6 @@
      "title": "Islam adalah agama fitrah dan persamaan",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam adalah agama yang sejalan dengan fitrah dan akal yang sehat sekaligus diterima oleh jiwa yang lurus. Ia khusus disyariatkan oleh Allah bagi para hamba-Nya. Islam merupakan agama kebaikan dan kebahagiaan bagi seluruh manusia, tidak membedakan satu etnis dengan etnis yang lain atau satu warna kulit dengan warna kulit yang lain. Umat manusia di dalam Islam memiliki status yang sama. Tidak ada seorang pun yang lebih istimewa di dalam Islam atas yang lain kecuali dengan kadar amal salehnya."
       }
      ]
@@ -1314,7 +1180,6 @@
      "title": "Setiap orang wajib beriman kepada Allah, Islam dan Muhammad (saw)",
      "blocks": [
       {
-       "type": "text",
        "text": "Setiap orang yang berakal wajib untuk mengimani Allah sebagai Tuhannya, Islam sebagai agamanya, dan Muhammad sebagai rasulnya. Ini adalah perkara yang tidak ada pilihan bagi manusia di dalamnya, karena Allah akan menanyainya kelak di hari Kiamat tentang sikap mereka terhadap para rasul. Jika ia beriman, maka baginya kemenangan yang besar. Namun, jika ia kafir, maka baginya kerugian yang nyata."
       }
      ]
@@ -1323,7 +1188,6 @@
      "title": "Bagaimana seseorang masuk Islam: dua syahadat",
      "blocks": [
       {
-       "type": "text",
        "text": "Orang yang ingin masuk Islam harus mengucapkan \"asyhadu allā ilāha illallāh wa asyhadu anna muḥammadar-rasūlullāh\" sembari mengetahui maknanya dan mengimaninya. Dengan cara ini, ia telah menjadi muslim. Selanjutnya, ia mempelajari syariat-syariat Islam lainnya sedikit demi sedikit demi melaksanakan apa yang diwajibkan oleh Allah kepadanya."
       }
      ]
@@ -1337,7 +1201,6 @@
      "title": "Che cosa significa Islam: la sottomissione ad Allah solo",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam significa sottomissione ad Allah, Creatore e Gestore del cosmo, e sottomissione alla Sua volontà per amore e riverenza. La base dell'Islam è credere in Allah, che Egli è il Creatore e ogni cosa all'infuori di Lui è una creatura; che Egli solo merita adorazione, privo di soci. Non vi è entità adorata degna di culto fuorché Lui. A Lui appartengono i nomi più eccelsi e gli attributi più elevati. Egli possiede la perfezione assoluta, senza alcuna mancanza. Non ha generato, né è stato generato, e non v'è pari a Lui né simile. Non si insinua né s'incarna in alcunché del Suo creato."
       }
      ]
@@ -1346,7 +1209,6 @@
      "title": "L'Islam è la religione di Allah, portata da tutti i profeti",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam è la religione di Allah l'Altissimo, che non accetta dagli esseri umani una religione diversa da essa, ed è la religione predicata da tutti i Profeti- che la pace sia su di loro."
       }
      ]
@@ -1355,7 +1217,6 @@
      "title": "La fede nei messaggeri, nei loro libri e nel Corano",
      "blocks": [
       {
-       "type": "text",
        "text": "Tra i fondamenti dell'Islam v'è poi credere in tutti i Messaggeri, e che Allah abbia inviato i Messaggeri per trasmettere i Suoi comandi ai Suoi servi e abbia fatto scendere su di loro dei Libri. L'ultimo di loro è stato Muhammad ﷺ. Allah lo ha inviato con la Legge divina conclusiva, abrogante le legislazioni dei Profeti antecedenti a lui. Allah lo ha sostenuto con miracoli grandiosi, il più maestoso dei quali è il Nobile Corano, Parola del Signore dei mondi, il più magnifico libro che l'umanità abbia mai conosciuto. Miracoloso nel suo contenuto, nel suo lessico e nella sua disposizione. In esso è racchiusa la guida verso la verità che conduce alla felicità nella vita terrena e ultraterrena, ed esso è preservato fino ad oggi nella lingua araba in cui è stato rivelato: di esso non è stata alterata o modificata nemmeno una singola lettera."
       }
      ]
@@ -1364,7 +1225,6 @@
      "title": "La fede negli angeli, nel Giorno del Giudizio e nel destino",
      "blocks": [
       {
-       "type": "text",
        "text": "Inoltre, tra i fondamenti dell'Islam v'è la fede negli angeli e la fede nel \"Giorno Ultimo\", in cui Allah risusciterà gli esseri umani dalle loro tombe (il Giorno della Resurrezione) per giudicarli in base alle loro azioni. Chi avrà compiuto opere buone e sarà stato credente, avrà le delizie eterne del Paradiso. Mentre chi sarà stato miscredente e avrà commesso peccati, avrà un castigo immenso nel Fuoco. Infine, tra i fondamenti dell'Islam v'è la fede in ciò che Allah ha decretato nel bene o nel male."
       }
      ]
@@ -1373,7 +1233,6 @@
      "title": "Gesù (pace su di lui) è servo e messaggero di Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "In aggiunta i musulmani credono che Gesù è servo di Allah e Suo Messaggero, e che non è Figlio di Allah; poiché Allah per la Sua maestosità, è impossibile che abbia una moglie o un figlio. Tuttavia, Allah ci ha informato nel Corano che Gesù era un Profeta al quale Allah concesse molti miracoli, e che Allah lo inviò per chiamare il suo popolo ad adorare solamente Allah, senza consoci. Oltre a ciò, ci ha informato che Gesù non chiedeva alla gente di adorarlo, ma egli stesso adorava il suo Creatore."
       }
      ]
@@ -1382,7 +1241,6 @@
      "title": "L'Islam è la religione della natura originaria e dell'uguaglianza",
      "blocks": [
       {
-       "type": "text",
        "text": "L'Islam è una religione in armonia con la predisposizione naturale e l'intelletto integro, e trova accettazione presso le anime rette. È stata legiferata dal magnifico Creatore per il suo creato. È la religione del bene e della felicità per tutta l'umanità, non fa distinzioni di razza né di colore. In essa, le persone sono uguali. Nell'Islam, nessuno si distingue su un altro se non in ragione delle sue opere virtuose."
       }
      ]
@@ -1391,7 +1249,6 @@
      "title": "Tutti devono credere in Allah, nell'Islam e in Muhammad (s.a.s.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Ed è obbligo di ogni persona ragionevole credere in Allah come Signore, nell'Islam come religione e in Muhammad ﷺ come Profeta. Questa è una cosa in cui l'essere umano non ha scelta, poiché Allah, nel Giorno della Resurrezione, gli chiederà conto di come abbia risposto ai Messaggeri. Se sarà stato credente, allora avrà il trionfo e l'immenso successo, mentre se sarà stato miscredente, allora avrà palese rovina."
       }
      ]
@@ -1400,7 +1257,6 @@
      "title": "Come si entra nell'Islam: le due testimonianze",
      "blocks": [
       {
-       "type": "text",
        "text": "Chi desidera abbracciare l'Islam, deve pronunciare: «Aš'hadu an lā ilāha illā-llāh, wa aš'hadu anna Muḥammadan Rasūlu-llāh» (Testimonio che non v'è divinità all'infuori di Allāh e testimonio che Muhammad è il Messaggero di Allāh), conoscendone il significato e avendo fede in ciò, in questo modo diventerà musulmano. Successivamente, apprenderà gradualmente il resto dei dettami islamici, per adempiere a ciò che Allah gli ha ingiunto."
       }
      ]
@@ -1414,7 +1270,6 @@
      "title": "რას ნიშნავს ისლამი: მხოლოდ ალლაჰისადმი დამორჩილება",
      "blocks": [
       {
-       "type": "text",
        "text": "ისლამი არის სამყაროს შემოქმედი და მმართველი ალლაჰისთვის მორჩილება, სიყვარული და პატივისცემა. ისლამის საფუძველია რწმენა ალლაჰისადმი, რომ ის არის შემოქმედი და ყოველი სხვა არის ქმნილება. მხოლოდ ალლაჰი იმსახურებს თაყვანისცემას, მის გარდა არ არსებობს არავინ, ვინც მართლაც იმსახურებდეს თაყვანისცემას. მას აქვს ყველაზე მშვენიერი სახელები და უმაღლესი თვისებები, მას აქვს სრულყოფილი სრულყოფილება ყოველგვარი ნაკლის გარეშე. იგი არ შობს და არც თავად არის შობილი, და მას არ ჰყავს არავინ თანასწორი ან მსგავსი. იგი არ იღებს ფიზიკურ ფორმას და არ ჩნდება თავის შექმნილ არსებებში."
       }
      ]
@@ -1423,7 +1278,6 @@
      "title": "ისლამი ალლაჰის რელიგიაა, რომელიც ყველა წინასწარმეტყველმა მოიტანა",
      "blocks": [
       {
-       "type": "text",
        "text": "ისლამი რელიგიაა ალლაჰისა, რომელიც არ ღებულობს ადამიანებისგან რომელიმე სხვა რელიგიას მის გარდა. ის არის რელიგია, რომლითაც მოვიდა ყველა შუამავალი მშვიდობა მათ."
       }
      ]
@@ -1432,7 +1286,6 @@
      "title": "რწმენა მოციქულების, მათი წიგნებისა და ყურანის მიმართ",
      "blocks": [
       {
-       "type": "text",
        "text": "ისლამის რწმენის საფუძვლებიდან არის ყველა შუამავლის რწმენა და ის, რომ ალლაჰმა წარმოგზავნა შუამავლები, რათა ემცნოთ ადამიანებისთვის მისი ბრძანებები და აკრძალვები და გარდმოუვლინა მათ წიგნები. მათ შორის ბოლო მოციქული იყო მუჰამმადი მშვიდობა მას. ის წარმოგზავნა ალლაჰმა საბოლოო ღვთიური კანონით, რომელმაც ჩაანაცვლა მის წინ მოსული ყველა შუამავლის კანონები. ალლაჰმა მხარი დაუჭირა მას ძლიერი ნიშნებით, რომელთა შორისაც უდიდესი სასწაული არის წმინდა ყურანი. ის სამყაროთა ღმერთის სიტყვაა, უდიდესი წიგნია, რაც კი გაუგია კაცობრიობას. ყურანი სასწაულმოქმედია თავისი შინაარსით, ლექსიკით და სტრუქტურით. მასშია ჭეშმარიტი გზა, რომელიც დაკავშირებულია ამქვეყნიურ და საიქიო ცხოვრებასთან და ის შენახულია დღეს არაბულ ენაზე ისე, როგორც გარდმოევლინა და არ შეცვლილა მასში ერთი ასოც კი."
       }
      ]
@@ -1441,7 +1294,6 @@
      "title": "რწმენა ანგელოზების, სასამართლო დღისა და ბედის მიმართ",
      "blocks": [
       {
-       "type": "text",
        "text": "ასევე, ისლამის საფუძვლებიდან არის ანგელოზებისა და ბოლო დღის რწმენა, როცა ალლაჰი აღადგენს ყველა ადამიანს თავიანთი საფლავებიდან და განსჯის მათ თავიანთი საქმეებით. ვინც აკეთა კეთილი საქმე და მორწმუნე იყო, მას ექნება მარადიული ნეტარება სამოთხეში და ვინც უარყო და ჩადიოდა ცუდ საქმეებს - მას ექნება მარადიული ტანჯვა ჯოჯოხეთის ცეცხლში. ისლამის საფუძვლებიდან არის ასევე, ბედისწერის რწმენა თავისი სიკეთით თუ სიავით."
       }
      ]
@@ -1450,7 +1302,6 @@
      "title": "ისა (მშვიდობა მას) ალლაჰის მსახური და მოციქულია",
      "blocks": [
       {
-       "type": "text",
        "text": "მუსლიმებს სწამთ, რომ იესო იყო ალლაჰის მონა და მისი შუამავალი და რომ ის არ არის ალლაჰის ძე, რადგანაც ალლაჰი უდიდესია და შეუძლებელია, რომ მას ჰყავდეს ცოლი ან შვილი.ალლაჰმა გვამცნო ყურანში, რომ იესო იყო შუამავალი და უწყალობა ღმერთმა მას უამრავი სასწაული და რომ ალლაჰმა წარმოგზავნა ის, რათა მოეხმო თავისი ხალხისთვის, რომ თაყვანი ეცათ ერთადერთი ალლაჰისთვის, რომელსაც არ ჰყავს თანამოზიარე და ასევე გვამცნო, რომ იესოს არ მოუთხოვია ადამიანებისგან, რომ თაყვანი ეცათ მისთვის, პირიქით, ის თვითონ ეთაყვანებოდა თავის შემოქმედს."
       }
      ]
@@ -1459,7 +1310,6 @@
      "title": "ისლამი ბუნებრიობისა და თანასწორობის რელიგიაა",
      "blocks": [
       {
-       "type": "text",
        "text": "ისლამი არის სარწმუნოება, რომელიც შეესაბამება ბუნებასა და ჯანსაღ გონებას, და მისაღებია სუფთა სულებისთვის. შემქმნელის კანონი უდიდესია მისი ქმნილებისთვის, ის არის სიკეთისა და ბედნიერების რელიგია ყველა ადამიანისთვის. ისლამი არ განასხვავებს რასას რასისაგან და არც ფერს - ფერისაგან. ამ სარწმუნოებაში ყველა ადამიანი თანაბარია, ისლამი არ გამოარჩევს არავის არავისგან, გარდა მათი კეთილი საქმეებისდა მიხედვით."
       }
      ]
@@ -1468,7 +1318,6 @@
      "title": "ყველამ უნდა ირწმუნოს ალლაჰი, ისლამი და მუჰამედი (ს.ა.ს.)",
      "blocks": [
       {
-       "type": "text",
        "text": "ყველა საღად მოაზროვნე ადამიანს ევალდებულება ალლაჰის რწმენა, როგორც ღმერთის. ისლამის, როგორც რელიგიის და მუჰამმადის, როგორც შუამავლის და ეს საკითხი არ არის არჩევანის საგანი ადამიანისთვის, რადგან ალლაჰი განკითხვის დღეს ჰკითხავს მას, თუ როგორ უპასუხა მოციქულებს. თუ იგი მორწმუნე იყო, მაშინ მას ექნება დიდი გამარჯვება და კეთილდღეობა. თუ იგი ურწმუნო იყო, მაშინ მას ექნება ცხადი წარუმატებლობა."
       }
      ]
@@ -1477,7 +1326,6 @@
      "title": "როგორ შედის ადამიანი ისლამში: ორი მოწმობა",
      "blocks": [
       {
-       "type": "text",
        "text": "ვისაც სურს ისლამში შესვლა მან უნდა წარმოთქვას: \" აშჰადუ ან ლაა ილაჰა ილლა ლლაჰ ვა აშჰადუ ანნა მუჰამმადან რასულუ ლლაჰ\". ( ვამოწმებ, რომ არ არსებობს ღირსეული სათაყვანებელი გარდა ალლაჰისა და ვამოწმებ, რომ მუჰამმადი მისი შუამავალია) ამ სიტყვების მნიშვნელობის ცოდნით და რწმენით. ამის შემდეგ იგი ხდება მუსლიმი და დაიწყებს დანარჩენი ისლამური კანონების სწავლას ნელ-ნელა, რათა შეასრულოს ის, რაც ალლაჰმა მას დააკისრა."
       }
      ]
@@ -1491,7 +1339,6 @@
      "title": "ئیسلام واتا چییە: تەنها ملکەچبوون بۆ خوا",
      "blocks": [
       {
-       "type": "text",
        "text": "ئیسلام بریتیە لە تەسلیم وملكەچبوون بۆ خوڵقێنەری گەردوون وبەڕێوبەری، وگەردنكەچ بوون بۆی بە خۆشەویستی و بەمەزندانانی، بنچینەی ئیسلام بریتیە لە باوەڕهێنان بە الله، وئەو خوڵقێنەرە وهەموو شتێك جگە لە ئەو زاتە ؛ خوڵقێنراوە، تەنها ئەو شایستەی پەرستنە بەتەنها وبێ بڕیاردانی هاوبەش لە پەرستنیدا، هیچ یەكێك پەرستراوی هەق وڕاست نییە جگە لە ئەو نەبێت، خاوەنی چەندین ناوی جوان وسیفەتی بەرزە، خاوەن كامڵی ڕەهایە بەبێ هیچ كەموكورتیەك، هیچ کهسی لێ نهبووه و خۆيشی له کهس نهبووه، هیچ هاوشێوە وهاوتایەكی نییە، تێكەڵ نابێت وبەرجەستە نابێت لە هیچ یەكێك لە خوڵقێنراوەكانی."
       }
      ]
@@ -1500,7 +1347,6 @@
      "title": "ئیسلام دینی خوایە کە هەموو پێغەمبەران هێناویانە",
      "blocks": [
       {
-       "type": "text",
        "text": "ئیسلام ئاینی الله یە كە پەیڕەوكردنی هیچ ئاینێك قبوڵ ناكات لە خەڵكی جگە لە پەیڕەوكردنی ئەم ئاینە نەبێت، وئەم ئاینە هەموو پێغەمبەران پێی هاتوون -علیهم السلام-."
       }
      ]
@@ -1509,7 +1355,6 @@
      "title": "باوەڕ بە پێغەمبەران، کتێبەکانیان و قورئان",
      "blocks": [
       {
-       "type": "text",
        "text": "لە بنچینەكانی ئیسلام : باوەڕهێنانە بە هەموو پێغەمبەران، خوای گەورە پێغەمبەرانی ڕەوانە کردووە بۆئەوەی فەرمانەكانی بگەیەنن بە بەندەكانی وچەندەها كتێبی بۆیان دابەزاندووە، وكۆتا پەیامبەر موحەمەدە -صلى اللە علیە وسلم-، الله ناردی بە شەریعەتێكی خودایی كە هەڵوەشێنەرەوەی هەموو شەریعەتەكانی پێشووە، وچەندەها نیشانە وئایەتی مەزنی پێبەخشی، كە مەزنترینیان بریتیە لە قورئانی پیرۆز، وتەی پەروەردگاری جیهانیانە، مەزنترین كتێبە كە مرۆڤایەتی ناسیبێتی، موعجیزەیە لە پێكهاتە ودەربڕین وڕێكخستەیدا، هیدایەتی تێدایە بۆ ئەو هەقەی كە مرۆڤ دەگەیەنێت بە بەختەوەری لە دونیا وقیامەتدا، هەتاوەكو ئەمڕۆ پارێزراوە بە ئەو زمانەی پێی دابەزیووە ئەویش بریتیە لە زمانی عەرەبی، تەنانەت پیتێكیشی لێ نەگۆڕدراوە ودەستكاری نەكراوە ."
       }
      ]
@@ -1518,7 +1363,6 @@
      "title": "باوەڕ بە فریشتەکان، ڕۆژی دوایی و قەدەر",
      "blocks": [
       {
-       "type": "text",
        "text": "لە بنچینەكانی ئیسلام : باوەڕهێنانە بە فریشتەكان، وباوەڕهێنان بە ڕۆژی قیامەت كە لەو ڕۆژەدا خوای گەورە خەڵكی زیندوو دەكاتەوە لە گۆڕەكانیان ؛ بۆئەوەی لێپرسینەوەیان لێبكات لەسەر كردەوەكانیان، هەركەسێك ئیماندار بووبێت وكردەوەی چاكی كردبێت ئەوا نیعمەتی نەبڕاوەی بۆ هەیە لە بەهەشتدا، وئەوەی كافر بووبێت وكردەوەی خراپەی كردبێت ئەوا سزایەكی قوس دەدرێت لە دۆزەخدا، ولە بنچینەكانی ئیسلام: باوەڕهێنانە بە قەزا وقەدەری خوای گەورە لە خێر وشەڕ."
       }
      ]
@@ -1527,7 +1371,6 @@
      "title": "عیسا -علیه السلام- بەندە و پێغەمبەری خوایە",
      "blocks": [
       {
-       "type": "text",
        "text": "مسوڵمانان باوەڕیان وایە كە عیسا بەندە وپێغەمبەری خودایە، وكوڕی خودا نییە ؛ چونكە خوای مەزن ناكرێت هاوسەر ومنداڵی هەبێت، خوای گەورە لە قورئانی پیرۆز باسی ئەوەی بۆمان كردووە كە عیسا پێغەمبەری خودا بووە، والله موعجیزەی زۆری پێبەخشیوە، وڕەوانەی کردووە بۆ بانگەوازی كردنی قەومەكەی بۆئەوەی الله بپەرستن بەتەنها بێ بڕیاردارنی هاوبەش لە پەرستنیدا، وپێمانی فەرمووە كە عیسا داوای لە خەڵكی نەكردووە بیپەرستن بەڵكو ئەو بەتەنها پەروەردگاری دەپەرست."
       }
      ]
@@ -1536,7 +1379,6 @@
      "title": "ئیسلام دینی فیترەت و یەکسانییە",
      "blocks": [
       {
-       "type": "text",
        "text": "ئیسلام ئەو ئاینەیە كە گونجاوە لەگەڵ سروشت وفیترەت وئەقڵی سەلامەت، ونەفسە ڕێكەكان قبوڵی دەكەن، خوای گەورە شەرعاندوویەتی بۆ خوڵقێنراوەكانی، ئاینی خێر وبەختەوەریە بۆ هەموو خەڵكی، جیاوازی ناكات لەنێوان نەتەوە وڕەگەز وڕەنگەكەكان، خەڵكی تێیدا یەكسانن، لە ئیسلامدا هیچ یەكێك باشتر نییە لە یەكێكی تر مەگەر بەپێی كردەوەی چاك نەبێت."
       }
      ]
@@ -1545,7 +1387,6 @@
      "title": "هەموو کەسێک دەبێت باوەڕ بە خوا، ئیسلام و محەمەد ﷺ بهێنێت",
      "blocks": [
       {
-       "type": "text",
        "text": "واجبە لەسەر هەموو مرۆڤێكی ئاقڵ باوەڕ بە الله بهێنێت وەكو پەروەردگاری، وباوەڕ بە ئیسلام بهێنێت وەكو ئاینی، وباوەڕ بە موحمەد بهێنێت وەكو پێغەمبەری، مرۆڤ هیچ بژاردەیەكی نییە لەمەدا ؛ چونكە خوای گەورە لە ڕۆژی قیامەتدا پرسیاری لێدەكات چۆن وەڵامی پێغەمبەرانی داوەتەوە، ئەگەر ئیماندار بووبێت ئەوا سەرفرازی وبردنەوەیەكی مەزنی بۆ هەیە، وئەگەر كافر بووبێت تووشی دۆڕان وخەسارۆمەندیەكی ئاشكرا دەبێـت."
       }
      ]
@@ -1554,7 +1395,6 @@
      "title": "مرۆڤ چۆن دێتە ناو ئیسلام: دوو شایەتی",
      "blocks": [
       {
-       "type": "text",
        "text": "ئەوەی دەیەوێت بێتە نێو ئاینی ئیسلامەوە ؛ ئەوا دەبێت بڵێت: (أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله) واتە: (شاهێدی دەدەم هیچ پەرستراوێك شایستەی پەرستن نییە بە هەق وڕاستی جگە لە الله وشاهێدی دەدەم موحەمەد پێغەمبەری خودایە)، وزانا بێت بە ماناكەی وباوەڕی پێی هەبێت، بەم شێوەیە دەبێتە مسوڵمان، پاشان هەنگاو بە هەنگاو دەبێت فێری ڕێسا وڕێنماییەكانی ئاینی ئیسلام بێت ؛ بۆئەوەی ئەو شتانەی خودا واجبی كردووە لەسەری جێبەجێیان بكات."
       }
      ]
@@ -1568,7 +1408,6 @@
      "title": "Ислам эмнени билдирет: жалгыз Аллахка баш ийүү",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам бул - бүт жаратылышты жаратып, башкарып турган Аллахка өзүн багыштоо. Аны жакшы көрүү жана урматтоо менен баш ийүү. Исламдын негизи - Аллахка ыйман келтирүү. Ал бардык нерсенин Жаратуучусу, башкалардын баары жаратылгандар. Ал жалгыз Өзү, теңдеши жана шериги жок ибадатка татыктуу. Ибадатка татыктуу Анын Өзүнөн башка сыйыныла турган нерсе жок. Анын көркөм ысымдары жана бийик сыпаттары бар. Ал бардык жагынан толук, Анда кемчилик болбойт. Ал тууган да, туулган да эмес, ага теңдеш да, окшош да жок. Өзү жараткан нерселердин биринин да ичине кирбейт жана анын сүрөтүндө да болбойт."
       }
      ]
@@ -1577,7 +1416,6 @@
      "title": "Ислам — бардык пайгамбарлар алып келген Аллахтын дини",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам дини Аллах Тааланын жападан жалгыз дини, андан башка диндерди адамдардан кабыл кылбайт. Ислам - бардык пайгамбарлардын дини."
       }
      ]
@@ -1586,7 +1424,6 @@
      "title": "Пайгамбарларга, алардын китептерине жана Куранга ыйман",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам негиздеринин бири - бардык элчи-пайгамбарларга ишенүү. Аллах Таала элчилерди пенделерине Анын буйруктарын жеткирүү үчүн жиберген. Аларга китептерди түшүргөн. Пайгамбарлардын акыркысы - Мухаммад (ага Алахтын тынчтыгы жана мактоосу болсун). Аллах Таала аны менен мурдагы шарияттарды жокко чыгарган, акыркы шарият менен жиберген. Аны улуу аят-белгилер менен колдогон. Мындай аят-белгилердин эң чоңу - Куран Карим. Ал - ааламдардын Раббиси Аллахтын сөзү. Адамзат тааныган китептердин эң улугу. Ички мазмунунда, окулган сөздөрүндө, түзүлүш тартибинде эч бир пенденин колунан келбей турган өзгөчөлүгү бар мужиза китеп. Куран дүйнө жана акыретте бактылуу болуунун жолу болгон акыйкат жолго баштайт. Ал ушул күнгө чейин алгачкы түшкөн арап тилинде, бир дагы тамгасы өзгөрбөстөн сакталуу."
       }
      ]
@@ -1595,7 +1432,6 @@
      "title": "Периштелерге, Кыямат күнүнө жана тагдырга ыйман",
      "blocks": [
       {
-       "type": "text",
        "text": "Исламдын негиздеринен дагы бири периштелерге ыйман келтирүү жана кыямат күнүнө ыйман келтирүү. Кыямат күнү Аллах Таала эсеп-кысап кылуу үчүн адамдарды мүрзөлөрүнөн кайра тирилтип чыгарат. Кимде-ким ыймандуу болуп, жакшы иш-амалдарды жасап жүргөн болсо, ага бейиште түбөлүк рахат. Ал эми кимде-ким каапыр болуп, жаман иш-амалдарды жасап өткөн болсо, ага тозокто түбөлүк азап. Ошондой эле Исламдын дагы бир негизи - тагдырдын жакшысы да, жаманы да Аллахтан болоруна ишенүү."
       }
      ]
@@ -1604,7 +1440,6 @@
      "title": "Иса (алейхиссалам) Аллахтын кулу жана элчиси",
      "blocks": [
       {
-       "type": "text",
        "text": "Мусулмандар Исаны Аллахтын баласы эмес, Аллахтын кулу жана элчиси деп ишенет. Анткени, Аллах Таала Улуу, Анын аялы же баласы болуусу мүмкүн эмес. Аллах Таала Куранда бизге Иса ал - пайгамбар экенин, ага көптөгөн мужизаларды бергенин, аны теңдеши жок жалгыз Аллахка ибадат кылууга элин үндөө үчүн жибергенин айткан. Ошондой эле, Иса аларды өзүнө ибадат кылууга буйрубаганын, тескерисинче ал өзү Аллахка ибадат кылганын кабарлаган."
       }
      ]
@@ -1613,7 +1448,6 @@
      "title": "Ислам — табият жана теңдик дини",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам дини адамдын таза табиятына ылайык жана тунук акылына сыярлык дин. Аны бардык жандар кабыл кыла алат. Ал Улуу Жаратуучунун жаратылгандарга түзгөн шарияты. Ал бардык адам баласын бактылуу кыла турган дин. Анда рассаны рассадан, түстү түстөн бөлүү жок. Исламда адамдардын баары бирдей. Исламда адамдар бир гана жасаган жакшы иш-амалдары менен айырмаланат."
       }
      ]
@@ -1622,7 +1456,6 @@
      "title": "Ар ким Аллахка, Исламга жана Мухаммедге (с.а.в.) ыйман келтириши керек",
      "blocks": [
       {
-       "type": "text",
        "text": "Ар бир акылы жайында болгон адамга Аллахты Рабби деп, Исламды дин деп, Мухаммадды пайгамбар деп ишенүү важиб. Мында инсанга ыктыяр берилген эмес; анткени кыяматта Аллах Таала ага пайгамбарлар моюнуна жүктөгөн иштерди сурайт. Ошондо ал ыймандуу болсо, ал чон утушка жетет. Эгер каапыр болсо, ачык өкүнүчтө калат."
       }
      ]
@@ -1631,7 +1464,6 @@
      "title": "Адам Исламга кантип кирет: эки шахада",
      "blocks": [
       {
-       "type": "text",
        "text": "Кимде-ким Исламга кирүүнү кааласа, ага маанисин билип жана ишенүү менен: \"Аллахтан башка сыйынууга татыктуу кудай жок, Мухаммад Анын элчиси\" деп күбөлүк берүү зарыл. Мына ушуну менен ал мусулман болот. Анан Аллах буйруган иштерди аткаруу үчүн Исламдын башка шарияттарын акырындык менен өздөштүрө берет."
       }
      ]
@@ -1645,7 +1477,6 @@
      "title": "Islam kitegeeza ki: okwewaayo eri Allah yekka",
      "blocks": [
       {
-       "type": "text",
        "text": "Obusiraamu kwe kwewaayo eri Allah, Omutonzi era Omufuzi w'obutonde bwonna,n'okumugondera mu kumwagala n'okumussaamu ekitiibwa, era omusingi gw'obusiramu kwe kukkiriza Allah, era nti ye mutonzi; ate buli kitali yye kitonde, era nti yasaanidde okusinzibwa yekka nga tewali kimwegattako, tewali kisinzibwa mu butuufu [bwa kusinzibwa] okuggyako yye, alina amannya amalungi, n'ebitendo ebyawaggulu, era ye mutuukirivu awatali bukendeevu, tazaala era teyazaalibwa, era talina kimwenkana yadde ekimufaanana, era talabikira mu kintu kyonna mu bitonde bye."
       }
      ]
@@ -1654,7 +1485,6 @@
      "title": "Islam ddiini ya Allah eyaleetebwa ababaka bonna",
      "blocks": [
       {
-       "type": "text",
        "text": "Era obusiraamu y'eddiini ya Allah owa waggulu, era teriiyo ddiini yonna gyakkiriza mu bantu okuggyako yyo, era y'eddiini ba nabbi bonna -emirembe gibeere kubbo- gyebajja nayo."
       }
      ]
@@ -1663,7 +1493,6 @@
      "title": "Okukkiriza ababaka, ebitabo byabwe n'Kur'ani",
      "blocks": [
       {
-       "type": "text",
        "text": "Era mu misingi gy'Obusiraamu mulimu okukkiriza ababaka bonna, era nti Allah yatuma ababaka okutuusa ebiragiro bye eri abaddu be era nabassiza ebitabo, era eyasembayo mubbo yali Muhammad emirembe gibeere ku ye. Allah yamutuma ne ssemateeka ow'obwakatonda ow'enkomerero nga asangulawo amateeka g'ababaka abaakulembera. Allah yamuwagira n'ebyamagero ebinene, nga n'ekisinga obukulu ye Qur'an ey'ekitiibwa, [era nga yyo] bigambo bya mulezi wa bitonde, ky'ekitabo ekisinga obukulu ekimanyiddwa abantu, kyamagero mu bikirimu, ne mubigambo byakyo, n'enteekateeka yaakyo, kirimu obuluŋŋamu eri amazima agakutuusa eri okwesiima ku nsi n'enkomerero. Kikuumiddwa n'okutuusa leero mu lulimi Oluwarabu mwe kyakkira, temwakyusibwamu era temwawaanyisibwamu yadde ennyukuta neemu."
       }
      ]
@@ -1672,7 +1501,6 @@
      "title": "Okukkiriza ba malaika, olunaku lw'enkomerero n'embeera",
      "blocks": [
       {
-       "type": "text",
        "text": "Era mu misingi gy'Obusiraamu mulimu okukkiririza mu ba malayika, n'okukkiririza mu lunaku lw'enkomerero; era [nga] mulwo Allah mw'alizuukiriza abantu okuva mu ntaana zaabwe okubabala emirimu gy'abwe, yenna aliba yakola ebirungi ng'ate mukkiriza ajja kufuna ebyengera eby'olubeerera mu Jjana, era oyo yenna eyagyeema n'akola ebikolwa ebibi ajja kuba n'ekibonerezo ekinene mu muliro. Era mu misingi gy'Obusiraamu mulimu okukkiriza ebyo Allah byeyagera ebirungi oba ebibi."
       }
      ]
@@ -1681,7 +1509,6 @@
      "title": "Isa (emirembe gibe ku ye) muddu wa Allah era mubaka we",
      "blocks": [
       {
-       "type": "text",
        "text": "Era abasiraamu bakkiriza nti Isa (yesu) muddu wa Allah era mubaka we, era nti ssi mwana wa Allah; kubanga Allah waakitiibwa, tasobola kubeera na mukyala yadde omwana, naye Allah yatugamba mu Qur'an nti Isa (yesu) yali nabbi Allah gweyawa ebyamagero ebingi, era nti Allah yamutuma okukowoola abantu be badde eri okusinza Allah yekka, nga tewali kimwegattako, era yatutegeeza nti Isa (yesu) teyasaba bantu kumusinza, wabula naye yali asinza Mutonzi we."
       }
      ]
@@ -1690,7 +1517,6 @@
      "title": "Islam ddiini ya mubiri ogwa butonde n'obwenkanya",
      "blocks": [
       {
-       "type": "text",
        "text": "Era Obusiraamu ddiini ekwatagana n'obubumbwa n'endowooza entuufu, era ekkirizibwa emyoyo emiramu, Omutonzi yagiteerawo ebitonde bye, era nga yyo ddiini ya bulungi n'okwesiima eri abantu bonna, teyawula mu bika, yadde langi, era abantu mu yo benkanankana, omuntu mu busiraamu tasukkuluma ku munne okuggyako okusinziira ku mirimu gye emirungi."
       }
      ]
@@ -1699,7 +1525,6 @@
      "title": "Buli muntu alina okukkiriza Allah, Islam ne Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Era kikata ku buli muntu ategeera okukkiriza Allah nga Omulezi [we], n'obusiraamu nga eddiini, ne Muhammad nga Omubaka, era ensong'eno ssi ya kyeyagalire (wabula yatteeka) ku muntu; kubanga Allah ajja kumubuuza ku lunaku lw'amazuukira ku kiki kyeyayanukula ababaka. Bw'aliba nga yali mukkiriza, olwo ajja kubeera n'obuwanguzi n'okwesiima okunene, ate bw'aliba nga yali takkiriza, olwo aliba n'okufaafaagana okweyolefu."
       }
      ]
@@ -1708,7 +1533,6 @@
      "title": "Engeri omuntu gy'ayingira mu Islam: obujulizi bubiri",
      "blocks": [
       {
-       "type": "text",
        "text": "Era yenna ayagala okuyingira Obusiraamu alina okugamba nti: (Ash-hadu Allaa ilaaha illa Allahu wa ash-hadu anna muhammada rasuulullah), ng'amanyi amakulu gaabyo era nga abikkiririzaamu; era mu ngeri eyo afuuka Omusiraamu. Oluvannyuma asoma amateeka amalala ag'obusiraamu mpolampola; asobole Okuyimirizaawo ebyo Allah byeyamulaalikako."
       }
      ]
@@ -1722,7 +1546,6 @@
      "title": "Islam elakisi nini: komikitisa epai ya Allah ye moko",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam ezali kotosa Nzambe, Mozalisi mpe Mokonzi ya mokili mobimba, na kotosa ye mpo na bolingo munene, Origine ya Islam ezali kondima Nzambe, azali Mozalisi mokeli, na biloko nyonso oyo ezuami sima naye ekelamaki , mpe ye abongi na losambo ye moko aza na molongani te, ezali na nzambe moko te oyo esengeli kosambela ye kaka ye Moko Allah , Azali na bankombo ya kitoko koleka na bizaleli ya likolo koleka, azali ya kokoka, mpe azali ndambu te, Abota te, abotama mpe te, na akokani na eloko moko te, eloko oyo ekokani naye eza te, mpe alataka nzoto ya ekelamu na ye moko te."
       }
      ]
@@ -1731,7 +1554,6 @@
      "title": "Islam ezali lingomba ya Allah, bayebisi nyonso bamemaki yango",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam ezali lingomba ya Nzambe Mozwi-ya-Nguya-Nyonso, oyo andimaka lingomba mosusu te epai ya bato, mpe ezali lingomba oyo basakoli banso ba yakaki nango, kimia ezala likolo na bango."
       }
      ]
@@ -1740,7 +1562,6 @@
      "title": "Kondima batindami, mikanda na bango mpe Kurani",
      "blocks": [
       {
-       "type": "text",
        "text": "Kati na miboko ya Islam ezali kondima bamemi-nsango nyonso, mpo ete Nzambe atindaka bamemi-nsango mpo na kopesa mitindo na ye epai ya basali na ye, na akitisaka mikanda epai na bango, mpe ya nsuka kati na bango ezalaka Muhammad, kimia ezala likolo na ye, nzambi atindaka ye na mibeko ya bonzambe oyo elongolaka mibeko ya bamemi-nsango liboso na ye, Nzambe asungaka ye na ba verse minene, monene na yango ezali Coran esantu, maloba ya Nkolo ya mokili, buku oyo eleki monene, oyo eyaka na Mibeko, ya nzambe mpe ebongiseli na yango Ezali na litambwisi ya solo, oyo ememaka esengo na mokili oyo na mokolo yasuka, mpe ebatelami tii lelo na monoko ya ba arabe, oyo ebongwanaka te ata lettre Moko nakati ebimaki te."
       }
      ]
@@ -1749,7 +1570,6 @@
      "title": "Kondima ba anzelu, mokolo ya suka mpe makambo ya Nzambe",
      "blocks": [
       {
-       "type": "text",
        "text": "Mpe Kati na miboko ya Islam ezali kondima ba anzelu, mpe kondima mokolo ya suka, oyo Nzambe akosembola kosekwisa bato na malita na bango mokolo ya lisekwa mpo na kopesa bango mokumba mpo na misala na bango ya malamu nzokande mondimi akozala na esengo ya seko na Paradis, mpe moto nyonso oyo akondima te mpe akosala misala ya mabe akozala na etumbu monene na Lifelo Kati na miboko ya Islam ezali kondima oyo Nzambe atye yango Ezala Malamu to mabe. (Nioso al hamdoulillah)."
       }
      ]
@@ -1758,7 +1578,6 @@
      "title": "Issa (kimia ezala likoló na ye) azali mowumbu mpe motindami ya Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Na ba musulman bandimaka ete Jesus azali mosali ya Nzambe na Motindami na Ye mpe azali mwana ya Nzambe te. Lokola Nzambe azali monene, akoki kozala na mwasi na mwana te, kasi Nzambe ayebisaki biso na kati ya Coran ete Jesus azalaki mosakoli oyo Nzambe apesaka ye makamwisi mingi mpe Nzambe atindaka ye abenga bato na ye mpo na kosambela Nzambe ye moko na molongani te."
       }
      ]
@@ -1767,7 +1586,6 @@
      "title": "Islam ezali lingomba ya bozalisi mpe bokokani",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam ezali lingomba oyo ekokani na mayele malamu mpe makanisi ya malamu, mpe endimami na milimo ya malamu, Ezwami mibeko ya nzambe Mozalisi Monene mpo na bozalisi na Ye, mpe ezali lingomba ya bolamu na ya esengo mpo na bato banso Ekesenisaka mposo na langi moko te likolo ya moninga, mpe bato Nyonso bakokani, na kati na yango Moto moko te akeseni na Islam likolo ya basusu longola se na bonene ya misala na ye ya malamu na bobangi nzambe."
       }
      ]
@@ -1776,7 +1594,6 @@
      "title": "Moto nyonso asengeli kondima Allah, Islam mpe Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Moto nyonso ya mayele asengeli kondima Nzambe lokola Nkolo, Islam lokola lingomba, mpe Muhammad lokola Ntoma, mpe oyo ezali likambo oyo moto azali kopona te. Pamba te Nzambe akotuna ye, mokolo ya lisekwa ntina ya makambo oyo bamemi-nsango bayanolaka. Soki azali mondimi, boye azali na elonga monene na bomengo, mpe soki azali mondimi te, boye azali na bobungisi ya polele."
       }
      ]
@@ -1785,7 +1602,6 @@
      "title": "Ndenge nini moto akɔtaka na Islam: ba temo mibale",
      "blocks": [
       {
-       "type": "text",
        "text": "Na moto oyo alingi kokota na Islam asengeli koloba : (Nazali kotatola ete nzambe mosusu azali te! kaka Nzambe Moko Allah mpe nazali kotatola ete Muhammad azali Ntoma ya Nzambe), koyeba ndimbola na yango na kondima yango, mpe na ndenge wana akomi musulman. Na sima ayekola mibeko oyo etikali ya Islam mokemoke. Mpo na kosala oyo Nzambe apesi ye mitindo."
       }
      ]
@@ -1799,7 +1615,6 @@
      "title": "Wat de islam betekent: overgave aan Allah alleen",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam is overgave aan Allah, de Schepper en Bestuurder van het universum, en gehoorzaamheid aan Hem uit liefde en vrees. Het fundament van de Islam is het geloof in Allah, dat Hij de Schepper is en al het andere geschapen is, en dat Hij de enige is die waardig is om aanbeden te worden, zonder deelgenoten. Hij heeft de mooie namen en verheven eigenschappen, en Hij is volmaakt zonder enig tekort. Hij is niet geboren, heeft niet verwekt, en er is niets wat aan Hem gelijk is. Hij neemt geen vorm aan en manifesteert zich in niets van Zijn schepping."
       }
      ]
@@ -1808,7 +1623,6 @@
      "title": "De islam is Allahs godsdienst, gebracht door alle profeten",
      "blocks": [
       {
-       "type": "text",
        "text": "De Islam is de godsdienst van Allah, die van de mensheid geen andere godsdienst accepteert. Het is de godsdienst die alle profeten hebben gebracht, vrede zij met hen."
       }
      ]
@@ -1817,7 +1631,6 @@
      "title": "Het geloof in de boodschappers, hun boeken en de Koran",
      "blocks": [
       {
-       "type": "text",
        "text": "Een fundamenteel aspect van de Islam is het geloof in alle profeten. Allah heeft profeten gestuurd om Zijn geboden aan Zijn dienaren over te brengen en hen goddelijke boeken te schenken zodat zij weten hoe zij juist kunnen leven ,en dat leidt naar het ware geluk. De laatste profeet was Mohammed, vrede zij met hem, die door Allah is gestuurd met het goddelijke en definitieve wetsysteem (en niemand mag zich naast dat systeem zetten geen koning leiders niks), dat de eerdere wetten van de profeten verving. Hij werd gesteund door geweldige tekenen, waarvan de grootste de Koran is, het Woord van de Heer der Werelden. Het is het grootste boek dat de mensheid heeft gekend, een wonder in inhoud, formulering en structuur, dat leidt naar de waarheid die leidt naar geluk in dit leven en het hiernamaals. Het is bewaard gebleven in de Arabische taal waarin het is geopenbaard, zonder enige wijziging."
       }
      ]
@@ -1826,7 +1639,6 @@
      "title": "Het geloof in de engelen, de Laatste Dag en de voorbeschikking",
      "blocks": [
       {
-       "type": "text",
        "text": "Een ander fundamenteel aspect van de Islam is het geloof in de engelen en de laatste dag. Op die dag zal Allah de mensen uit hun graven opwekken om hen te oordelen over hun daden. Degenen die goede daden hebben verricht terwijl ze gelovig waren, zullen het eeuwige geluk in het paradijs hebben, terwijl degenen die ongelovig zijn en slechte daden hebben verricht, zullen lijden in de grote bestraffing van de hel. En het geloof in het voorbeschikken van het goede en het kwade door Allah."
       }
      ]
@@ -1835,7 +1647,6 @@
      "title": "Jezus (vrede zij met hem) is Allahs dienaar en boodschapper",
      "blocks": [
       {
-       "type": "text",
        "text": "Moslims geloven dat Issa (Jezus) een dienaar en boodschapper van Allah is en niet de zoon van Allah. Allah, de Almachtige, kan geen vrouw of kind hebben ( omdat je zo hem gelijk maakt aan zijn schepping). De Koran vertelt ons dat Issa een profeet was aan wie Allah vele wonderen heeft gegeven. Allah stuurde hem om zijn volk te roepen tot de aanbidding van de enige God, zonder deelgenoten. En Hij heeft ons verteld dat Issa de mensen niet vroeg om hem te aanbidden, maar dat hij zijn Schepper aanbad."
       }
      ]
@@ -1844,7 +1655,6 @@
      "title": "De islam is de godsdienst van de natuurlijke aanleg en gelijkheid",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam is een religie die in overeenstemming is met de natuur en gezonde geesten, aanvaardbaar voor zuivere zielen. Het is de wet van de Almachtige Schepper voor Zijn schepping, de godsdienst van welzijn en geluk voor alle mensen, zonder onderscheid van ras, kleur of status. In de Islam zijn alle mensen gelijk, met niemand die wordt bevoorrecht boven anderen, behalve door hun goede daden."
       }
      ]
@@ -1853,7 +1663,6 @@
      "title": "Iedereen moet geloven in Allah, de islam en Muhammad (v.z.m.h.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Iedere verstandige persoon moet geloven in Allah als Heer, in de Islam als godsdienst en in Mohammed als boodschapper. Dit is geen keuze voor de mens, want op de Dag des Oordeels zal Allah hem ondervragen over wat de boodschappers hebben verkondigd. Als hij gelovig is, wacht hem succes en grootsheid, anders wacht hem verlies."
       }
      ]
@@ -1862,7 +1671,6 @@
      "title": "Hoe iemand de islam binnengaat: de twee getuigenissen",
      "blocks": [
       {
-       "type": "text",
        "text": "Als iemand de Islam wil binnentreden, moet hij zeggen: \"Ik getuig dat er geen god is dan Allah en ik getuig dat Mohammed Zijn boodschapper is.\" Hiermee wordt hij een moslim, en dan moet hij stap voor stap de rest van de islamitische voorschriften leren om te handelen volgens wat Allah hem heeft opgelegd, het eerste daarna is het gebed."
       }
      ]
@@ -1876,7 +1684,6 @@
      "title": "اسلام څه معنا لري: یوازې الله ته تسلیمیدل",
      "blocks": [
       {
-       "type": "text",
        "text": "اسلام د کائناتو خالق او د چارو سمبالوونکي ذات ته د محبت او تعظیم له مخې تسلیمېدلو ته وایي. د اسلام اساس په الله جل جلاله ایمان لرل دي، او دا چې هغه خالق دی او له هغه پرته نور هرڅه مخلوق دي، او دا چې هغه یواځې د عبادت وړ دی او هېڅ شریک نلري، له هغه پرته په حقه هېڅوک د عبادت وړ ندی، د هغه لپاره خورا ښکلي نومونه او لوړ صفتونه دي، او هغه مطلق ذات دی چې له هرې نېمګړتیا پاک دی، نه یې څوک زیږولی، نه له چا زیږیدلی او نه کوم سیال او برابر لري، له خپلو مخلوقاتو څخه په هېڅ شي کې نه منحل کیږي."
       }
      ]
@@ -1885,7 +1692,6 @@
      "title": "اسلام د الله دین دی چې ټولو پیغمبرانو راوړی",
      "blocks": [
       {
-       "type": "text",
        "text": "اسلام د الله تعالی هغه دين دی چې له هغه پرته بل هېڅ دين له خلکو څخه نه مني او دا هغه دين دی چې ټولو انبياوو عليهم السلام راوړی دی."
       }
      ]
@@ -1894,7 +1700,6 @@
      "title": "پر رسولانو، د هغوی پر کتابونو او قرآن ایمان",
      "blocks": [
       {
-       "type": "text",
        "text": "د اسلام له بنسټونو څخه یو په ټولو پېغمبرانو ایمان راوړل دي، او پدې چې الله جل جلاله خپلو بندګانو ته د خپلو احکامو رسولو لپاره پېغمبران رالېږلي، او پر هغوی يې کتابونه نازل کړي دي، د هغوی وروستی پېغمبر محمد صلی الله عليه وسلم دی، چې الله تعالی د وروستي الهي شریعت سره رالېږلی، شریعت یې د مخکنیو ټولو قوانینو لغوه کوونکی دی، الله تعالی یې په لویو معجزو سره ملاتړ کړی، چې ترټولو ستره معجزه یې قرآن کریم دی؛ د رب العالمین کلام، تر ټولو ستر کتاب چې بشریت بېژندلی، د محتوا، الفاظو او نظم له اړخه عاجزه کوونکی دی، پدې قرآن کې حق ته لارښوونه ده چې انسان د دنیا او اخرت خوشحالیو ته رسوي، او تر نن ورځې پورې په عربي ژبه ساتل شوی په کومه چې نازل شوی دی، او هېڅ یو توری پکې بدل شوی نه دی."
       }
      ]
@@ -1903,7 +1708,6 @@
      "title": "پر ملائکو، د قیامت پر ورځې او پر قدر ایمان",
      "blocks": [
       {
-       "type": "text",
        "text": "او د اسلام له بنسټونو څخه په ملائکو ایمان او د اخرت په ورځ ایمان راوړل دي، چې الله تعالی به د قيامت په ورځ خلک له قبرونو څخه د اعمالو حساب ورکولو لپاره راپورته کوي، نو چا چې نیک عملونه کړي وي او مؤمن وي، د هغه لپاره به په جنت کې تلپاتې نعمتونه وي، او څوک چې کافر شوی وي او بد عملونه یې کړي وي نو هغه ته به په اور کې ستر عذاب وي، او د اسلام له بنسټونو څخه ایمان راوړل په هغه خیر او شر چې الله تعالی مقدر کړي وي."
       }
      ]
@@ -1912,7 +1716,6 @@
      "title": "عیسی علیه السلام د الله بنده او رسول دی",
      "blocks": [
       {
-       "type": "text",
        "text": "او مسلمانان په دې باور دي چې عیسی د الله بنده او د هغه رسول دی او د الله زوی نه دی؛ ځکه چې الله جل جلاله لوی دی، شوني نده چې هغه دې مېرمن یا زوی ولري، مګر الله تعالی موږ ته په قرآن کې فرمایلي چې عیسی - علیه السلام - یو پیغمبر و، الله تعالی هغه ته ډیرې معجزې ورکړې وې او الله تعالی هغه خپل قوم ته د بلنې په خاطر ورلېږلی و چې د یو الله عبادت ته یې راوبلي؛ هغه ذات چې شریک نه لري، او موږ ته یې فرمایلي چې عیسی له خلکو نه و غوښتلي چې د هغه عبادت وکړي بلکې هغه پخپله د خپل خالق بنده ګي کوله."
       }
      ]
@@ -1921,7 +1724,6 @@
      "title": "اسلام د فطرت او برابري دین دی",
      "blocks": [
       {
-       "type": "text",
        "text": "او اسلام یو داسې دین دی چې له فطرت او سالم عقل سره برابر دی، او عادي نفسونه یې مني، لوی الله خپل مخلوق ته د قانون په حیث رالیږلی، دا د ټولو خلکو لپاره د نېکمرغۍ او خوښۍ دین دی، هېڅ ټبر ته پر بل غوره والی نه ورکوي، او نه یو رنګ ته پر بل رنګ باندې، ټول خلک پکې برابر دي، په اسلام کې هېڅوک په بل چا غوره والی نه لري مګر د نیک عمل په اندازه."
       }
      ]
@@ -1930,7 +1732,6 @@
      "title": "هر څوک باید پر الله، اسلام او محمد ﷺ ایمان ولري",
      "blocks": [
       {
-       "type": "text",
        "text": "هر عقلمند انسان باید پر الله د رب، پر اسلام د دین او پر محمد - صلی الله علیه وسلم - د رسول په حیث ایمان ولري، دا هغه مسئله ده چې انسان پکې هېڅ اختیار نه لري (باید دا کار وکړي)، ځکه چې الله تعالی به د قيامت په ورځ ترې پوښتنه کوي چې د رسولانو بلنې ته یې څه ځواب ویلی و؛ نو كه مؤمن و بریا او ستره سوكالي به یې په برخه شي، او كه كافر و نو له ښكاره زيان سره به مخ شي."
       }
      ]
@@ -1939,7 +1740,6 @@
      "title": "انسان څنګه اسلام ته ننوځي: دوه شهادتې",
      "blocks": [
       {
-       "type": "text",
        "text": "او څوک چې اسلام کې د داخلېدو اراده ولري نو (أشهد أن لا إله إلا الله وأشهد أن محمدًا رسول الله) دې ووایي، پداسې حال کې چې په معنا یې پوه وي او ایمان پرې ولري، نو پدې سره به مسلمان شي؛ بیا به د اسلام نور قوانین ورو ورو زده کوي، تر څو هغه کارونه تر سره کړي چې الله تعالی پرې فرض کړي دي."
       }
      ]
@@ -1953,7 +1753,6 @@
      "title": "O que o Islão significa: submissão só a ALLAH",
      "blocks": [
       {
-       "type": "text",
        "text": "O Islam é submissão a ALLAH, o Criador e Controlador do universo, e submissão a Ele por amor e reverência. A base do Islam é a crença em ALLAH, e que Ele é o Criador e que tudo que não seja Ele é criatura, e que Ele somente é digno de adoração, sem parceiro, ninguém é verdadeiramente adorado exceto Ele, para Ele são os nomes mais belos e os atributos mais elevados, e a Ele pertence a perfeição absoluta. Sem imperfeição alguma, Ele não deu luz, nem nasceu, e ninguem é igual a Ele e nem como Ele. Ele não pode ser substituído ou incorporado em nenhuma de Sua criação."
       }
      ]
@@ -1962,7 +1761,6 @@
      "title": "O Islão é a religião de ALLAH, trazida por todos os profetas",
      "blocks": [
       {
-       "type": "text",
        "text": "O Islam é a religião de ALLAH Todo-Poderoso, Ele não aceita das pessoas nenhuma outra religião, e é a religião que foi trazida por todos os profetas, que a paz esteja com eles."
       }
      ]
@@ -1971,7 +1769,6 @@
      "title": "A fé nos mensageiros, nos seus livros e no Alcorão",
      "blocks": [
       {
-       "type": "text",
        "text": "Entre os fundamentos do Islam está a crença em todos os mensageiros, e que ALLAH enviou mensageiros para transmitir Suas ordens aos Seus servos e enviou livros para eles, e o último deles foi Muhammad, que a paz esteja com ele. ALLAH o enviou com a última lei divina que revoga as leis dos mensageiros antes dele. ALLAH o apoiou com grandes sinais, o maior dos quais é o Alcorão Sagrado, as palavras do Senhor dos Mundos, o maior livro que a humanidade já conheceu. É milagroso em seu conteúdo, redação e organização. Ele contém orientações para a verdade que leva à felicidade neste mundo e no outro, e é preservado até hoje na língua árabe em que foi revelado. Nem uma única letra foi alterada, nem ele foi alterado."
       }
      ]
@@ -1980,7 +1777,6 @@
      "title": "A fé nos anjos, no Último Dia e no decreto divino",
      "blocks": [
       {
-       "type": "text",
        "text": "Entre os fundamentos do Islam está a crença em anjos e a crença no Último Dia, em que ALLAH ressuscitará as pessoas de seus túmulos no Dia da Ressurreição para castigá-las por seus atos. Então, quem praticar boas ações enquanto for crente terá felicidade eterna no Paraíso, e quem não crer e praticar más ações terá grande punição no Inferno. Entre os fundamentos do Islam está a crença naquilo que ALLAH destinou: sendo bom ou mau."
       }
      ]
@@ -1989,7 +1785,6 @@
      "title": "Jesus (que a paz esteja com ele) é servo e mensageiro de ALLAH",
      "blocks": [
       {
-       "type": "text",
        "text": "Os muçulmanos acreditam que Jesus é servo de ALLAH e Seu Mensageiro e que ele não é o filho de ALLAH. Porque ALLAH é magnífico, ele não pode ter uma esposa ou um filho, mas Deus nos disse no Alcorão que Jesus era um profeta que ALLAH lhe deu muitos milagres e que ALLAH o enviou para chamar seu povo para adorar somente a ALLAH, sem parceiro. Ele nos disse que Jesus não pediu ao povo que o adorasse, mas sim que ele adorava Seu criador."
       }
      ]
@@ -1998,7 +1793,6 @@
      "title": "O Islão é a religião da natureza original e da igualdade",
      "blocks": [
       {
-       "type": "text",
        "text": "O Islam é uma religião compatível com o bom senso e as mentes sãs, e é aceita pelas almas normais. Foi legislada pelo Grande Criador para Sua criação e é uma religião de bondade e felicidade para todas as pessoas. Não distingue raça de raça, ou cor sobre cor, e as pessoas são iguais. Ninguém se distingue dos outros no Islam, exceto pela extensão de suas boas ações."
       }
      ]
@@ -2007,7 +1801,6 @@
      "title": "Todos devem crer em ALLAH, no Islão e em Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Toda pessoa racional deve crer em ALLAH como Senhor, no Islam como religião e em Mohammad como Mensageiro, e esta é uma questão sobre a qual uma pessoa não tem escolha. Porque ALLAH lhe perguntará no Dia da Ressurreição o que respondeu aos seus mensageiros. Se ele for um crente, então terá grande vitória e prosperidade, e se for um incrédulo, então terá uma perda evidente."
       }
      ]
@@ -2016,7 +1809,6 @@
      "title": "Como entrar no Islão: os dois testemunhos",
      "blocks": [
       {
-       "type": "text",
        "text": "Quem quiser entrar no Islam deve dizer: (testemunho que não há divindade além de Allah e testemunho que Muhammad é Mensageiro de Allah), conhecendo o seu significado e acreditando nele, e assim se torna muçulmano. Então ele aprende pouco a pouco o restante das leis do Islam. Para fazer o que ALLAH lhe ordenou que fizesse."
       }
      ]
@@ -2030,7 +1822,6 @@
      "title": "Ce înseamnă islamul: supunerea față de Allah singur",
      "blocks": [
       {
-       "type": "text",
        "text": "Islamul este supunerea față de Allah, Creatorul și Orânduitorul Universului, și ascultarea Sa prin iubire și preamărire. Baza Islamului este credința în Allah ca fiind Creatorul și că orice altceva în afara Lui este creația Sa, fiind creat de El. Allah este Unicul demn de a fi adorat, fără a Îi face niciun asociat în adorarea Sa; și nimeni nu este adorat întru dreptate în afară de El. Ale Lui sunt cele mai frumoase Nume și cele mai înalte Atribute, și Lui îi aparține Perfecțiunea absolută, fără niciun deficit. El nu naște, și nu este născut, și nu are pe nimeni egal sau asemenea Lui. El nu este întrupat, și nici imanent în vreuna dintre creațiile Sale."
       }
      ]
@@ -2039,7 +1830,6 @@
      "title": "Islamul este religia lui Allah, adusă de toți profeții",
      "blocks": [
       {
-       "type": "text",
        "text": "Islamul este religia lui Allah, Preaînaltul, în afară de care nicio altă religie nu este acceptată de către Allah de la oameni și este religia pe care Allah a revelat-o tuturor Profeților, în ansamblul lor (Pacea lui Allah fie asupra lor)."
       }
      ]
@@ -2048,7 +1838,6 @@
      "title": "Credința în trimiși, în cărțile lor și în Coran",
      "blocks": [
       {
-       "type": "text",
        "text": "Printre principiile fondatoare ale Islamului se numără credința în toți Profeții și Mesagerii trimiși de Allah robilor Săi pentru a le transmite poruncile Sale și cărora le-au fost pogorâte, de asemenea, Scripturile Sale. Ultimul mesager a fost profetul Mohammed (Pacea și binecuvântarea lui Allah fie asupra sa), cel trimis de Allah cu Legea divină finală (Șaria), care a abrogat Legile profeților anteriori. El a fost susținut de către Allah cu minuni mărețe, cea mai însemnată dintre acestea fiind Nobilul Coran – care este Cuvântul lui Allah, Domnul lumilor, și cea mai de seamă carte pe care omenirea a cunoscut-o vreodată. El este miraculos prin conținutul său, discursul și elocvența sa și însumează călăuzirea către religia adevărată care aduce fericirea, atât în această viață, cât și în Viața de Apoi. Coranul a fost păstrat până în zilele noastre în limba arabă pură în care a fost dezvăluit inițial, și nici măcar o singură literă nu a fost schimbată sau denaturată în conținutul său."
       }
      ]
@@ -2057,7 +1846,6 @@
      "title": "Credința în îngeri, în Ziua de Apoi și în destin",
      "blocks": [
       {
-       "type": "text",
        "text": "Printre principiile fondatoare ale Islamului se numără și credința în Îngeri și în Ziua Judecății, în care Allah învie oamenii din morminte pentru a-i socoti pentru faptele lor. Apoi, cei care au crezut și au făcut fapte bune vor fi răsplătiți cu fericirea veșnică în Rai, iar cei care nu au crezut și au păcătuit vor fi chinuiți în Focul Iadului. De asemenea printre principiile fundamentale ale Islamului se numără și credința și acceptarea a tot ceea ce a fost predestinat de către Allah, fie că este favorabil sau nu."
       }
      ]
@@ -2066,7 +1854,6 @@
      "title": "Isus (pacea fie asupra lui) este rob și trimis al lui Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Musulmanii cred că Profetul Iisus (Pacea fie cu el) este robul și mesagerul lui Allah, și nu fiul lui Allah, întrucât Allah este Preamăreț, mai presus de tot și de toate, și nu se cuvine ca El să aibă o soție sau un fiu. Allah ne-a înștiințat în Coran că Iisus a fost un profet căruia El i-a acordat numeroase miracole și pe care l-a trimis să-și cheme poporul la adorarea lui Allah, Unicul, fără niciun asociat. De asemenea, am fost înștiințați că Iisus nu a cerut niciodată oamenilor să se închine la el și să îl adore, ci, el însuși Îl adora pe Unicul Dumnezeu, Creatorul său."
       }
      ]
@@ -2075,7 +1862,6 @@
      "title": "Islamul este religia firii originare și a egalității",
      "blocks": [
       {
-       "type": "text",
        "text": "Islamul este o religie care merge în concordanță cu rațiunea omului și natura înnăscută a omului și cu o minte rațională și sănătoasă, ea fiind în mod natural îmbrățișată de sufletele curate și drepte. Este religia rânduită de Preamărețul Creator creațiilor Sale; religia binelui și a fericirii pentru întreaga omenire. El nu discriminează nicio rasă una față de cealaltă, și nicio culoare una față de cealaltă. Oamenii sunt cu toții egali, și nimeni nu este superior celuilalt, decât prin evlavie și fapte virtuoase."
       }
      ]
@@ -2084,7 +1870,6 @@
      "title": "Fiecare trebuie să creadă în Allah, în islam și în Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "O persoană înțeleaptă ar trebui să creadă în Allah ca Unicul său Domn, în Islam ca religie și în Mohammed ca Mesager. Aceasta nu este o chestiune care rămâne la latitudinea omului și după libera sa alegere; întrucât, în Ziua Judecății, el va fi întrebat despre răspunsul pe care l-a oferit Mesagerilor. Dacă el a crezut în ei, va fi răsplătit cu cel mai măreț succes și izbândă; iar dacă, dimpotrivă, nu a crezut și a negat mesajele divine, el va avea parte de o pierderea vădită."
       }
      ]
@@ -2093,7 +1878,6 @@
      "title": "Cum se intră în islam: cele două mărturii",
      "blocks": [
       {
-       "type": "text",
        "text": "Și acum, cel care își dorește să îmbrățișeze Islamul, trebuie să spună: Aș-hadu an la ilaha illa Allah, Ua aș-hadu anna Muhammadan Rasulu-Allah (mărturisesc că nu există alt dumnezeu demn de a fi adorat în afară de Allah și mărturisesc că Muhammad este Mesagerul lui Allah), cunoscând ceea ce înseamnă aceasta și crezând în ea. În acest fel, el va deveni musulman. Apoi, urmează ca, treptat, să învețe restul reglementărilor islamice, pentru a putea împlini, în cunoștință de cauză, cele care i-au fost prescrise de către Allah."
       }
      ]
@@ -2107,7 +1891,6 @@
      "title": "Что означает ислам: покорность одному Аллаху",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам — это покорность Аллаху — Творцу и Распорядителю вселенной, и подчинение Ему с любовью и возвеличиванием. Основа ислама — вера в Аллаха и в то, что Он является Творцом, а всё сущее помимо Него сотворено, и что только Он достоин поклонения, и у Него нет сотоварищей, и нет истинного объекта поклонения, кроме Него. У Него прекрасные имена и возвышенные качества, и Ему присуще абсолютное совершенство без каких-либо изъянов. Он не рождал и не был рождён, и Он не имеет равных и подобных. И Он не вселяется в Свои творения и не воплощается в них."
       }
      ]
@@ -2116,7 +1899,6 @@
      "title": "Ислам — религия Аллаха, принесённая всеми пророками",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам — это религия Всевышнего Аллаха, и Он не примет от людей иной религии. И это религия, с которой приходили все Божьи пророки (мир им всем)."
       }
      ]
@@ -2125,7 +1907,6 @@
      "title": "Вера в посланников, их книги и Коран",
      "blocks": [
       {
-       "type": "text",
        "text": "К основам ислама относится вера во всех Божьих посланников и в то, что Аллах направил посланников, чтобы они доносили Его веления до Его рабов, и ниспослал им Писания. И последним из этих посланников был Мухаммад (мир ему). Аллах послал его с заключительным Божественным законом, отменившим собой все законы, принесённые предыдущими Божьими посланниками. Аллах поддержал его великими знамениями, величайшим из которых был Священный Коран — Слова Господа миров, величайшее Писание, которое знало человечество, чудесное по своему содержанию, форме и структуре. В нём содержится верное руководство, направляющее к истине, которая приводит к счастью в этом мире и в мире вечном. Коран существует в неизменном виде и по сей день на арабском языке: он не претерпел никаких искажений, в нём не изменена ни одна буква."
       }
      ]
@@ -2134,7 +1915,6 @@
      "title": "Вера в ангелов, Судный день и предопределение",
      "blocks": [
       {
-       "type": "text",
        "text": "К основам ислама относится также вера в ангелов и вера в Судный день. Это день, в который Аллах воскресит людей и выведет их из могил, чтобы спросить с них за их деяния, и кто совершал праведные деяния, будучи верующим, того ждёт вечное блаженство в Раю, а кто не веровал и совершал скверные деяния, того ждёт суровое наказание в Аду. К основам ислама относится также вера в предопределённое Аллахом — как добро, так и зло."
       }
      ]
@@ -2143,7 +1923,6 @@
      "title": "Иса (мир ему) — раб и посланник Аллаха",
      "blocks": [
       {
-       "type": "text",
        "text": "Мусульмане также верят в то, что Иисус — раб Аллаха и Его посланник, и он не является сыном Божьим, потому что Аллах обладает абсолютным величием, и у Него не может быть супруги или ребёнка. Аллах сообщил нам в Коране, что Иисус был пророком, которому Аллах даровал множество чудес, и что Аллах послал его, чтобы он призывал своих соплеменников к поклонению одному лишь Аллаху, у Которого нет сотоварищей. И Всевышний сообщил нам, что Иисус никогда не требовал от людей, чтобы они поклонялись ему: напротив, это он сам поклонялся своему Творцу."
       }
      ]
@@ -2152,7 +1931,6 @@
      "title": "Ислам — религия естественной природы и равенства",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислам — религия, согласующаяся с естественной природой человека и здравым разумом, и здравомыслящие и адекватные люди легко принимают его. Великий Творец предписал Своим творениям исповедовать его, и это религия добра и счастья для всех людей. В исламе нет дискриминации по расовому или национальному признаку: люди равны между собой, и только благие дела служат критерием оценки человека."
       }
      ]
@@ -2161,7 +1939,6 @@
      "title": "Каждый обязан верить в Аллаха, ислам и Мухаммада (с.а.с.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Каждый разумный человек обязан верить в Аллаха как Господа, ислам как религию и Мухаммада как посланника, и в этом у человека нет выбора, потому что Всевышний спросит его в Судный день о том, что он ответил Божьим посланникам, и если он был верующим, то его ждёт великое преуспеяние, а если он был неверующим, то окажется в явном убытке."
       }
      ]
@@ -2170,7 +1947,6 @@
      "title": "Как человек принимает ислам: два свидетельства",
      "blocks": [
       {
-       "type": "text",
        "text": "Желающий принять ислам должен сказать: «Ашхаду ан ля иляха илляЛлах ва ашхаду анна Мухаммадан расулюЛлах» (Свидетельствую, что нет бога, кроме Аллаха, и свидетельствую, что Мухаммад — посланник Аллаха), зная смысл этих слов и веруя в них, и таким образом он становится мусульманином. Затем ему надлежит последовательно изучить остальные предписания ислама, чтобы исполнять свои обязанности перед Аллахом."
       }
      ]
@@ -2184,7 +1960,6 @@
      "title": "Icyo Isilamu risobanura: kwiyegurira Allah wenyine",
      "blocks": [
       {
-       "type": "text",
        "text": "Isilamu bisobanuye kwicisha bugufi imbere y'amategeko ya Allah, Umuremyi w'ibiriho byose akaba ari nawe mugenga wabyo, no kumwumvira umukunda ndetse unamuha icyubahiro. Umusingi w'ubuyisilamu ni ukwemera Allah, ukemera ko ari we Muremyi wenyine, naho ibindi byose bitari we bikaba ari ibiremwa, ukemera ko ari we wenyine udafite uwo abangikanye nawe ukwiye kugaragirwa, nta wundi ukwiye kugarwagirwa by'ukuri usibye we. Niwe ufite amazina meza n'ibisingizo bihambaye, niwe ufite ubutungane bwuzuye buzira inenge, ntiyabyaye, ntiyanabyaye, kandi ntawe bahwanye, nta n'uwo wamunganya nawe, ntiyihinduranya ngo agire ishusho y'ikintu runaka mu byo yaremye."
       }
      ]
@@ -2193,7 +1968,6 @@
      "title": "Isilamu ni idini rya Allah ryazanywe n'abahanuzi bose",
      "blocks": [
       {
-       "type": "text",
        "text": "Isilamu kandi ni idini rya Allah Nyir'ubutagatifu atakemera irindi dini usibye ryo, ni naryo dini kandi ryazanywe n'Intumwa zose ndetse n'abahanuzi (Allah abahundagazeho amahoro)."
       }
      ]
@@ -2202,7 +1976,6 @@
      "title": "Kwemera intumwa, ibitabo byabo na Qur'an",
      "blocks": [
       {
-       "type": "text",
        "text": "Mu misingi y'ubuyisilamu harimo kwemera Intumwa ze zose , no kwemera ko Allah yazohereje ngo zisohoze amategeko ye ku bagaragu be, no kwemera ko yazimanuriye ibitabo. Uwazisozereje yari Muhamadi (Amahoro ya Allah amubeho), Allah yamuhaye amategeko ya nyuma yaje asozereza ayandi yahawe Intumwa zamubanjirije ndetse anayasimbura. Allah yamushyigikije ibitangaza n'ibimenyetso bihambaye, ikibiruta ni Qur'an ntagatifu, amagambo ya Allah Nyagasani w'ibiremwa byose, igitabo gihambaye abantu bamenye; ni igitangaza haba ibigikubiyemo, uburyo cyanditse ndetse n'amagambo yacyo. Kirimo umuyoboro w'ukuri ugeza ku munezero hano ku isi no ku munsi w'imperuka. Kikaba ari igitabo kirinzwe cyarinzwe kugeza n'uyu munsi, cyanditse mu rurimi rw'icyarabu cyahishuwemo, ntikigeze gihinduka habe n'inyuguti n'imwe."
       }
      ]
@@ -2211,7 +1984,6 @@
      "title": "Kwemera abamarayika, umunsi w'imperuka n'igeno",
      "blocks": [
       {
-       "type": "text",
        "text": "Mu misingi y'ubuyisilamu harimo kwemera abamalayika, no kwemera umunsi w'imperuka, ubwo Allah azazura abantu abakura mu mva zabo kugira ngo ababarurire ibikorwa byabo bakoze; uzaba yarakoze ibyiza, uwo azaba ari umwemeramana, azagororerwa ingororano z'ijuru zihebuje kandi zihoraho, n'uzaba yarahakanye ndetse akaba yaranakoze ibikorwa bibi, azahanishwa ibihano bihambaye by'umuriro. No mu misingi y'ubuyisilamu harimo ukwemera ibyo Allah yagennye byaba byiza cyangwa se bibi."
       }
      ]
@@ -2220,7 +1992,6 @@
      "title": "Issa (amahoro ashyizweho) ni umugaragu n'intumwa ya Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Abayisilamu kandi bemera ko Issa (Yesu) yari umugaragu wa Allah ndetse akaba n'Intumwa ye, kandi ko atari umwana wa Allah, kubera ko Allah arahambaye ntibikwiye ko yagira umugore cyangwa se umwana! Ariko Allah yatubwiye mu gitabo cya Qur'an ko Issa yari umuhanuzi wa Allah, yamuhaye ibitangaza byinshi, kandi yamwohereje kugira ngo ahamagarire abantu be kugaragira Allah wenyine, batamubangikanyije n'ikindi icyo ari cyo cyose, ndetse anatubwira ko Issa atigeze asaba abantu be kumugaragira, ahubwo ko nawe yagaragira Umuremyi we."
       }
      ]
@@ -2229,7 +2000,6 @@
      "title": "Isilamu ni idini ry'ibisanzwe n'uburinganire",
      "blocks": [
       {
-       "type": "text",
        "text": "Isilamu kandi ni idini rihuye na kamere ndetse n'imitekerereze mizima, kandi imitima itunganye iraryakira. Allah Umuremyi Uhambaye yategetse ibiremwa bye ko bigomba kujya muri iryo dini, kandi ni naryo dini ry'ibyiza n'umunezero ku bantu bose, ntirirobanura ibara cyangwa ubwoko, kandi abantu bose mu buyisilamu barareshya. Muri Isilamu nta mwihariko umuntu arusha undi uretse ukora ibikorwa byiza kurusha."
       }
      ]
@@ -2238,7 +2008,6 @@
      "title": "Buri muntu agomba kwemera Allah, Isilamu na Muhammadi (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Ni itegeko kuri buri wese ufite ubwenge, ko yemera Allah nka Nyagasani we, na Isilamu nk'idini rye, na Muhamadi nk'Intumwa ye. Ibi rero umuntu nta mahitamo abifitemo, kubera ko Allah ku munsi w'imperuka azamubaza uburyo yubahirije ibyo Intumwa zamuburiye, naba yarabaye umwemera azagera ku ntsinzi ihambaye, naba yarabaye umuhakanyi azaba mu gihombo gihambaye."
       }
      ]
@@ -2247,7 +2016,6 @@
      "title": "Uko umuntu yinjira mu Isilamu: ibihamya bibiri",
      "blocks": [
       {
-       "type": "text",
        "text": "Ushaka kuba umuyisilamu avuga aya magambo: (ASH'HADU AN LA ILAHA ILA LLAHU WA ASH'HADU ANA MUHAMADAN RASULULLAH: Ndahamya ko nta yindi mana ikwiye kugaragirwa by'ukuri uretse Allah, ndetse nkanahamya ko Muhamad ari Intumwa ya Allah), akabivuga asobanukiwe ibisobanuro byabyo anabyemera, aba abaye umuyisilamu. Hanyuma agakurikizaho kwiga amategeko y'ubuyisilamu asigaye buhoro buhoro, kugira ngo akore ibyo Allah yamutegetse."
       }
      ]
@@ -2261,7 +2029,6 @@
      "title": "Çfarë do të thotë Islami: nënshtrimi vetëm ndaj Allahut",
      "blocks": [
       {
-       "type": "text",
        "text": "Islami nënkupton dorëzimin ndaj Allahut, Krijuesit dhe Sistemuesit të universit, si dhe nënshtrimin ndaj Tij me dashuri e madhërim. Baza e Islamit është besimi në Allahun, se Ai është Krijuesi dhe çdo gjë tjetër përveç Tij është e krijuar dhe se Ai është i denjë për adhurim, i Cili është i Vetëm dhe pa ortak, askush nuk është i denjë për adhurim përveç Tij. Atij i përkasin emrat më të bukur e cilësitë më të larta dhe atij i përket përsosuria absolute, pa kurrfarë mangësie. Ai as lind, as është i lindur dhe askush nuk është i barabartë e i krahasueshëm me Të. Ai as futet e as mishërohet në ndonjë prej krijesave të Tij."
       }
      ]
@@ -2270,7 +2037,6 @@
      "title": "Islami është feja e Allahut, e sjellë nga të gjithë profetët",
      "blocks": [
       {
-       "type": "text",
        "text": "Islami është feja e Allahut të Lartësuar. Ai nuk pranon asnjë fe tjetër nga njerëzit. Ajo është feja me të cilën kanë ardhur të gjithë të dërguarit."
       }
      ]
@@ -2279,7 +2045,6 @@
      "title": "Besimi te të dërguarit, librat e tyre dhe Kurani",
      "blocks": [
       {
-       "type": "text",
        "text": "Prej bazave të Islamit është besimi në të gjithë të dërguarit dhe se Allahu çoi të dërguar për t'ua përcjellë urdhrat e Tij robërve të Vet dhe u zbriti atyre libra. I Dërguari i fundit ishte Muhamedi ﷺ, të cilin Allahu e dërgoi me ligjin hyjnor, që i shfuqizoi ligjet e të dërguarve para tij. Allahu e fuqizoi me mrekulli madhështore, më e madhja e të cilave është Kurani i madhërishëm, fjala e Zotit të botëve, Libri më madhështor që e njohu njerëzimi. Ai është i paimitueshëm në përmbajtje, shprehje e renditje. Tek ai është udhëzimi drejt së vërtetës, e cila të çon drejt lumturisë në këtë botë dhe në botën tjetër. Ai është i ruajtur deri më sot, në gjuhën arabe, në të cilën është shpallur. Asnjë fjalë nuk i është ndryshuar e as shtrembëruar."
       }
      ]
@@ -2288,7 +2053,6 @@
      "title": "Besimi te engjëjt, Dita e Gjykimit dhe fati",
      "blocks": [
       {
-       "type": "text",
        "text": "Ndër bazat e Islamit është besimi në melekët dhe besimi në Ditën e Fundit, se Allahu do t'i ringjallë njerëzit nga varret e tyre në Ditën e Kametit për t'i llogaritur për veprat e tyre. Ai që është besimtar, do të ketë lumturi të përjetshme në Xhenet, ndërsa ai që nuk beson dhe bën vepra të këqija, do të ketë dënim të madh në Zjarr. Prej bazave të Islamit është që të besosh në atë që e ka caktuar Allahu, qoftë mirë, qoftë keq."
       }
      ]
@@ -2297,7 +2061,6 @@
      "title": "Isai (paqja qoftë mbi të) është rob dhe i dërguar i Allahut",
      "blocks": [
       {
-       "type": "text",
        "text": "Muslimanët besojnë se Isai (Jezusi) është rob i Allahut dhe i dërguar i Tij, e jo biri i Zotit, sepse Allahu është madhështor dhe nuk i takon të ketë bashkëshorte e as fëmijë. Allahu na tregoi në Kuran se Isai ishte profet, të cilit Allahu i dha shumë mrekulli dhe se Ai e dërgoi te populli e tij që t'i ftojë për ta adhuruar Allahun, të Vetëm e pa ortak. Gjithashtu na tregoi se Isai nuk u kërkoi njerëzve ta adhuronin, por ai vetë e adhuronte Krijuesin e tij."
       }
      ]
@@ -2306,7 +2069,6 @@
      "title": "Islami është feja e natyrës së pastër dhe e barazisë",
      "blocks": [
       {
-       "type": "text",
        "text": "Islami është fe që përputhet me natyrën njerëzore dhe mendjen e shëndoshë. Ai është i përligjuar nga Krijuesi madhështor, për krijesat e Tij. Ai është fe e mirësisë dhe e lumturisë për të gjithë njerëzit. Ai nuk dallon një racë ndaj një tjetre, një ngjyrë ndaj një tjetre, përkundrazi njerëzit në të konsiderohen të barabartë. Askush në Islam nuk dallohet nga të tjerët, përveçse me vepra të mira."
       }
      ]
@@ -2315,7 +2077,6 @@
      "title": "Secili duhet të besojë në Allahun, Islamin dhe Muhamedin (a.s.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Çdo njeri i mençur duhet të besojë në Allahun si Zot, Islamin si fe e Muhamedin si të Dërguar, dhe kjo është një çështje për të cilën njeriu nuk ka zgjidhje, sepse Allahu do ta marrë në llogari në Ditën e Kiametit se si u është përgjigjur të dërguarve: nëse ai është besimtar, atëherë do të arrijë fitore e sukses madhështor, e, nëse është jobesimtar, atëherë do të ketë humbje të qartë."
       }
      ]
@@ -2324,7 +2085,6 @@
      "title": "Si hyn njeriu në Islam: dy dëshmitë",
      "blocks": [
       {
-       "type": "text",
        "text": "Ai që dëshiron të hyjë në Islam, duhet të thotë: \"Dëshmoj se nuk ka zot që meriton të adhurohet përveç Allahut dhe dëshmoj se Muhamedi është i Dërguari i Tij\", duke e ditur kuptimin e saj, duke besuar në të dhe kështu bëhet musliman. Pastaj ai e mëson pak nga pak pjesën tjetër të obligimeve të Islamit, që t'i jetësojë urdhrat e Allahut."
       }
      ]
@@ -2338,7 +2098,6 @@
      "title": "Vad islam innebär: underkastelse under Allah allena",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam innebär att man, med kärlek och respekt, underkastar sig Allah som har skapat och styr universum. Islams grund är tron på Allah, att han är den ende skaparen och allt annat är skapat, att han är den ende värdig att dyrkas. Han har de vackraste namnen och de högsta egenskaperna, och han är fullkomlig utan brister. Han har inte fött och har inte blivit född, och han har ingen like. Han kan inte inkarneras eller ta form i någon av sin skapelse."
       }
      ]
@@ -2347,7 +2106,6 @@
      "title": "Islam är Allahs religion, förmedlad av alla profeter",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam är den enda religionen som Allah accepterar från människorna. Det är den religion som alla profeter har kommit med."
       }
      ]
@@ -2356,7 +2114,6 @@
      "title": "Tron på sändebuden, deras böcker och Koranen",
      "blocks": [
       {
-       "type": "text",
        "text": "En av islams grunder är tron på alla profeter och att Allah sände dem för att förmedla sina befallningar till sina tjänare och att han uppenbarade böcker till dem. Den siste av profeterna är Muhammed ﷺ. Allah sände honom med den fullständiga gudomliga lagen, som ersätter alla tidigare profeters lagar. Han stödde Muhammed ﷺ med stora mirakel, det största av dem är Koranen, som är världarnas Herres ord. Koranen är den mest magnifika boken som mänskligheten har känt till, mirakulös i sitt innehåll, språk och struktur. Den innehåller vägledning till sanningen, vilket leder till lycka i detta liv och det kommande. Koranen har bevarats på arabiska, språket den uppenbarades på, och inte en bokstav har ändrats eller förvanskats."
       }
      ]
@@ -2365,7 +2122,6 @@
      "title": "Tron på änglarna, den yttersta dagen och Guds beslut",
      "blocks": [
       {
-       "type": "text",
        "text": "En annan av islams grunder är tron på änglarna, och på den yttersta dagen då Allah kommer att uppväcka människorna från sina gravar för att döma dem för deras handlingar. Den som var troende och utförde goda handlingar kommer att få en evig fröjd i paradiset, och den som förnekade tron och gjorde dåliga handlingar kommer att få ett fruktansvärt straff i elden. Ytterligare en grund är tron på det Allah har förutbestämt, det goda såväl som det onda."
       }
      ]
@@ -2374,7 +2130,6 @@
      "title": "Jesus (frid vare med honom) är Allahs tjänare och sändebud",
      "blocks": [
       {
-       "type": "text",
        "text": "Muslimer tror att Jesus är Allahs tjänare och profet, men inte att han är Allahs son. Allah är väldig, och det är inte möjligt att han har en hustru eller barn. I Koranen berättar Allah att Jesus var en profet, som han gav många mirakel till, och att han sände honom för att kalla sitt folk till att dyrka Allah ensam. Jesus bad inte människor att dyrka honom, utan han dyrkade sin Skapare."
       }
      ]
@@ -2383,7 +2138,6 @@
      "title": "Islam är religionen för den naturliga läggningen och jämlikhet",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam är en religion som är förenlig med den mänskliga naturen och det sunda förnuftet. Den accepteras av förnuftiga själar. Den store Skaparen har föreskrivit den för sin skapelse. Islam är en religion av godhet och lycka för alla människor. Den gör ingen skillnad på etnicitet eller hudfärg. Alla människor är lika i islam, och ingen har företräde framför någon annan utom genom sina goda handlingar."
       }
      ]
@@ -2392,7 +2146,6 @@
      "title": "Alla måste tro på Allah, islam och Muhammad (f.v.m.h.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Varje förnuftig människa bör tro på Allah som Herre, på islam som religion och på Muhammed ﷺ som profet. Detta är en fråga där människan inte har något val, eftersom Allah kommer att fråga henne på den yttersta dagen hur hon besvarade profeterna. Om hon är troende kommer hon att få stor framgång och lycka, och om hon är otrogen kommer hon att drabbas av en tydlig förlust."
       }
      ]
@@ -2401,7 +2154,6 @@
      "title": "Hur man går in i islam: de två vittnesbörden",
      "blocks": [
       {
-       "type": "text",
        "text": "Den som vill konvertera till islam ska säga: \"Ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan rasulullah\" (Jag vittnar om att det inte finns någon sann gud utom Allah, och att Muhammed är Allahs profet). Han ska göra detta med vetskap om innebörden och tro på det. Då blir han muslim och ska sedan lära sig resten av islams lagar, steg för steg för att kunna utföra det som Allah har ålagt honom."
       }
      ]
@@ -2415,7 +2167,6 @@
      "title": "Maana ya Uislamu: kunyenyekea kwa Mwenyezi Mungu peke yake",
      "blocks": [
       {
-       "type": "text",
        "text": "Uislamu ni kujisalimisha kwa Mwenyezi Mungu Muumba wa dunia na Mwenye kuiendesha dunia, na kujifungamanisha kwake kwa mapenzi na kumtukuza, na msingi wa Uislamu ni kumuamini Mwenyezi Mungu, na kuwa Yeye Mwenyezi Mungu ni Muumbaji, na kila kisichokuwa Mwenyezi Mungu kimeumbwa, na kuwa Mwenyezi Mungu ndiye anastahiki kuabudiwa peke yake asiye na mshirika, hakuna wa kuabudiwa kwa haki isipokuwa Yeye, majina mazuri yote ni yake na sifa za juu zote ni zake, na ni Mwenye ukamilifu wa moja kwa moja bila ya upungufu, hakuzaa wala hakuzaliwa wala hakuna wa kulinganishwa naye wala kufananishwa naye, wala haingii katika kiwiliwili, na wala hajifanyi mwili wa yeyote katika viumbe wake."
       }
      ]
@@ -2424,7 +2175,6 @@
      "title": "Uislamu ni dini ya Mwenyezi Mungu iliyoletwa na manabii wote",
      "blocks": [
       {
-       "type": "text",
        "text": "Na Uislamu ni dini ya Mwenyezi Mungu Mtukufu ambaye hakubali kwa watu dini isiyokuwa Uislamu, nayo ni dini ambayo walikuja nayo Mitume wote rehema na amani ziwe juu yao."
       }
      ]
@@ -2433,7 +2183,6 @@
      "title": "Kuamini wajumbe, vitabu vyao na Qur-ani",
      "blocks": [
       {
-       "type": "text",
        "text": "Na miongoni mwa misingi ya Uislamu ni kuamini Mitume wote, nakuwa Mwenyezi Mungu aliwatuma Mitume ili wafikishe maamrisho yake kwenda kwa waja wake na akawateremshia vitabu, na akawa wa mwisho wao ni Muhammad rehema na amani ziwe juu yake, Mwenyezi Mungu alimtuma kwa sheria itokayo kwake sheria ya mwisho yenye kufuta sheria za Mitume wa kabla yake, Mwenyezi Mungu alimpa nguvu kwa alama kubwa, na miongoni mwa alama hizo ni Qur'ani tukufu, maneno ya Mola Mlezi wa viumbe, kitabu kitukufu walichokitambua viumbe, ni miujiza katika muundo wake na matamshi yake na mpangilio wake, ndani yake kuna uongofu wenye ukweli wenye kufikisha katika utukufu duniani na siku ya mwisho, na imehifadhiwa mpaka leo hii kwa lugha ya kiarabu ambayo Qur'ani imeshuka kwa lugha hiyo, haijabadilika wala kubadilishwa ndani yake hata herufi moja."
       }
      ]
@@ -2442,7 +2191,6 @@
      "title": "Kuamini malaika, Siku ya Mwisho na kadiri",
      "blocks": [
       {
-       "type": "text",
        "text": "Na miongoni mwa misingi ya Uislamu ni kuamini Malaika, na kuamini siku ya mwisho na siku hiyo Mwenyezi Mungu atawafufua watu kutoka kwenye makaburi yao siku ya Kiyama ili awahesabu kwa matendo yao, basi atakayefanya mema hali yakuwa ni muumini atakuwa kwenye neema za kudumu ndani ya pepo, na atakaye pinga na akafanya makosa atapata adhabu kubwa ndani ya moto, na miongoni mwa misingi ya Uislamu ni kuamini yote aliyoyakadiria Mwenyezi Mungu katika heri au shari."
       }
      ]
@@ -2451,7 +2199,6 @@
      "title": "Isa (amani iwe juu yake) ni mja na mjumbe wa Mwenyezi Mungu",
      "blocks": [
       {
-       "type": "text",
        "text": "Na waislamu wanaamini ya kwamba Issa (Yesu) ni mja wa Mwenyezi Mungu na Mtume wake na yeye si mwana wa Mwenyezi Mungu; kwakuwa Mwenyezi Mungu ni Mtukufu haiwezekani awe na mke au mwana, isipokuwa Mwenyezi Mungu ameeleza ndani ya Qur'ani kuwa Issa alikuwa Nabii aliyepewa miujiza mingi na Mwenyezi Mungu nakuwa Mwenyezi Mungu alimtuma kwa ajili ya kuwaita watu wake kumuabudu Mwenyezi Mungu peke yake asiye na mshirika, na Mwenyezi Mungu alitueleza kuwa Issa (Yesu) hakuhitaji kutoka kwa watu wamuabudu yeye, bali yeye mwenyewe alikuwa akimuabudu Muumba wake."
       }
      ]
@@ -2460,7 +2207,6 @@
      "title": "Uislamu ni dini ya asili na usawa",
      "blocks": [
       {
-       "type": "text",
        "text": "Na Uislamu ni dini inayoendana na akili iliyosalimika, na inakubaliwa na nafsi zilizo sawa sawa, Mwenyezi Mungu ameweka sheria ndani ya Uislamu kwa waja wake, nayo ni dini ya heri na utukufu kwa watu wote, Uislamu hauchagui kizazi hiki kuwa ni bora zaidi kuliko kizazi hiki, au rangi hii ni bora kuliko rangi hii, na watu wote ndani ya dini ni sawa sawa, hakuna yeyote anayeonekana bora ndani ya Uislamu juu ya mwingine isipokuwa kwa kiwango cha matendo yake mazuri."
       }
      ]
@@ -2469,7 +2215,6 @@
      "title": "Kila mtu lazima aamini Mwenyezi Mungu, Uislamu na Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Ni lazima kwa kila mtu mwenye akili timamu aamini kuwa Mwenyezi Mungu ndiye Mola Mlezi, na Uislamu ndiyo dini, na Muhammad kuwa ni Mtume, na jambo hili halina hiyari kwa mtu; kwakuwa Allah atamuuliza siku ya Kiyama nini aliwajibu Mitume; kama alikuwa ni mwenye imani basi atafaulu kufaulu kwa kiwango cha juu zaidi, na kama alikuwa ni mpingaji atakuwa mwenye kupata hasara kubwa na ya wazi."
       }
      ]
@@ -2478,7 +2223,6 @@
      "title": "Jinsi mtu anavyoingia Uislamu: shahada mbili",
      "blocks": [
       {
-       "type": "text",
        "text": "Na mwenye kuhitaji kuingia katika Uislamu basi ni wajibu kwake aseme; Ash-hadu an laa Ilaaha illa llaah, wa ash-hadu anna Muhammadan Rasuulullaah (Ninakubali ya kuwa hapana mola apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu na ninakubali kuwa Muhammad ni Mtume wa Mwenyezi Mungu), aseme hivyo kwa kujua maana yake na kuiamini pia, na kwa kutamka hivyo atakuwa muislamu; kisha atajifunza sheria zingine za Uislamu kidogo kidogo ili aweze kuyatekeleza yale aliyowajibishiwa na Mwenyezi Mungu juu yake."
       }
      ]
@@ -2492,7 +2236,6 @@
      "title": "Ислом чӣ маъно дорад: таслим шудан ба Аллоҳи ягона",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислом яъне таслим шудан дар баробари Худованди Офаридагор ва тадбиркунандаи коинот ва таслим дар баробари Ӯ Таъоло аз рӯйи муҳаббат ва бузургдоштӣ аст. Асоси дини Ислом имон овардан ба Аллоҳ Таъоло аст ва инки Ӯ Офаридгор аст ва тамоми ҳастӣ ҷуз Ӯ офаридаи Ӯ Таъоло ҳастанд. Ӯ Таъоло ягона ва танҳо шоистаи парастиш аст, ҷуз Ӯ маъбуди барҳақ нест, зеботарин ва волотарин ном ва сифатҳо азони Ӯст, соҳиби камоли мутлақ ва бидуни нуқс аст, на аз Ӯ фарзанд зоида мешавад ва на зода шудааст ва на ҳамто дорад, дар ҳеҷ як аз офариниши худ маҳлул ва таҷассум намеёбад."
       }
      ]
@@ -2501,7 +2244,6 @@
      "title": "Ислом дини Аллоҳ аст, ки ҳамаи паёмбарон овардаанд",
      "blocks": [
       {
-       "type": "text",
        "text": "Ислом ҳамон дине аст, ки Аллоҳи Мутаъол ҷуз он дини дигар намепазирад ва ин ҳамон дине аст, ки ҳамаи паёмбарон (Алайҳимус-салом) овардаанд."
       }
      ]
@@ -2510,7 +2252,6 @@
      "title": "Имон ба паёмбарон, китобҳои онҳо ва Қуръон",
      "blocks": [
       {
-       "type": "text",
        "text": "Яке дигар аз усули Ислом имон овардан ба тамоми паёмбарон аст, ва инки Худованд паёмбароне фиристод ва ба онҳо китоб нозил фармуд то дастуроташро ба бандагонаш бирасонанд, ки охирини онҳо Муҳаммад (Салому дуруди Аллоҳ бар ӯ бод) аст. Худованд ӯро бо охирин шариати илоҳӣ, ки насхкунандаи шариатҳои паёмбарони пешин аст, фиристод ва ӯро бо мӯъҷизаҳои бузург, ки бузургтарини онҳо Қуръони Карим аст, таъйид фармуд. Қуръони Карим бузургтарин китобе аст, ки башарият шинохтааст, дар мазмун ва лафзу назми он муъҷиза аст, шомили ҳидоят ва роҳнамоӣ ба сӯи ҳақ аст, ки саодати дунё ва охиратро дар пай дорад. Қуръони Карим то имрӯз ба ҳамон забоне, ки нозил шудааст мавҷуд ва маҳфуз аст, ҳеҷ ҳарфе аз он дучори тағйир ва табдил намешавад."
       }
      ]
@@ -2519,7 +2260,6 @@
      "title": "Имон ба фариштагон, рӯзи қиёмат ва тақдир",
      "blocks": [
       {
-       "type": "text",
        "text": "Яке дигар аз усули Ислом имон ба фариштагон ва имон ба рӯзи қиёмат аст, ки Худованд дар он рӯз мардумонро аз қабрҳо бармеангезад, то барои амалҳое, ки дар дунё анҷом додаанд муҳосаба кунад. Пас ҳар кӣ муъмин аст ва амалҳои нек анҷом дода аст дар неъмат ва биҳишти ҷовидон хоҳад буд, ва ҳар кӣ куфр варзидааст ва амалҳои бад анҷом додааст, барои ӯ азоби сахт ва дар ҷаҳаннам хоҳад буд. Яке дигар аз усули Ислом имон доштан ба тақдири илоҳӣ, нек ва бади он аст."
       }
      ]
@@ -2528,7 +2268,6 @@
      "title": "Исо (алейҳис-салом) банда ва расули Аллоҳ аст",
      "blocks": [
       {
-       "type": "text",
        "text": "Мусалмон бар ин бовар аст, ки Исо банда ва фиристодаи Аллоҳ аст, на фарзанди Ӯ, зеро сазовори Ӯ Таъоло нест, ки барои Ӯ зан ва фарзанд бошад. Худованд дар Қуръони карим хабар додааст Исо як паёмбар буд, ки Худованд ба ӯ муъҷизаҳои зиёд додааст ва ӯро барои даъвати қавмаш фиристода буд то танҳо Аллоҳро бипарастанд ва касеро ба Ӯ шарик қарор надиҳанд. Ҳамин гуна Қуръони Карим мефармояд, ки Исо аз мардум даъват накарда буд то ӯро ибодат кунанд, балки ӯ худ Офаридгорро ибодат мекард."
       }
      ]
@@ -2537,7 +2276,6 @@
      "title": "Ислом дини фитрат ва баробарӣ аст",
      "blocks": [
       {
-       "type": "text",
        "text": "Дини Ислом як манҳаҷ ва равиши фарогир ва мутобиқ бо фитрат ва ақли солим аст, ки Офаридгори бузург барои хилқати худ машрӯъ гардонид, дине, ки дар он хайр ва саъодат барои башарият дар дунё ва охират аст, дине, ки қавм ва рангро намешиносад, мардум дар он ҳама баробар ҳастанд ва касе бар дигаре бартарӣ надорад, магар ба андозаи амалҳои неки худ."
       }
      ]
@@ -2546,7 +2284,6 @@
      "title": "Ҳар кас бояд ба Аллоҳ, Ислом ва Муҳаммад (с.а.в.) имон орад",
      "blocks": [
       {
-       "type": "text",
        "text": "Ҳар инсони оқил бояд ба Аллоҳ ҳамчун Парвардигор, ба Ислом ҳамчун дин ва бар Муҳаммад (Салому дуруди Аллоҳ бар ӯ бод) ҳамчун паёмбар имон дошта бошад, ва инсон дар ин маврид чора ва ихтиёр надорад, зеро дар рӯзи қиёмат дар бораи посухаш ба паёмбарон мавриди пурсиш қарор хоҳад гирифт, агар муъмин аст пирӯзӣ ва растагории бузург ва агар кофир буд зиёни ошкор насиби ӯ хоҳад шуд."
       }
      ]
@@ -2555,7 +2292,6 @@
      "title": "Одам чӣ гуна ба Ислом дохил мешавад: ду шаҳодат",
      "blocks": [
       {
-       "type": "text",
        "text": "Ҳар кӣ бихоҳад Ислом бипазирад, бояд бигӯяд \"Ашҳаду ан ло илоҳа иллаллоҳ ва ашҳаду анна Муҳамадан расулуллоҳ\" (Гувоҳӣ медиҳам, ки ҳеҷ маъбуди барҳақ ҷуз Аллоҳ нест, ва гувоҳӣ медиҳам, ки Муҳаммад паёмбари Аллоҳ аст.) Маънои калимаи шаҳодатро бидонад ва ба он имон биёрад мусалмон мешавад, сипас боқӣ қонунҳои шариатро меомӯзад, то битавонад ончи Аллоҳ бар ӯ воҷиб гардонидааст анҷом диҳад."
       }
      ]
@@ -2569,7 +2305,6 @@
      "title": "อิสลามหมายถึงอะไร: การยอมจำนนต่ออัลลอฮ์เพียงผู้เดียว",
      "blocks": [
       {
-       "type": "text",
        "text": "อิสลาม คือ การยอมจำนนต่อพระเจ้าเอกองค์อัลลอฮ์ ผู้สร้างและผู้ปกครองจักรวาล การจำนนต่อพระองค์ด้วยความรักและการให้ความยิ่งใหญ่แด่พระองค์ แก่นแท้ของศาสนาอิสลามคือ ความเชื่อศรัทธาในพระเจ้าเอกองค์อัลลอฮ์ พระองค์ทรงเป็นผู้สร้างที่แท้จริง และทุกสิ่งนอกเหนือจากพระองค์แล้วคือสิ่งที่ถูกสร้างขึ้นโดยพระองค์ทั้งสิ้น และพระองค์ผู้เดียวเท่านั้นที่คู่ควรแก่การเคารพสักการะโดยไม่มีคู่เคียงอันเป็นภาคีใดๆ ไม่มีพระเจ้าที่แท้จริงอื่นใดนอกจากพระองค์ พระองค์ทรงมีบรรดาพระนามที่งดงามที่สุด และมีบรรดาคุณลักษณะอันสูงส่งที่สุด พระองค์ทรงมีความสมบูรณ์แบบไร้ที่ตำหนิใดๆ พระองค์ไม่ทรงให้กำเนิดผู้ใดและไม่มีผู้ใดให้กำเนิดพระองค์ พระองค์ทรงไม่มีผู้ใดเท่าเทียม และไม่มีผู้ใดเสมอเหมือน และพระองค์ไม่ได้สิงสู่และสถิตอยูในสิ่งถูกสร้างใดๆทั้งสิ้น"
       }
      ]
@@ -2578,7 +2313,6 @@
      "title": "อิสลามคือศาสนาของอัลลอฮ์ที่บรรดานบีนำมา",
      "blocks": [
       {
-       "type": "text",
        "text": "อิสลาม เป็นศาสนาของพระเจ้าเอกองค์อัลลอฮ์ ผู้ทรงเกรียงไกร ซึ่งพระองค์จะไม่ยอมรับศาสนาอื่นที่มนุษย์นับถือ และอิสลามเป็นศาสนาที่บรรดาศาสนทูต (ขอความสันติสุขจงมีแด่พวกเขา) ทั้งหลายได้นำมาเผยแผ่ให้กับมวลมนุษย์ทั้งหลาย"
       }
      ]
@@ -2587,7 +2321,6 @@
      "title": "ศรัทธาต่อบรรดาศาสนทูต คัมภีร์ของพวกเขา และอัลกุรอาน",
      "blocks": [
       {
-       "type": "text",
        "text": "และส่วนหนึ่งจากหลักการของศาสนาอิสลามคือ การศรัทธาต่อบรรดาเหล่าศาสนทูตทั้งหมด โดยพระเจ้าเอกองค์อัลลอฮ์ได้ทรงส่งพวกเขาเพื่อเผยแผ่คำสอนของพระองค์ไปยังบ่าวของพระองค์ และได้ทรงประทานบรรดาคัมภีร์ให้แก่พวกเขา และศาสนทูตคนสุดท้ายคือ มุฮัมมัด (ขอความสันติสุขจงมีแด่เขา) พระองค์ทรงส่งบทบัญญัติอันสุดท้ายมาให้เขา ซึ่งเป็นการยกเลิกบทบัญญัติที่มีอยู่ก่อนหน้าเขา พระองค์ทรงสนับสนุนเขาด้วยความอัศจรรย์(มั๊วะยิซาต)อันยิ่งใหญ่ และที่ยิ่งใหญ่ที่สุด คือพระมหาคัมภีร์อัลกุรอาน ซึ่งเป็นพระวจนะของพระผู้อภิบาลแห่งสากลโลก คัมภีร์ที่ยิ่งใหญ่ที่สุดที่มนุษย์ได้รู้จัก เป็นปาฏิหาริย์ทั้งเนื้อหา การออกเสียง และการจัดเรียงประโยค ประกอบด้วยทางนำสู่สัจธรรมอันนำไปสู่ความสุขทั้งในโลกนี้และโลกหน้า มันถูกรักษาไว้จนถึงทุกวันนี้ด้วยภาษาอาหรับซึ่งเป็นภาษาที่ถูกประทานลงมา ไม่ได้ถูกเปลี่ยนแปลงและบิดเบือนแต่อย่างใดแม้เพียงอักษรเดียว"
       }
      ]
@@ -2596,7 +2329,6 @@
      "title": "ศรัทธาต่อมลาอิกะฮ์ วันกิยามะฮ์ และกฎกำหนดสภาวะ",
      "blocks": [
       {
-       "type": "text",
        "text": "และส่วนหนึ่งจากหลักการของศาสนาอิสลามคือ การศรัทธาต่อบรรดามลาอิกะฮ์และศรัทธาต่อวันโลกหน้า โดยอัลลอฮ์จะทรงทำให้ผู้คนออกจากหลุมศพของพวกเขาในวันฟื้นคืนชีพ เพื่อทำการสอบสวนต่อการกระทำของพวกเขา ฉะนั้นผู้ใดก็ตามที่ทำความดีโดยเขาเป็นผู้ศรัทธา เขาจะมีความสุขชั่วนิรันดร์ในสวรรค์ และผู้ใดปฏิเสธศรัทธาและกระทำความชั่ว เขาจะได้รับการลงโทษอย่างสาหัสในนรก และหลักการของศาสนาอิสลามอีกประการหนึ่งคือ การศรัทธาต่อสิ่งที่อัลลอฮ์ได้กำหนดไว้สำหรับเขาทั้งดีและไม่ดี"
       }
      ]
@@ -2605,7 +2337,6 @@
      "title": "อีซา (ขอความสันติจงมีแด่ท่าน) เป็นบ่าวและศาสนทูตของอัลลอฮ์",
      "blocks": [
       {
-       "type": "text",
        "text": "ชาวมุสลิมเชื่อว่าพระเยซูทรงเป็นบ่าวของพระเจ้าเอกองค์อัลลอฮ์และเป็นศาสนทูตของพระองค์ และเขาไม่ใช่พระบุตรของพระเจ้า เนื่องจากพระเจ้าผู้ทรงยิ่งใหญ่ พระองค์จึงไม่บังควรต่อการมีภรรยาหรือลูกชาย แต่พระเจ้าได้ทรงชี้แจงแก่เราในอัลกุรอานว่า พระเยซูทรงเป็นศาสนฑูต โดยที่พระองค์ได้ทรงประทานปาฏิหาริย์มากมายแก่เขา และแท้จริงแล้วพระองค์ได้ส่งเขาเพื่อเรียกร้องหมู่ชนของเขาสู่การเคารพภักดีต่อเอกองค์อัลลอฮ์เพียงพระองค์เดียวโดยไม่มีภาคีใด พระเยซูไม่ได้ขอให้ผู้คนเคารพบูชาเขา แต่ในทางกลับกัน เขาเองก็มีการเคารพบูชาต่อพระผู้ทรงสร้างเขา"
       }
      ]
@@ -2614,7 +2345,6 @@
      "title": "อิสลามคือศาสนาแห่งธรรมชาติและการเสมอภาค",
      "blocks": [
       {
-       "type": "text",
        "text": "ศาสนาอิสลามเป็นศาสนาที่สอดคล้องกันกับสัญชาตญาณและสติปัญญาที่บริสุทธิ์ เป็นที่ยอมรับของผู้มีจิตวิญญาณปกติทั่วไป เป็นศาสนาที่บัญญัติโดยพระเจ้าผู้ทรงสร้างและผู้ทรงยิ่งใหญ่แก่ผู้ที่พระองค์ได้ทรงสร้างมา เป็นศาสนาแห่งความดีและนำมาซึ่งความสุขสำหรับทุกคน โดยมิใด้แยกแยะระหว่างเชื้อชาติและสีผิว ทุกคนมีความเท่าเทียมกัน ไม่มีผู้ใดโดดเด่นเหนือกว่าผู้ใด เว้นแต่ด้วยการงานที่ดีกว่า"
       }
      ]
@@ -2623,7 +2353,6 @@
      "title": "ทุกคนต้องศรัทธาต่ออัลลอฮ์ อิสลาม และมุฮัมมัด (ศ็อลฯ)",
      "blocks": [
       {
-       "type": "text",
        "text": "ผู้มีสติปัญญาที่ดีทุกคนจำเป็นต้องเชื่อในพระเจ้าเอกองค์อัลลอฮ์ในฐานะพระผู้เป็นเจ้าที่แท้จริง และอิสลามก็คือศาสนาที่แท้จริง และมุฮัมมัดเป็นผู้ส่งสาสน์ของพระองค์ที่แท้จริง นี่คือทางเลือกสำหรับทุกคน ทั้งนี้ เพราะอัลลอฮ์จะทรงสอบถามเขาในวันกิยามะฮ์เกี่ยวกับจุดยืนต่อสิ่งที่บรรดาศาสนทูตของพระองค์ได้เรียกร้องถึง ดังนั้น หากเขาเป็นผู้ศรัทธาเขาจะประสบกับชัยชนะ และประสบความสำเร็จอย่างใหญ่หลวง และหากเขาเป็นผู้ปฎิเสธศรัทธาเขาจะขาดทุนอย่างเห็นได้ชัด"
       }
      ]
@@ -2632,7 +2361,6 @@
      "title": "บุคคลเข้าสู่อิสลามอย่างไร: สองปฏิญญา",
      "blocks": [
       {
-       "type": "text",
        "text": "ผู้ใดที่ประสงค์เข้ารับอิสลาม ก็จงกล่าวว่า: (อัชฮะดู อัลลา อิลาฮะ อิลลัลลอฮุ วะอัชฮะดู อันนะ มุฮัมมะดัรเราะซูลุลลอฮ์) ความว่า \"ฉันขอปฏิญานตนว่าไม่มีพระเจ้าอื่นใดที่ควรแก่การเคารพภักดีอย่างแท้จริงนอกจากอัลลอฮ์ และฉันขอปฏิญานว่ามุฮัมมัดเป็นศาสนทูตของอัลลอฮ์\" โดยรู้ความหมายของมันและศรัทธาต่อมัน และด้วยการกล่าวคำปฏิญาณนี้เขากลายเป็นมุสลิมแล้ว จากนั้นเขาก็ศึกษาบทบัญญัติต่างๆ ของศาสนาอิสลามทีละเล็กทีละน้อย เพื่อเขาจะได้ปฏิบัติในสิ่งที่อัลลอฮ์ทรงบัญชาไว้ให้เขาได้กระทำ"
       }
      ]
@@ -2646,7 +2374,6 @@
      "title": "Ano ang kahulugan ng Islām: pagsuko kay Allāh lamang",
      "blocks": [
       {
-       "type": "text",
        "text": "Ang Islām ay ang pagsuko kay Allāh, ang Tagalikha ng Sansinukob at ang Tagapangasiwa nito, at ang pagpapaakay sa Kanya dala ng pag-ibig at pagdakila. Ang pundasyon ng Islām ay ang pananampalataya kay Allāh, na Siya ay ang Tagalikha samantalang ang iba pa sa Kanya ay nilikha, at na Siya ay ang karapat-dapat sa pagsamba – tanging Siya: walang katambal sa Kanya – na walang sinasamba ayon sa karapatan kundi Siya. Sa Kanya ang mga pangalang pinakamagaganda at ang mga katangiang pinakamatataas. Sa Kanya ang kalubusang walang-takda na walang kakulangan. Hindi Siya nagkaanak at hindi Siya ipinanganak. Hindi nagkaroon sa Kanya ng isang kapantay na isa man at walang katulad. Hindi Siya sumasanib at hindi Siya nagsasakatawan sa anuman mula sa nilikha Niya."
       }
      ]
@@ -2655,7 +2382,6 @@
      "title": "Ang Islām ay relihiyon ni Allāh, dala ng lahat ng propeta",
      "blocks": [
       {
-       "type": "text",
        "text": "Ang Islām ay ang Relihiyon ni Allāh (napakataas Siya), na hindi tumatanggap mula sa mga tao ng isang relihiyong iba pa rito. Ito ang Relihiyon na inihatid ng lahat ng mga propeta (sumakanila ang pangangalaga)."
       }
      ]
@@ -2664,7 +2390,6 @@
      "title": "Ang pananampalataya sa mga sugo, kanilang mga aklat at ang Qur'ān",
      "blocks": [
       {
-       "type": "text",
        "text": "Kabilang sa mga saligan ng Islām ay ang pananampalataya sa lahat ng mga sugo at na si Allāh ay nagsugo ng mga sugo upang magpaabot ng utos Nya sa mga lingkod Niya at nagpababa sa kanilang ng mga kasulatan. Ang kahuli-hulihan sa kanila ay si Muḥammad (sumakanya ang basbas at ang pangangalaga). Nagsugo sa kanya si Allāh kalakip ng Batas na makadiyos na pangwakas, na tagapagpawalang-bisa sa mga batas ng mga sugo bago niya. Umalalay sa kanya si Allāh sa pamamagitan ng mga dakilang tanda. Ang pinakadakila sa mga ito ay ang Marangal na Qur'ān, na Salita ng Panginoon ng mga Nilalang, na pinakadakilang aklat na nakilala ng Sangkatauhan, na mapaghimala sa nilalaman nito, pananalita nito, at pagkakaayos nito. Narito ang kapatnubayan sa katotohanang nagpaparating sa kaligayahan sa Mundo at Kabilang-buhay. Ito ay iniingatan hanggang sa ngayon sa wikang Arabe na bumaba ito sa pamamagitan niyon. Walang iniiba at walang pinalitan dito kahit iisang titik."
       }
      ]
@@ -2673,7 +2398,6 @@
      "title": "Ang pananampalataya sa mga anghel, Huling Araw at tadhana",
      "blocks": [
       {
-       "type": "text",
        "text": "Kabilang sa mga saligan ng Islām ang pananampalataya sa mga anghel at sa Huling Araw, na dito ay bubuhayin ni Allāh ang mga tao mula sa mga libingan nila sa Araw ng Pagbangon upang magtuos sa kanila sa mga gawa nila. Ang mananampalataya ay ukol sa kanya ang Kaginhawahang mananatili sa Paraiso. Ang sinumang tumangging sumampalataya at gumawa ng mga masagwang gawa, ukol sa kanya ang pagdurusang mabigat sa Impiyerno. Kabilang sa mga saligan ng Islām ang pananampalataya sa itinakda ni Allāh na kabutihan at kasamaan."
       }
      ]
@@ -2682,7 +2406,6 @@
      "title": "Si Jesus (sumakanya ang kapayapaan) ay alipin at sugo ni Allāh",
      "blocks": [
       {
-       "type": "text",
        "text": "Sumasampalataya ang mga Muslim na si Jesus ay lingkod ni Allāh at sugo Niya, na siya ay hindi Anak ni Allāh dahil si Allāh ay Dakila na hindi maaaring magkaroon ng asawa o anak. Bagkus si Allāh ay nagpabatid sa atin sa Qur'ān na si Jesus noon ay isang propeta na binigyan ni Allāh ng maraming himala at na si Allāh ay nagsugo sa kanya para mag-anyaya sa mga kalipi niya para sa pagsamba kay Allāh – tanging sa Kanya: walang katambal sa Kanya – at nagpabatid pa na si Jesus ay hindi humiling sa mga tao na sambahin siya; bagkus siya noon ay sumasamba sa Tagalikha niya."
       }
      ]
@@ -2691,7 +2414,6 @@
      "title": "Ang Islām ay relihiyon ng likas na kalikasan at pagkakapantay-pantay",
      "blocks": [
       {
-       "type": "text",
        "text": "Ang Islām ay relihiyon na nakikisang-ayon sa naturalesa at mga matinong isip at tinatanggap ng mga matuwid na kaluluwa. Isinabatas ito ng Dakilang Tagalikha para sa nilikha Niya. Ito ay Relihiyon ng kabutihan at kaligayahan para sa mga tao sa kalahatan. Hindi ito nagtatangi sa isang lahi higit sa isa pang lahi ni sa isang kulay higit sa isa pang kulay. Ang mga tao rito ay pantay-pantay. Hindi natatangi ang isa sa Islām higit sa iba maliban sa sukat ng maayos na gawa niya."
       }
      ]
@@ -2700,7 +2422,6 @@
      "title": "Dapat sumampalataya ang lahat kay Allāh, sa Islām at kay Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Kinakailangan sa bawat taong nakapag-uunawa na sumampalataya kay Allāh bilang Panginoon, sa Islām bilang Relihiyon, at kay Muḥammad bilang Sugo. Ito ay isang bagay na ang tao ay walang pagpili rito dahil si Allāh ay magtatanong sa kanya sa Araw ng Pagbangon tungkol sa isinagot ng mga sugo. Kung siya ay naging isang mananampalataya, ukol sa kanya ang pagtama at ang tagumpay na dakila. Kung siya ay naging isang tagatangging sumampalataya, ukol sa kanya ang malinaw na pagkalugi."
       }
      ]
@@ -2709,7 +2430,6 @@
      "title": "Paano pumapasok ang tao sa Islām: ang dalawang saksi",
      "blocks": [
       {
-       "type": "text",
        "text": "Ang sinumang nagnais pumasok sa Islām ay kailangan sa kanya na magsabi ng: Ashhadu allā ilāha illa –llāh wa-ashhadu anna Muḥammadan rasūlu –llāh (Sumasaksi ako na walang Diyos kundi si Allāh at sumasaksi ako na si Muḥammad ay Sugo ni Allāh)."
       }
      ]
@@ -2723,7 +2443,6 @@
      "title": "İslam ne demektir: yalnız Allah'a teslim olmak",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam, kâinatın yaratıcısı ve idare edip yöneten Yüce Allah'a teslim olmak, O'nu severek ve tazim ederek itaat etmektir. İslam'ın temeli Allah Teâlâ'nın yaratıcı olduğuna ve O'nun dışındaki her şeyin yaratılmış olduğuna, tek başına ibadet edilmeyi hak ettiğine ve ortağı olmadığına iman etmektir. O'ndan başka hak mabut/ilah yoktur. O'nun noksansız isimleri ve yüce sıfatları vardır. Eksik, kusur olmadan mutlak kemal/mükemmellik O'na aittir. Doğmamış ve doğrulmamıştır, hiçbir şey O'nun eşi ve benzeri değildir. Yaratmış olduğu mahlukatından hiçbirine hulul edip vücut bulmamıştır."
       }
      ]
@@ -2732,7 +2451,6 @@
      "title": "İslam, tüm peygamberlerin getirdiği Allah'ın dinidir",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam, Allah Teâlâ'nın insanlardan kabul ettiği tek dindir. O, bütün peygamberlerin -aleyhimusselam- getirdiği dindir."
       }
      ]
@@ -2741,7 +2459,6 @@
      "title": "Peygamberlere, kitaplarına ve Kur'an'a iman",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam'ın esaslarından birisi de bütün rasûllere iman etmektir. Allah Teâlâ emirlerini kullarına ulaştırması için rasûllerini göndermiş ve onlara kitaplar indirmiştir. Bu rasûllerin sonuncusu da Peygamber Efendimiz Muhammed -sallallahu aleyhi ve sellem-'dir. Allah Teâlâ onu önceki rasûllerin getirmiş olduğu şeriatların hükmünü ortadan kaldıran son ilahi din ile göndermiş, büyük mucizeler ile onu desteklemiştir. Bu mucizelerin en büyüğü de âlemlerin Rabbinin kelamı olan Kur'an-ı Kerim'dir. İnsanlığın gördüğü en azametli, muhtevası, üslubu ve düzeniyle mucizevi bir kitaptır. Dünya ve ahiret saadetine ulaştıracak hak yolu gösterir. İndirildiği Arap dilinde tek bir harfi dahi değiştirilmeden günümüze kadar korunarak gelmiştir."
       }
      ]
@@ -2750,7 +2467,6 @@
      "title": "Meleklere, ahiret gününe ve kadere iman",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam'ın esaslarından birisi de meleklere iman, ahiret gününe iman etmektir. Allah Teâlâ kıyamet gününde insanları, yaptıklarının hesabını vermek için kabirlerinden diriltecektir. Kim salih amel işlemişse Mümin bir kimsedir ve onun için Cennet'te devamlı nimetler vardır. Kim de kâfir olur ve günah işlerse onun için Cehennem 'de büyük bir azap vardır. İslam'ın esaslarından birisi de Allah Teâlâ'nın hayır ve şer olarak takdir ettiklerine iman etmektir."
       }
      ]
@@ -2759,7 +2475,6 @@
      "title": "İsa (a.s.) Allah'ın kulu ve elçisidir",
      "blocks": [
       {
-       "type": "text",
        "text": "Müslümanlar, İsa'nın Allah'ın kulu ve elçisi olduğuna, Allah'ın oğlu olmadığına iman ederler. Çünkü Allah, yüce olduğu için O'nun eşi ve oğlu olması mümkün değildir. Ancak Allah Teâlâ Kur'an'da İsa'nın kendisine birçok mucizeler verdiği bir peygamber olduğunu ve onu hiçbir ortağı olmayan Yüce Allah'a kavmini ibadet etmeye çağırmak için gönderdiğini haber vermiştir. Aynı zamanda İsa'nın insanlardan kendisine tapınmalarını istemediğini, aksine kendisinin de yaratıcısına ibadet ettiğini haber vermiştir."
       }
      ]
@@ -2768,7 +2483,6 @@
      "title": "İslam, fıtrat ve eşitlik dinidir",
      "blocks": [
       {
-       "type": "text",
        "text": "İslam, fıtrata ve salim bir akla uygundur ve kusursuz nefis de bunu kabul eder. Azim olan yüce yaratıcı kulları için onu meşru kılmıştır. Tüm insanlar için iyilik ve mutluluk dinidir. Hiçbir ırk, renk ayrımı yapmaz ve insanlar bu dinde eşittir. İslam dininde işlenen salih ameller dışında kimse diğerlerinden üstün kılınmamıştır."
       }
      ]
@@ -2777,7 +2491,6 @@
      "title": "Herkes Allah'a, İslam'a ve Muhammed'e (s.a.v.) iman etmelidir",
      "blocks": [
       {
-       "type": "text",
        "text": "Akıl sahibi her insanın Rab olarak Allah'a, din olarak İslam'a, rasûl olarak Muhammed -sallallahu aleyhi ve sellem-'e iman etmesi gerekir ve insanın tercih etme hakkının olmadığı bir konudur. Çünkü Yüce Allah, kıyamet günü rasûllerin davetine nasıl icabet ettiğini kendisine soracaktır. Eğer Mümin ise onun için büyük bir kurtuluş ve başarı vardır. Kâfir ise büyük hüsrana uğrayacaktır."
       }
      ]
@@ -2786,7 +2499,6 @@
      "title": "İnsan İslam'a nasıl girer: iki şehadet",
      "blocks": [
       {
-       "type": "text",
        "text": "Kim İslam'a girmek isterse, manasını bilerek ve ona iman ederek (Allah'tan başka hak ilah olmadığına ve Muhammed'in Allah'ın rasûlü olduğuna şahitlik ederim) demesi gerekir ve böylece Müslüman olur. Daha sonra da Yüce Allah'ın kendisine farz kıldığı şeyleri yerine getirmek için yavaş yavaş İslam'ın hükümlerini öğrenir."
       }
      ]
@@ -2800,7 +2512,6 @@
      "title": "ئىسلامنىڭ مەنىسى: پەقەت ئاللاھقا تەسلىم بولۇش",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلام دېگەن كائىناتنى ياراتقۇچى، ئۇنىڭ ئىشلىرىنى تەدبىر قىلغۇچى ئاللاھ تائالاغا تەسلىم بولۇش، بويسۇنۇش، ئۇنى ياخشى كۆرۈش ۋە ئۇلۇغلاشتىن ئىبارەتتۇر. ئىسلام ئۇ؛ ئاللاھ تائالاغا ئىشىنىشتۇر، ھەقىقەتەن ئاللاھ تائالا ياراتقۇچىدۇر، ئاللاھدىن باشقا ھەممە نەرسە يارىتىلغۇچى مەخلۇقتۇر، ئاللاھ تائالا يالغۇزلا ئىبادەتكە لايىقتۇر، ئۇنىڭ ھېچ شېرىكى يوقتۇر، ئۇنىڭدىن باشقا ئىبادەتكە لايىق ھەق مەبۇد يوقتۇر، ئۇنىڭ ئۈچۈن گۈزەل ئىسىم ۋە ئالى سۈپەتلەر باردۇر، ھېچ كەمچىلىكى يوق مۇتلەق مۇكەممەللىك ئاللاھ تائالاغا خاستۇر، ئاللاھ تائالا بالا تاپقانمۇ ئەمەس، تۇغۇلغانمۇ ئەمەس، ھېچ كىشى ئۇنىڭغا تەڭداش بولالمايدۇ، ئۇنىڭ ھېچ ئوخشىشى يوقتۇر. ئۇ ئۆز مەخلۇقاتلىرىدىن بولغان ھېچ نەرسىدە گەۋدىلەنمەيدۇ ۋە شەكىللەنمەيدۇ."
       }
      ]
@@ -2809,7 +2520,6 @@
      "title": "ئىسلام ئاللاھنىڭ دىنى، بارلىق پەيغەمبەرلەر ئېلىپ كەلگەن",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلام بولسا ئاللاھنىڭ دىنى بولۇپ ئاللاھ ئىنسانلاردىن ئىسلامنىڭ غەيرىدىكى باشقا بىر دىننى قوبۇل قىلمايدۇ. ئىسلام بولسا بارلىق پەيغەمبەرلەرنىڭ ئىلىپ كەلگەن دىنىدۇر."
       }
      ]
@@ -2818,7 +2528,6 @@
      "title": "پەيغەمبەرلەرگە، ئۇلارنىڭ كىتابلىرىغا ۋە قۇرئانغا ئىمان",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلامنىڭ ئاساسى بولسا، بارلىق پەيغەمبەرلەرگە ئىشىنىش، ھەقىقەتەن ئاللاھ تائالا ئۆزىنىڭ بۇيرۇق -چەكلىمىلىرىنى بەندىلىرىگە يەتكۈزۈش ئۈچۈن پەيغەمبەرلەرنى ئەۋەتتى، ئۇلارغا كىتاپلارنى نازىل قىلدى، ئۇلارنىڭ ئەڭ ئاخىرقىسى مۇھەممەد ئەلەيھىسسالامدۇر. ئاللاھ تائالا مۇھەممەد ئەلەيھىسسالامنى ئۆزىدىن ئىلگىرىكى پەيغەمبەرلەرنىڭ شەرىئەتلىرىنى ئەمەلدىن قالدۇرىدىغان ئاخىرىقى ئىلاھى شەرىئەت بىلەن ئەلچى قىلىپ ئەۋەتتى. ئاللاھ تائالا ئۇنى كاتتا مۆجىزىلەر بىلەن كۇچلاندۇردى. ئۇ مۆجىزىلەرنىڭ ئەڭ كاتتىسى ئالەملەرنىڭ رەببى بولغان ئاللاھنىڭ كالامىدۇر. بۇ ئىنسانىيەت تارىخىدىكى ئەڭ مۇقەددەس كىتاپتۇر. ئۇنىڭ مەنىسى لەپزى ۋە ئۆز ئېچىگە ئالغان مەزمۇنىمۇ مۆجىزىدۇر. قۇرئان كەرىمدە ھەقىقەتكە يەتكۇزىدىغان ھىدايەت، دۇنيا-ئاخىرەتنىڭ بەخت-سائادىتىگە يەتكۈزىدىغان سائادەت مەۋجۇتتۇر. قۇرئان كەرىم نازىل قىلىنغان ئەرەپ تىلى بويۇنچە قىيامەتكىچە مۇھاپىزەت قىلىنغۇچىدۇر، ئۇنىڭدىن بىر ھەرپمۇ ئالماشتۇرۇلمايدۇ، ئۆزگەرتىلمەيدۇ، كەم-زىيادە قىلىنمايدۇ."
       }
      ]
@@ -2827,7 +2536,6 @@
      "title": "پەرىشتىلەرگە، قىيامەت كۈنىگە ۋە تەقدىرگە ئىمان",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلامنىڭ ئاساسلىق پىرىنسىپلىرىدىن: ئاللاھ تائالانىڭ بارلىق پەرىشتىلىرىگە ئىشىنىش ۋە ئاخىرەت كۈنىگە ئىشىنىش، شۇنداقلا قىيامەت كۈنى ئىنسانلارنى قىلغان ئەمىلىگە كۆرە ھېساب ئېلىش ئۈچۈن قەبرىلىدىن تېرىلدۇرىدىغانلىقىغا ئىشىنىش، كىمىكى مۆمىن بولۇپ ياخشى ئەمەل قىلغان بولسا ئۇ جەننەتتە دائىملىق نېمەتلەرگە نائىل بولىدۇ. كىمىكى كاپىر بولۇپ يامان ئىش قىلغان بولسا ئۇ دوزاختا دەھشەتلىك ئازابقا دۇچار بولىدۇ. ئىسلامنىڭ ئاساسلىرىدىن ئاللاھ تائالا تەقدىر قىلغان ياخشىلىق ۋە يامانلىققا ئىشىنىشتۇر."
       }
      ]
@@ -2836,7 +2544,6 @@
      "title": "ئىسا (ئەلەيھىسسالام) ئاللاھنىڭ بەندىسى ۋە پەيغەمبىرى",
      "blocks": [
       {
-       "type": "text",
        "text": "مۇسۇلمانلار ئىسا ئەلەيھىسسالامنىڭ ئاللاھنىڭ ئوغلى ئەمەس بەلكى ئاللاھنىڭ بەندىسى ۋە ئەلچىسى ئىكەنلىكىگە ئىشىنىدۇ. چۈنكى ئاللاھ تائالا تەڭداشسىز زات بولۇپ، ئۇنىڭ ئايالى ۋە بالىسى بولىشى مۇمكىن ئەمەس، لېكىن ئاللاھ بىزگە قۇرئان كەرىمدە: ئىسا ئەلەيھىسسالام ئاللاھ تائالانىڭ كۆپ مۆجىزە ئاتا قىلغان بىر پەيغەمبەر ئىكەنلىكىدىن خەۋەر بەردى. ئاللاھ تائالا ئىسا ئەلەيھىسسالامنى ئۆز قەۋمىنى ھېچ شېرىكى بولمىغان يالغۇز بىر ئاللاھقا ئىبادەت قىلىشقا چاقىرىش ئۈچۈن پەيغەمبەر قىلىپ ئەۋەتتى. ئاللاھ تائالا بىزگە شۇنى خەۋەر بەردىكى، ئىسا ئەلەيھىسسالام ھېچ ئىنساندىن ئۆزىگە چوقۇنۇشنى تەلەپ قىلمىغان، بەلكى ئۆزىمۇ يەككە-يىگانە ياراتقۇچى بولغان بىر ئاللاھقا ئىبادەت قىلاتتى."
       }
      ]
@@ -2845,7 +2552,6 @@
      "title": "ئىسلام پىترەت ۋە باراۋەرلىك دىنى",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلام بولسا ساغلام ئەقىل ۋە توغرا تەبىئەتكە مۇۋاپىق دىندۇر، ساغلام ئىنسان ئۇنى قوبۇل قىلىدۇ، بۇنى ھەممىنى ياراتقۇچى كاتتا ئاللاھ بەندىلىرى ئۈچۈن يولغا قويدى. ئىسلام بارلىق ئىنسانلار ئۈچۈن ياخشىلىق ۋە بەخت-سائادەت دىنىدۇر. ئىسلامدا ئىرقى ئايرىمىچىلىق ، رەڭ ئايرىمىچىقىلى يوقتۇر. ئىسلام دىنىدا ئىنسانلار ئوخشاش-باراۋەردۇر، بىر كىشىنىڭ يەنە بىر كىشىدىن قىلغان ياخشى ئەمەللىرى ۋە تەقۋادارلىقىدىن باشقا ئارتۇقچىلىقى بولمايدۇ."
       }
      ]
@@ -2854,7 +2560,6 @@
      "title": "ھەر كىشى ئاللاھقا، ئىسلامغا ۋە مۇھەممەدكە (س.ئە) ئىمان كەلتۈرۈشى كېرەك",
      "blocks": [
       {
-       "type": "text",
        "text": "ھەرقانداق ئەقىل ئىگىسى ئىنسانغا ئاللاھ تائالانى رەببىم دەپ، ئىسلامنى دىنىم دەپ، مۇھەممەد ئەلەيھىسسالامنى پەيغەمبىرىم دەپ ئىشىنىش ۋاجىپ بولىدۇ، بۇ ئىشتا ئىنسان ئۈچۈن ئىختىيارلىق يوقتۇر، چۈنكى ئاللاھ تائالا قىيامەت كۈنى ئۇ ئىنساندىن پەيغەمبەرلەرنىڭ چاقىرىقىغا قانداق ئىجابەت قىلغانلىقىنى سورايدۇ. ئەگەر مۆمىن بولسا ئۇ كىشى ئۈچۈن نىجاتلىق ۋە كاتتا ئۇتۇق باردۇر. ئەگەر كاپىر بولسا ئۇنىڭ ئۈچۈن ئوپ-ئوچۇق زىيان مەۋجۇتتۇر."
       }
      ]
@@ -2863,7 +2568,6 @@
      "title": "كىشى ئىسلامغا قانداق كىرىدۇ: ئىككى شاھادەت",
      "blocks": [
       {
-       "type": "text",
        "text": "ئىسلام دىنىغا كىرىشنى مەقسەت قىلغان كىشى: «ئاللاھدىن باشقا ئىبادەتكە لايىق ھېچ ھەق مەبۇد يوقتۇر دەپ گۇۋاھلىق بېرىمەن، مۇھەممەد ئەلەيھىسسالامنى ئاللاھنىڭ ئەلچىسى دەپ گۇۋاھلىق بېرىمەن» دېگەن سۆزنىڭ مەنىسىنى بىلىپ ۋە ئۇنىڭغا ئىشىنىپ دېيىشى كېرەك، مۇشۇنداق قىلغاندا ئۇ كىشى مۇسۇلمان بولىدۇ، ئۇنىڭدىن كېيىن ئاللاھ تائالا بۇيرىغان ئەمەللەرنى ئادا قىلىش ئۈچۈن ئىسلامنىڭ باشقا تەلىماتلىرىنى تەدرىجى ئۈگىنىدۇ."
       }
      ]
@@ -2877,7 +2581,6 @@
      "title": "Islam nghĩa là gì: phục tùng một mình Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam là sự phục tùng Allah, Đấng Tạo Hóa và Chi Phối vũ trụ, phục tùng Ngài bằng tình yêu và sự tôn cao. Nền tảng của Islam là đức tin nơi Allah, rằng Ngài là Đấng Tạo Hóa và mọi thứ ngoài Ngài đều là tạo vật của Ngài, và rằng Ngài là Đấng duy nhất xứng đáng được thờ phượng, không có đối tác, không có ai thực sự được thờ phượng ngoại trừ Ngài, Ngài có những danh xưng đẹp nhất và những thuộc tính tối cao nhất, và ở nơi Ngài luôn là sự hoàn hảo tuyệt đối không có bất cứ khiếm khuyết và yếu kém nào, Ngài không sinh ra ai cũng không được ai sinh ra, không có bất cứ thứ gì có thể so sánh với Ngài, và Ngài không hiện thân trong bất kỳ tạo vật nào của Ngài."
       }
      ]
@@ -2886,7 +2589,6 @@
      "title": "Islam là tôn giáo của Allah, được mọi vị Nabi mang đến",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam là tôn giáo của Allah Tối Cao, Ngài không chấp nhận bất kỳ tôn giáo nào khác từ con người ngoại trừ Islam, và đó là tôn giáo mà tất cả các vị Nabi - cầu xin Allah ban bằng an và phúc lành cho họ - mang đến."
       }
      ]
@@ -2895,7 +2597,6 @@
      "title": "Đức tin nơi các Thiên Sứ, kinh sách của họ và Qur'an",
      "blocks": [
       {
-       "type": "text",
        "text": "Trong số các nền tảng của Islam là đức tin vào tất cả các Thiên sứ, và rằng Allah đã cử các Thiên Sứ truyền đạt mệnh lệnh của Ngài đến các tôi tớ của Ngài và Ngài ban xuống cho Họ các Kinh Sách. Vị cuối cùng trong số Họ là Muhammad ﷺ. Allah cử Người đến với bộ giáo luật bãi bỏ các giáo luật của các Thiên Sứ trước Người. Allah đã hộ trợ Người với những dấu lạ vĩ đại, trong đó dấu lạ vĩ đại nhất là Kinh Qur'an, lời phán của Thượng Đế của vũ trụ và vạn vật. Qur'an là Kinh Sách vĩ đại nhất mà nhân loại biết đến là phép mầu kỳ diệu về nội dung, cách diễn đạt và cơ cấu của Nó. Qur'an chứa đựng sự hướng dẫn về sự thật dẫn đến hạnh phúc ở thế giới này và Đời Sau, và Nó được lưu giữ cho đến ngày nay bằng ngôn ngữ Ả-rập mà nó đã được mặc khải, không có bất cứ sự thay đổi hay bóp méo nào trong đó."
       }
      ]
@@ -2904,7 +2605,6 @@
      "title": "Đức tin nơi các thiên thần, Ngày Phán Xét và tiền định",
      "blocks": [
       {
-       "type": "text",
        "text": "Trong số các nền tảng của Islam là đức tin vào các Thiên Thần và đức tin vào Ngày Cuối Cùng, đó là Allah sẽ làm cho con người sống lại từ nấm mồ của họ vào Ngày Phục Sinh để buộc họ chịu trách nhiệm về những hành vi và việc làm của mình. Bất cứ ai làm việc tốt và có đức tin sẽ có được hạnh phúc vĩnh cửu ở Thiên Đàng, còn ai không có đức tin và làm những việc xấu sẽ phải chịu hình phạt nặng nề ở Hỏa Ngục. Và một trong những nền tảng của tôn giáo Islam là đức tin vào những điều tốt xấu mà Allah đã an bài và định sẵn."
       }
      ]
@@ -2913,7 +2613,6 @@
      "title": "Isa (bình an cho Người) là tôi tớ và Thiên Sứ của Allah",
      "blocks": [
       {
-       "type": "text",
        "text": "Người Muslim tin rằng Ysa (Giê-su) là một người tôi tớ của Allah và Thiên Sứ của Ngài và Người không phải là con trai của Allah. Bởi vì Allah rất vĩ đại nên Ngài không thể có vợ hoặc con trai, điều đó không hợp với sự vĩ đại và siêu việt của Ngài nhưng Ngài nói với chúng ta trong Kinh Qur'an rằng Ysa là một Nabi, Ngài đã ban cho Người nhiều phép lạ và Ngài đã sai Người kêu gọi người dân của Người thờ phượng một mình Ngài, không tổ hợp với Ngài bất cứ thứ gì, và Ngài cũng nói với chúng ta rằng Ysa không yêu cầu mọi người tôn thờ Người, mà đúng hơn là Người tôn thờ Đấng Tạo Hóa ra Người."
       }
      ]
@@ -2922,7 +2621,6 @@
      "title": "Islam là tôn giáo của bản tính tự nhiên và sự bình đẳng",
      "blocks": [
       {
-       "type": "text",
        "text": "Islam là một tôn giáo phù hợp với bản năng và lý trí lành mạnh, được chấp nhận bởi những tâm hồn bình thường. Nó đã được Đấng Tạo Hóa Vĩ Đại quy định cho tạo vật của Ngài, và nó là một tôn giáo của lòng tốt và hạnh phúc cho tất cả mọi người. Nó không phân biệt chủng tộc, không phân biệt màu da, và mọi người đều bình đẳng trong tôn giáo Islam, không ai vượt trội hơn ai ngoại trừ mức độ hành động tốt của mình."
       }
      ]
@@ -2931,7 +2629,6 @@
      "title": "Mỗi người phải tin nơi Allah, Islam và Muhammad (s.a.w.)",
      "blocks": [
       {
-       "type": "text",
        "text": "Mọi người có lý trí đều tin Allah là Thượng Đế, Islam là tôn giáo và Muhammad là Thiên Sứ, và đây là vấn đề mà một người không có lựa chọn nào khác, bởi vì Allah sẽ hỏi con người vào Ngày Phục Sinh về những gì mà y đáp lại các Thiên Sứ của Ngài. Nếu là người có đức tin thì có sự chiến thắng và thịnh vượng lớn lao, còn nếu là người không có đức tin thì sẽ thua thiệt và mất mát."
       }
      ]
@@ -2940,7 +2637,6 @@
      "title": "Con người bước vào Islam thế nào: hai lời chứng",
      "blocks": [
       {
-       "type": "text",
        "text": "Ai muốn vào Islam, hãy nói: \"Ash ha du al la ila ha il la ol loh, wa ash ha du an na mu ham ma dan ro su lul loh\", có nghĩa là \"Tôi chứng nhận không có Thượng Đế đích thực nào ngoài Allah và tôi chứng nhận Muhammad là Thiên Sứ của Allah\". Người đó tuyên bố lời chứng nhận này phải bằng sự hiểu biết về nội dung ý nghĩa của nó và phải tin vào nó. Với sự tuyên bố này, một người sẽ trở thành một người Muslim; sau đó anh ta/cô ta học dần dần phần còn lại của giáo luật Islam để làm những gì Allah đã truyền lệnh phải làm."
       }
      ]
@@ -2954,7 +2650,6 @@
      "title": "伊斯兰的含义：只顺从安拉",
      "blocks": [
       {
-       "type": "text",
        "text": "伊斯兰教是顺从宇宙的创造者和调度者——安拉，并以爱和崇敬顺服他。伊斯兰教的基础是信仰安拉，相信他是唯一的创造者，其他一切都是被创造的，相信他是唯一应受崇拜的主宰，没有伙伴。除他外，没有真正应受崇拜的，只有他拥有最美好的名字和崇高的属性。他是绝对完美的，没有任何缺陷。他没有生育，也没有被生育，没有任何与他相等或类似的存在，他不会降临或化身于他的任何被造物之中。"
       }
      ]
@@ -2963,7 +2658,6 @@
      "title": "伊斯兰是众先知带来的安拉的宗教",
      "blocks": [
       {
-       "type": "text",
        "text": "伊斯兰教是安拉的宗教，他不接受除此之外其他任何宗教，这是所有先知带来的宗教。（愿主赐他们平安）"
       }
      ]
@@ -2972,7 +2666,6 @@
      "title": "信仰使者、他们的经典与《古兰经》",
      "blocks": [
       {
-       "type": "text",
        "text": "伊斯兰教的基本信条之一是信仰所有的使者，相信安拉派遣使者来传达他的命令，并向他们降示经典。最后一位使者是穆罕默德 （愿主福安之），安拉派遣他带来了终结并取代前任使者律法的最终神圣律法。安拉以伟大的奇迹支持他，其中最伟大的是《古兰经》——全人类所知的最伟大的经典，是养育众世界主的言辞，其内容、措辞和结构都具有奇迹性。它引导人们走向在今世和来世获得幸福的正道，至今仍以其降示的阿拉伯语完整保存，未被更改或替换过一个字母。"
       }
      ]
@@ -2981,7 +2674,6 @@
      "title": "信仰天使、末日与前定",
      "blocks": [
       {
-       "type": "text",
        "text": "伊斯兰教的基本信条之一是信仰天使，信仰末日。那天安拉将使人们从坟墓中复活，并根据他们的行为进行清算。信仰并行善者将在天堂中享受永恒的幸福，而不信者和作恶者将在火狱中遭受极大的惩罚。伊斯兰教的另一个基本信条是信仰安拉前定中的一切，无论是好的还是坏的。"
       }
      ]
@@ -2990,7 +2682,6 @@
      "title": "尔萨（愿主赐他平安）是安拉的仆人和使者",
      "blocks": [
       {
-       "type": "text",
        "text": "穆斯林相信，尔萨是安拉的仆人和使者，他不是安拉的儿子，因为安拉至高无上，不可能有妻子或孩子。但安拉在《古兰经》中告诉我们尔萨是一个先知，安拉赐予他许多奇迹，并派遣他召唤他的族人只崇拜独一的安拉，他没有任何伙伴。安拉还告诉我们，尔萨并没有要求人们崇拜他，相反，他自己也崇拜他的造物主。"
       }
      ]
@@ -2999,7 +2690,6 @@
      "title": "伊斯兰是天赋本性与平等的宗教",
      "blocks": [
       {
-       "type": "text",
        "text": "伊斯兰教是符合人类天性和健全理性的宗教，健康的心灵能够接受伊斯兰。这是伟大的造物主为他的被造物制定的宗教，是所有人类的福祉和幸福的宗教，不区分种族或肤色，人人在其中平等。在伊斯兰教中，唯一让人们有所不同的是他们的善行。"
       }
      ]
@@ -3008,7 +2698,6 @@
      "title": "每个人都必须信仰安拉、伊斯兰和穆罕默德（愿主福安之）",
      "blocks": [
       {
-       "type": "text",
        "text": "每个有理智的人都必须信仰安拉为主宰，信仰伊斯兰教为宗教，信仰穆罕默德为使者。这不是人可以选择的，因为在末日清算时，安拉将询问他对使者的回应。如果他是信士，他将获得伟大的成功和幸福；如果他是不信者，他将面临明显的亏折。"
       }
      ]
@@ -3017,7 +2706,6 @@
      "title": "人如何进入伊斯兰：两个作证",
      "blocks": [
       {
-       "type": "text",
        "text": "想要皈依伊斯兰教的人必须说：\"我作证：万物非主，唯有安拉，我作证：穆罕默德是安拉的使者。\"他需要理解这句话的意义并对此坚信。基此，他就成为穆斯林了；然后逐步学习伊斯兰教的其它教律，以履行安拉对他的要求。"
       }
      ]
