@@ -2,7 +2,7 @@
 """يستخرج نقاط كتاب «الإسلام نبذة موجزة» (٤٥ نقطة) من نص PDF لأي لغة."""
 import re, sys, json
 
-PATTERNS = [r'(?m)^\s*(\d{1,2})\.\s', r'(?m)^\s*(\d{1,2})\s*-\s', r'(?m)^\s*(\d{1,2})\)\s']
+PATTERNS = [r'(?m)^\s*(\d{1,2})\s*[.)]\s*', r'(?m)^\s*(\d{1,2})\s*-\s*']
 BIDI = re.compile('[\u202a-\u202e\u2066-\u2069\u200e\u200f\u061c\u200b-\u200d\ufeff\ue000-\uf8ff]')
 PROMO = re.compile(r'(islamhouse|twitter|facebook|instagram|youtube|www\.|https?://|©|all right|حقوق محفوظة|'
                    r'komité|committee|committee|اللجنة|هيئة)', re.I)
