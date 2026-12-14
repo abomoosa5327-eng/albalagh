@@ -25,14 +25,19 @@ def vision_chapters(pdf, want):
     import pymupdf
     doc=pymupdf.open(pdf); n=doc.page_count
     imgs=v.page_images(pdf,1,n,dpi=100)
-    prompt=('These are all pages of a book PDF numbered 1..%d. Identify where each of the %d main chapters starts. '
-            'Reply JSON only: {"chapters":[{"title":"...","page":N}]}'%(n,want))
+    prompt=('These are all pages of a book PDF numbered 1..%d. The book body has exactly %d main chapters. '
+            'Ignore front matter and back matter: cover, dedication, table of contents, foreword, introduction, '
+            'publisher/contact pages. Identify where each of the %d main chapters starts, in order. '
+            'Reply JSON only: {"chapters":[{"title":"...","page":N}]}'%(n,want,want))
     txt=v.ask(imgs,prompt)
     m=re.search(r'\{.*\}',txt,re.S)
     return json.loads(m.group(0))['chapters']
 
 def build(pdf, tess_lang, want, ar_titles, cache):
-    ch=vision_chapters(pdf, want)
+    chf=cache+'_ch.json'
+    if os.path.exists(chf): ch=json.load(open(chf,encoding='utf-8'))
+    else:
+        ch=vision_chapters(pdf, want); json.dump(ch,open(chf,'w',encoding='utf-8'),ensure_ascii=False)
     pages=o.ocr_all(pdf, tess_lang, cache)
     paras=[]
     for pno in range(len(pages)):
@@ -40,21 +45,19 @@ def build(pdf, tess_lang, want, ar_titles, cache):
             c=norm_sp(re.sub(r'\s+',' ',para))
             if len(c)>=40: paras.append((pno+1,c))
     starts=[]
-    for i,c in enumerate(ch):
+    last=-1
+    for c in ch:
+        idx=None
         k=key(c['title'])[:18]
-        idx=None; used=starts[-1] if starts else -1
         for j,(pno,t) in enumerate(paras):
-            if j<=used: continue
-            if pno < c['page']: continue
-            if pno == c['page'] and k and k in key(t): idx=j; break
-            if pno == c['page'] and k and j>used and i>0 and not any(key(x['title'])[:18] in key(t) for x in ch[:i]):
-                continue
-            if pno > c['page']: idx=j; break
+            if j<=last or pno<c['page']: continue
+            if pno==c['page'] and k and k in key(t): idx=j; break
+            if pno>c['page']: idx=j; break
         if idx is None:
             for j,(pno,t) in enumerate(paras):
-                if j>used and pno>=c['page']: idx=j; break
-        if idx is None: idx = used+1 if used+1 < len(paras) else None
-        starts.append(idx)
+                if j>last and pno>=c['page']: idx=j; break
+        if idx is None: idx = last+1 if last+1<len(paras) else None
+        starts.append(idx); last = idx if idx is not None else last
     starts=[s for s in starts]
     parts=[]
     for i,s in enumerate(starts):

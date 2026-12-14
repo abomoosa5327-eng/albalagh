@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""يدمج لغة مبنية بالرؤية+OCR في كتاب ٣ بعد تنظيف النص وضبط العناوين والتحقق من النسب."""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BOOK = os.path.join(HERE, '..', 'books', 'risala-wahida.json')
+
+def clean(t):
+    t = t.replace('\u200b', '').replace('\u200e', '').replace('\u200f', '')
+    t = re.sub(r'^[\s\-–—\.·]{2,}', '', t)
+    t = re.sub(r'[\.·]{4,}', '', t)
+    t = re.sub(r'\s{2,}', ' ', t).strip()
+    return t
+
+def good(t):
+    if len(t) < 40: return False
+    if len(t) < 80 and not re.search(r'[.!?:;。។।]$', t): return False
+    return True
+
+def short_title(t, fallback):
+    t = clean(t)
+    t = re.split(r'[.!?:;\n]', t)[0].strip()
+    return (t[:70] or fallback)
+
+def merge(lang, rebalance=True):
+    res = json.load(open(f'/tmp/vparts/{lang}.json', encoding='utf-8'))
+    if res.get('verdict') not in ('ok', 'fail'):
+        print(lang, 'skip', res.get('verdict')); return False
+    d = json.load(open(BOOK, encoding='utf-8'))
+    ar = d['locales']['ar']['parts']
+    arch = [sum(len(b['text']) for b in p['blocks']) for p in ar]
+    parts = res['parts']
+    # تنظيف
+    for p in parts:
+        out = []
+        for b in p['blocks']:
+            t = clean(b['text'])
+            if good(t): out.append({'text': t})
+        p['blocks'] = out
+    # عناوين قصيرة من عناوين الفصول المكتشفة
+    ch = res.get('chapters') or []
+    for i, p in enumerate(parts):
+        src = ch[i]['title'] if i < len(ch) else ar[i]['title']
+        p['title'] = short_title(src, ar[i]['title'])
+    # إعادة موازنة الحدود لو جزء صغير جدًا أو كبير جدًا
+    if rebalance and len(parts) == len(ar):
+        for _ in range(6):
+            ratios = [sum(len(b['text']) for b in p['blocks']) / max(1, arch[i]) for i, p in enumerate(parts)]
+            lim = [8 if a < 600 else 6 for a in arch]
+            bad = [i for i, r in enumerate(ratios) if r < 0.2 or r > lim[i]]
+            if not bad: break
+            i = bad[0]
+            if ratios[i] < 0.2 and i + 1 < len(parts) and len(parts[i + 1]['blocks']) > 1:
+                parts[i]['blocks'].append(parts[i + 1]['blocks'].pop(0))
+            elif ratios[i] < 0.2 and i + 1 >= len(parts) and i > 0 and len(parts[i - 1]['blocks']) > 1:
+                while parts[i - 1]['blocks'] and sum(len(b['text']) for b in parts[i]['blocks']) / max(1, arch[i]) < 0.2 and len(parts[i - 1]['blocks']) > 1:
+                    parts[i]['blocks'].insert(0, parts[i - 1]['blocks'].pop())
+            elif ratios[i] > lim[i] and i + 1 < len(parts):
+                while parts[i]['blocks'] and sum(len(b['text']) for b in parts[i]['blocks']) / max(1, arch[i]) > lim[i] and len(parts[i]['blocks']) > 1:
+                    parts[i + 1]['blocks'].insert(0, parts[i]['blocks'].pop())
+            else:
+                break
+    ratios = [round(sum(len(b['text']) for b in p['blocks']) / max(1, arch[i]), 2) for i, p in enumerate(parts)]
+    lim = [8 if a < 600 else 6 for a in arch]
+    ok = len(parts) == len(ar) and all(p['blocks'] for p in parts) and all(0.2 <= r <= lim[i] for i, r in enumerate(ratios))
+    print(lang, 'ratios', ratios, 'ok' if ok else 'FAIL')
+    if not ok: return False
+    d['locales'][lang] = {'title': d['locales']['ar']['title'], 'parts': parts}
+    json.dump(d, open(BOOK, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(lang, 'merged; locales', len(d['locales']))
+    return True
+
+if __name__ == '__main__':
+    for l in sys.argv[1:]:
+        merge(l)
