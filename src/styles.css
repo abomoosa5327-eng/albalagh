@@ -434,3 +434,12 @@ input[type="range"]::-moz-range-thumb{width:22px;height:22px;border:3px solid va
 .ptxt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
 .porig{font-family:var(--f-ui);font-weight:700;font-size:12.5px;color:var(--ink-soft);line-height:1.35;opacity:.85}
 .part-item h3{flex:none}
+
+/* رابط الكتاب الأصلي */
+.srcbox{margin:26px 0 40px;padding:20px 16px;border:2px dashed var(--paper-edge);border-radius:18px;background:var(--card);text-align:center}
+.srclink{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 24px;border-radius:15px;
+  background:var(--navy);color:#fff;font-weight:800;font-size:16.5px;line-height:1.35;text-decoration:none;text-align:center;
+  border:2px solid var(--navy-deep);box-shadow:0 5px 0 var(--navy-deep);transition:transform .12s ease,box-shadow .12s ease}
+.srclink:hover{transform:translateY(-1px);box-shadow:0 6px 0 var(--navy-deep)}
+.srclink:active{transform:translateY(4px);box-shadow:0 1px 0 var(--navy-deep)}
+.srclink svg{width:19px;height:19px;flex:none;opacity:.95}

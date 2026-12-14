@@ -150,13 +150,7 @@ function header(active = '') {
 </div></header>`;
 }
 
-function footer() {
-  return `<footer class="foot"><div class="wrap">
-  ${T('النصوص منشورة كما وردت في مصدرها الأصلي.',
-    'The texts are published exactly as they appear in their original source.',
-    'Los textos se publican tal como aparecen en su fuente original.')}
-</div></footer>`;
-}
+function footer() { return ''; }
 
 function cover(book, cls = '') {
   const first = loc(book, 'ar');
@@ -380,7 +374,11 @@ function bookPage(book) {
     <button class="copy-mini" type="button" data-copy-part="${i + 1}">${T('نسخ', 'Copy', 'Copiar')}</button>
   </li>`).join('\n');
 
-  const src = ar.source || {};
+  const src = (ar.source && ar.source.id) ? ar.source : (book.source || ar.source || {});
+  const EXT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></svg>`;
+  const srcLangs = contentLangs(book);
+  const srcHref = (l) => `https://byenah.com/${srcLangs.indexOf(l) >= 0 ? l : 'ar'}/discover-islam/${src.id}`;
+  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}</div>` : '';
 
   const body = `${header()}
 <main><div class="wrap">
@@ -403,7 +401,7 @@ function bookPage(book) {
   </div>
   <ul class="parts">${rows}</ul>
 
-  ${src.url ? `<p class="source" style="border:0;padding:0;margin-top:22px">${T('المصدر:', 'Source:', 'Fuente:')} <a href="${esc(src.url)}" target="_blank" rel="noopener">${T('اضغط هنا', 'click here', 'haga clic aquí')}</a></p>` : ''}
+  ${sourceLink}
 </div></main>
 ${footer()}
 ${settingsSheet()}
@@ -464,7 +462,11 @@ ${inner}
   const nextCells = contentLangs(book).map((l) => pagerItem(l, index + 1, 'next')).join('');
 
   const ar = loc(book, 'ar');
-  const src = ar.source || {};
+  const src = (ar.source && ar.source.id) ? ar.source : (book.source || ar.source || {});
+  const EXT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></svg>`;
+  const srcLangs = contentLangs(book);
+  const srcHref = (l) => `https://byenah.com/${srcLangs.indexOf(l) >= 0 ? l : 'ar'}/discover-islam/${src.id}`;
+  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}</div>` : '';
   const SRC_LABEL = {};
   for (const l of LANGS) SRC_LABEL[l] = [tr(l, 'Source:', 'المصدر:', 'Fuente:'), tr(l, 'click here', 'اضغط هنا', 'haga clic aquí')];
   const srcByLang = contentLangs(book).map((l) => {
