@@ -9,7 +9,7 @@ OUT = '/tmp/vparts'
 TESS = '/tmp/tess'
 TESS_CODE = {'km':'khm','kn':'kan','fi':'fin','ug':'uig','ja':'jpn','ko':'kor','ml':'mal','ne':'nep',
              'ta':'tam','bn':'ben','tl':'tgl','sr':'srp','sk':'slk','zh':'chi_sim','no':'nor','sq':'sqi',
-             'sv':'swe','bg':'bul','tg':'tgk','pl':'pol','fr':'fra','lg':'lug','as':'asm','mk':'mkd'}
+             'sv':'swe','bg':'bul','tg':'tgk','pl':'pol','fr':'fra','lg':'eng','as':'asm','mk':'mkd'}
 
 def load(n, p):
     s = importlib.util.spec_from_file_location(n, os.path.join(HERE, p))

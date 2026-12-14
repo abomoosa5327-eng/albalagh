@@ -6,7 +6,7 @@ import pymupdf
 TESS = '/tmp/tess'
 TESS_CODE = {'km':'khm','kn':'kan','fi':'fin','ug':'uig','ja':'jpn','ko':'kor','ml':'mal','ne':'nep',
              'ta':'tam','bn':'ben','tl':'tgl','sr':'srp','sk':'slk','zh':'chi_sim','no':'nor','sq':'sqi',
-             'sv':'swe','bg':'bul','tg':'tgk','pl':'pol','fr':'fra','lg':'lug','as':'asm','mk':'mkd'}
+             'sv':'swe','bg':'bul','tg':'tgk','pl':'pol','fr':'fra','lg':'eng','as':'asm','mk':'mkd'}
 
 def fill(lang, budget=85):
     pdf = f'/tmp/pdfbook/risala-wahida/{lang}.pdf'

@@ -67,14 +67,15 @@ def merge(lang, rebalance=True):
     if rebalance and len(parts) == len(ar):
         for _ in range(6):
             ratios = [sum(len(b['text']) for b in p['blocks']) / max(1, arch[i]) for i, p in enumerate(parts)]
+            floor = 0.12 if lang in ('zh', 'ja', 'ko') else 0.2   # الصيني/الياباني/الكوري أكثف حروفًا من العربي
             lim = [8 if a < 600 else 6 for a in arch]
-            bad = [i for i, r in enumerate(ratios) if r < 0.2 or r > lim[i]]
+            bad = [i for i, r in enumerate(ratios) if r < floor or r > lim[i]]
             if not bad: break
             i = bad[0]
-            if ratios[i] < 0.2 and i + 1 < len(parts) and len(parts[i + 1]['blocks']) > 1:
+            if ratios[i] < floor and i + 1 < len(parts) and len(parts[i + 1]['blocks']) > 1:
                 parts[i]['blocks'].append(parts[i + 1]['blocks'].pop(0))
-            elif ratios[i] < 0.2 and i + 1 >= len(parts) and i > 0 and len(parts[i - 1]['blocks']) > 1:
-                while parts[i - 1]['blocks'] and sum(len(b['text']) for b in parts[i]['blocks']) / max(1, arch[i]) < 0.2 and len(parts[i - 1]['blocks']) > 1:
+            elif ratios[i] < floor and i + 1 >= len(parts) and i > 0 and len(parts[i - 1]['blocks']) > 1:
+                while parts[i - 1]['blocks'] and sum(len(b['text']) for b in parts[i]['blocks']) / max(1, arch[i]) < floor and len(parts[i - 1]['blocks']) > 1:
                     parts[i]['blocks'].insert(0, parts[i - 1]['blocks'].pop())
             elif ratios[i] > lim[i] and i + 1 < len(parts):
                 while parts[i]['blocks'] and sum(len(b['text']) for b in parts[i]['blocks']) / max(1, arch[i]) > lim[i] and len(parts[i]['blocks']) > 1:
@@ -83,7 +84,8 @@ def merge(lang, rebalance=True):
                 break
     ratios = [round(sum(len(b['text']) for b in p['blocks']) / max(1, arch[i]), 2) for i, p in enumerate(parts)]
     lim = [8 if a < 600 else 6 for a in arch]
-    ok = len(parts) == len(ar) and all(p['blocks'] for p in parts) and all(0.2 <= r <= lim[i] for i, r in enumerate(ratios))
+    floor = 0.12 if lang in ('zh', 'ja', 'ko') else 0.2
+    ok = len(parts) == len(ar) and all(p['blocks'] for p in parts) and all(floor <= r <= lim[i] for i, r in enumerate(ratios))
     print(lang, 'ratios', ratios, 'ok' if ok else 'FAIL')
     if not ok: return False
     d['locales'][lang] = {'title': d['locales']['ar']['title'], 'parts': parts}
