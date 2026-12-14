@@ -75,6 +75,50 @@ def build(pdf, lang, want, cache_dir):
         starts.append(pos)
     return {'titles':titles,'starts':starts,'pages':len(pages)}, 'ok'
 
+def build_parts(pdf, lang, want, cache_dir, ar_titles):
+    import difflib
+    pages=ocr_all(pdf, lang, cache_dir)
+    titles, toc_page = toc_titles(pages)
+    titles=[re.sub(r'\s*[\"\'“”«»\(\)\-–—\d]{1,3}\s*$','',t).strip() for t in titles]
+    titles=[t for t in titles if len(t)>=8][:want]
+    if len(titles)<want: return None, f'titles-{len(titles)}'
+    body=[]
+    for pi in range(toc_page+1, len(pages)):
+        for line in pages[pi].split('\n'):
+            l=re.sub(r'\s+',' ',line).strip()
+            if 6 <= len(l) <= 95: body.append((pi,l))
+    starts=[]
+    for t in titles:
+        nt=norm(t)[:40]
+        best=(0.0,None)
+        for pi,l in body:
+            r=difflib.SequenceMatcher(None, nt, norm(l)[:40]).ratio()
+            if r > best[0]: best=(r,pi)
+        starts.append(best[1] if best[0]>=0.85 else None)
+    # ترتيب تصاعدي وتعبئة الفراغات
+    for i in range(1,len(starts)):
+        if starts[i] is not None and starts[i-1] is not None and starts[i] <= starts[i-1]:
+            starts[i]=None
+    parts=[]
+    valid=[i for i,s2 in enumerate(starts) if s2 is not None]
+    for i in range(len(starts)):
+        if starts[i] is None:
+            prev=max([v for v in valid if v<i], default=None)
+            nxt=min([v for v in valid if v>i], default=None)
+            lo=starts[prev] if prev is not None else toc_page+1
+            hi=starts[nxt] if nxt is not None else len(pages)-1
+            starts[i]=lo + (hi-lo)*(i-(prev if prev is not None else -1))//max(1,(nxt if nxt is not None else len(starts))-(prev if prev is not None else -1))
+    parts=[]
+    for i,s2 in enumerate(starts):
+        e=starts[i+1] if i+1<len(starts) else len(pages)
+        blocks=[]
+        for pi in range(s2, min(e,len(pages))):
+            for para in re.split(r'\n\s*\n', pages[pi]):
+                c=re.sub(r'\s+',' ',para).strip()
+                if len(c)>=40 and not re.match(r'^\d{1,4}$',c): blocks.append({'text':c})
+        parts.append({'title': ar_titles[i] if i<len(ar_titles) else titles[i], 'blocks': blocks, 'start_page': s2+1})
+    return {'titles':titles,'parts':parts}, 'ok'
+
 if __name__=='__main__':
     pdf, lang, want = sys.argv[1], sys.argv[2], int(sys.argv[3])
     cache=f'/tmp/ocr/{os.path.basename(pdf)[:-4]}'
