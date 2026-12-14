@@ -20,7 +20,11 @@ def good(t):
 def short_title(t, fallback):
     t = clean(t)
     t = re.split(r'[.!?:;\n]', t)[0].strip()
-    return (t[:70] or fallback)
+    if len(t) > 70:
+        t = t[:70].rsplit(' ', 1)[0]
+    if '(' in t and ')' not in t:
+        t = t[:t.index('(')].strip()
+    return (t.rstrip(' -–—:,;') or fallback)
 
 def merge(lang, rebalance=True):
     res = json.load(open(f'/tmp/vparts/{lang}.json', encoding='utf-8'))
