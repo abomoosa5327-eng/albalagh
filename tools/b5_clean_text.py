@@ -18,14 +18,25 @@ def clean(path, out, drop_headers=()):
             if s and any(s == h or (len(s) < 90 and h in s and len(h) > 8 and len(s) - len(h) < 12) for h in drop_headers):
                 continue
             keep.append(l)
+        seen = 0
         for i, l in enumerate(keep):
-            m = re.match(r'^(\s*)(\d{1,4})\s+(\S.*)$', l)
-            if m and abs(int(m.group(2)) - (pi + 1)) <= 3 and len(m.group(3)) > 3 and not re.match(r'^\d', m.group(3)):
-                keep[i] = m.group(1) + m.group(3)
+            if not l.strip():
+                continue
+            seen += 1
+            if seen > 2:
                 break
+            m = re.match(r'^(\s*)(\d{1,4})\s+([A-Za-zÀ-ÿ\u0600-\u06FF\u0400-\u04FF\u0900-\u097F\u0E00-\u0E7F].*)$', l)
+            if m and len(m.group(3)) > 3:
+                keep[i] = m.group(1) + m.group(3)
         newpages.append('\n'.join(keep))
     txt = BIDI.sub('', '\f'.join(newpages))
     txt = re.sub(r'([A-Za-zÀ-ÿ])-\n([a-zà-ÿ])', r'\1\2', txt)
+    # تصليح الحروف الكبيرة المتباعدة (small caps) في العناوين
+    for _ in range(4):
+        txt = re.sub(r'\b([A-Z]) ([A-Z]{2,})\b', r'\1\2', txt)
+    txt = re.sub(r'\bN °', 'N°', txt)
+    # أرقام صفحات التصقت بأول السطر داخل المتن
+    txt = re.sub(r'(?m)^(\s*)\d{1,3} (?=[a-zà-ÿ\u0600-\u06FF])', r'\1', txt)
     open(out, 'w', encoding='utf-8').write(txt)
     return txt
 
