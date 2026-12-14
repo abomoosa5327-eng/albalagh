@@ -40,7 +40,22 @@ def check(path):
         txt='\n'.join(blocks)
         c={k:len(v.findall(txt)) for k,v in BAD.items()}
         if l not in LATIN_V: c['stray-v']=len(STRAYV.findall(txt))
-        c['paren']=sum(1 for b in blocks if unbalanced(b))
+        # توازن الأقواس: بلوك مش متوازن يُقبل لو اتوازن مع اللي بعده (اقتباس ممتد) — مع استثناء ترقيم القوائم
+        part_bad=0
+        for part in loc['parts']:
+            bs=[b['text'] for b in part['blocks']]
+            i=0
+            while i < len(bs):
+                t=bs[i]
+                if unbalanced(t):
+                    joined=t
+                    ok=False
+                    for j in range(i+1, min(i+3, len(bs))):
+                        joined = joined + ' ' + bs[j]
+                        if not unbalanced(joined): ok=True; i=j; break
+                    if not ok: part_bad+=1
+                i+=1
+        c['paren']=part_bad
         out.append((l,c))
     return out
 
