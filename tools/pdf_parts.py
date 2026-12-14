@@ -53,10 +53,43 @@ def chapters(doc, want=6):
             return merged, sz
     return [], None
 
+def norm_key(t):
+    t = re.sub(r'[^\w\u0600-\u06FF]+', '', t)
+    return t.lower()
+
+def toc_heads(doc, want):
+    """احتياطي: فهرس مطبوع فيه نقاط وأرقام صفحات، ونلاقي كل عنوان في المتن"""
+    full = []
+    for pno in range(doc.page_count):
+        full.append(doc[pno].get_text('text'))
+    text = '\n'.join(full)
+    ents = []
+    for m in re.finditer(r'^(.*?)[\s.]{4,}\s*(\d{1,3})\s*$', text, re.M):
+        title = re.sub(r'\s+', ' ', m.group(1)).strip(' .')
+        if len(title) < 6: continue
+        ents.append(title)
+    seen = []
+    for t in ents:
+        k = norm_key(t)
+        if k and k not in [norm_key(x) for x in seen]:
+            seen.append(t)
+    heads = []
+    for title in seen:
+        k = norm_key(title)[:28]
+        if len(k) < 8: continue
+        for pno, ptxt in enumerate(full):
+            if k in norm_key(ptxt):
+                heads.append((pno + 1, title)); break
+        if len(heads) >= want: break
+    return heads
+
 def build(pdf, want=6):
     doc = pymupdf.open(pdf)
     heads, sz = chapters(doc, want)
-    if not heads: return None, 'no-headings'
+    if not heads:
+        heads = toc_heads(doc, want)
+        sz = 'toc'
+        if not heads: return None, 'no-headings'
     # اختر أول ٦ عناوين بعد صفحة الغلاف/المقدمة
     hs_all = [h for h in heads if len(h[1]) > 8]
     first = next((i for i, h in enumerate(hs_all) if NUMHEAD.match(h[1])), 0)
