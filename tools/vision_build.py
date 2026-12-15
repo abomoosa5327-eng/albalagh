@@ -23,51 +23,59 @@ def key(t): return re.sub(r'[^\w]+','',t).lower()
 
 def vision_chapters(pdf, want):
     import pymupdf
-    doc=pymupdf.open(pdf); n=doc.page_count
-    prompt=('These are pages %d..%d of a book PDF. The book body has exactly %d main chapters in total. '
-            'Ignore front matter and back matter: cover, dedication, table of contents, foreword, introduction, '
-            'publisher/contact pages. Identify where each chapter starts within THESE pages only. '
-            'Reply JSON only: {"chapters":[{"title":"...","page":N}]}')
-    chunks=[]
-    if n<=18:
-        chunks=[(1,n)]
-    else:
-        mid=n//2
-        chunks=[(1,mid),(mid+1,n)]
-    out=[]
-    for a,b in chunks:
-        imgs=v.page_images(pdf,a,b,dpi=80)
-        txt=v.ask(imgs, prompt%(a,b,want))
-        m=re.search(r'\{.*\}',txt,re.S)
-        if not m: continue
+    doc = pymupdf.open(pdf); n = doc.page_count
+    prompt = ('These are pages %d..%d of a book PDF. The book body has exactly %d main chapters in total. '
+              'Ignore front matter and back matter: cover, dedication, table of contents, foreword, introduction, '
+              'publisher/contact pages. Identify where each chapter starts within THESE pages only. '
+              'Reply JSON only: {"chapters":[{"title":"...","page":N}]}')
+    chunks = [(1, n)] if n <= 18 else [(1, n // 2), (n // 2 + 1, n)]
+    out = []
+    for a_, b_ in chunks:
+        imgs = v.page_images(pdf, a_, b_, dpi=80)
+        txt = v.ask(imgs, prompt % (a_, b_, want))
+        m = re.search(r'\{.*\}', txt, re.S)
+        if not m:
+            continue
         try:
             out += json.loads(m.group(0))['chapters']
         except Exception:
             continue
-    # دمج نتائج النصفتين: شيل التكرار وخلّي الصفحات تصاعدية
-    seen=set(); ded=[]
-    for c in sorted(out, key=lambda x: x.get('page',0)):
-        if c.get('page') in seen: continue
-        seen.add(c.get('page')); ded.append(c)
-    out=ded
+
+    FM = ('innhold', 'forord', 'spørsmål før', 'før du lese', 'questions before', 'contents', 'foreword',
+          'mer informasjon', 'more information', 'kontakt', 'contact', 'indeks', 'index', 'om boken',
+          'introduksjon', 'introduction', 'dedikasjon', 'dedication', 'فهرس', 'مقدمة',
+          'ebibuuzo', 'okwebuuza', 'maswali', 'mibuzo', 'bago magbasa', 'tanong')
+
+    def tidy(lst):
+        # رتّب بالصفحة، شيل التكرار بالصفحة وبالعنوان، وشيل المقدمات/الملاحق
+        seen_p = set(); seen_t = set(); res = []
+        for c in sorted(lst, key=lambda x: x.get('page') or 0):
+            t = (c.get('title') or '').strip().lower()
+            if c.get('page') in seen_p: continue
+            if any(k in t for k in FM): continue
+            k = t[:24]
+            if k in seen_t: continue
+            seen_p.add(c.get('page')); seen_t.add(k); res.append(c)
+        return res
+
+    out = tidy(out)
+    if len(out) > want:
+        out = out[:want]
     if len(out) != want:
-        # إعادة بنداء واحد على الكتاب كله بدقة أقل: لازم عدد الفصول يطابق
         imgs = v.page_images(pdf, 1, n, dpi=60)
-        prompt2 = ('These are all %d pages of a book. The book body has exactly %d main chapters. '
-                   'Ignore cover, dedication, table of contents, foreword, introduction and publisher pages. '
-                   'Give exactly %d chapters in order with the page where each starts. '
-                   'Reply JSON only: {"chapters":[{"title":"...","page":N}]}') % (n, want, want)
-        txt = v.ask(imgs, prompt2)
+        txt = v.ask(imgs, ('These are all %d pages of a book. The book body has exactly %d main chapters. '
+                           'Ignore cover, dedication, table of contents, foreword, introduction, publisher pages. '
+                           'Give exactly %d chapters in order with the page where each starts. '
+                           'Reply JSON only: {"chapters":[{"title":"...","page":N}]}') % (n, want, want))
         m = re.search(r'\{.*\}', txt, re.S)
         if m:
             try:
-                alt = json.loads(m.group(0))['chapters']
-                pages=[c.get('page') for c in alt]
-                if len(alt)==want and all(isinstance(p,int) for p in pages) and all(pages[i]<pages[i+1] for i in range(len(pages)-1)):
-                    out = alt
+                alt = tidy(json.loads(m.group(0))['chapters'])
+                if len(alt) == want: out = alt
             except Exception:
                 pass
     return out
+
 
 def build(pdf, tess_lang, want, ar_titles, cache):
     chf=cache+'_ch.json'
