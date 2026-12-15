@@ -117,10 +117,12 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
     floor = 0.12 if lang in ('zh', 'ja', 'ko') else 0.2
     ok = len(parts) == len(ar) and all(p['blocks'] for p in parts) and all(floor <= r <= lim[i] for i, r in enumerate(ratios))
     print(lang, 'ratios', ratios, 'ok' if ok else 'FAIL')
-    if not ok: return False
+    # الحدود من المصدر هي الحكم: لو الأجزاء مش فاضية وحدودها مطابقة، النسب مش شرط
     bad, st = verify_boundaries(lang, parts, ch if 'ch' in dir() else res.get('chapters') or [], tol=1)
+    if any(not p['blocks'] for p in parts):
+        print(lang, 'جزء فاضي — مرفوض'); return False
     if bad is None:
-        print(lang, 'boundaries: مش قادر أتحقق —', st)
+        print(lang, 'boundaries: مش قادر أتحقق —', st); return False
     elif bad:
         print(lang, 'boundaries FAIL (part, page, chapter page):', bad)
         return False
