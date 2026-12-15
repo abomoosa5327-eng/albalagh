@@ -5,12 +5,14 @@ import pymupdf
 
 TESS = '/tmp/tess'
 TESS_CODE = {'km':'khm','kn':'kan','fi':'fin','ug':'uig','ja':'jpn','ko':'kor','ml':'mal','ne':'nep',
-             'ta':'tam','bn':'ben','tl':'eng','sr':'srp','sk':'slk','zh':'chi_sim','no':'nor','sq':'sqi',
+             'ta':'tam','bn':'ben','tl':'eng','hi':'hin','ur':'urd','zh':'chi_sim','fa':'fas','prs':'fas','sr':'srp','sk':'slk','zh':'chi_sim','no':'nor','sq':'sqi',
              'sv':'swe','bg':'bul','tg':'tgk','pl':'pol','fr':'fra','lg':'eng','as':'asm','mk':'mkd'}
 
 def fill(lang, budget=85):
-    pdf = f'/tmp/pdfbook/risala-wahida/{lang}.pdf'
-    cache_dir = f'/tmp/ocr/{lang}'
+    pdfdir = os.environ.get('PDF_DIR', '/tmp/pdfbook/risala-wahida')
+    tag = os.environ.get('CACHE_TAG', '')
+    pdf = f'{pdfdir}/{lang}.pdf'
+    cache_dir = f'/tmp/ocr/{lang}{tag}'
     os.makedirs(cache_dir, exist_ok=True)
     cf = f'{cache_dir}/pages.json'
     doc = pymupdf.open(pdf)
