@@ -80,6 +80,20 @@ def build(pdf, tess_lang, want, ar_titles, cache):
         for para in re.split(r'\n\s*\n', pages[pno]):
             c=norm_sp(re.sub(r'\s+',' ',para))
             if len(c)>=40: paras.append((pno+1,c))
+    n = len(pages)
+    # بعض الملفات أرقام صفحاتها المطبوعة مختلفة عن الفيزيائية (سكان عمودين/صفحات فردية)
+    import re as _re
+    mapping = {}
+    for _i, _pg in enumerate(pages):
+        _g = _re.search(r'Page\s*(\d+)', _pg or '')
+        if _g:
+            mapping[int(_g.group(1))] = _i + 1
+    if mapping:
+        for _c in ch:
+            _p = _c.get('page') or 0
+            if _p > n:
+                _cand = [k for k in mapping if k >= _p]
+                _c['page'] = mapping[min(_cand)] if _cand else n
     ch=sorted(ch, key=lambda c: c.get('page') or 0)
     # التقسيم من صفحات الفصول نفسها: أول فقرة عند صفحة الفصل أو بعدها، وممنوع الرجوع لورا
     starts=[]; last=-1
