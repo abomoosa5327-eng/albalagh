@@ -40,7 +40,7 @@ def short_title(t, fallback):
         t = t[:t.index('(')].strip()
     return (t.rstrip(' -–—:,;') or fallback)
 
-def merge(lang, rebalance=True):
+def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك حدود — الحدود لازم تيجي من فصول المصدر
     keep_zwj = source_has_zwj(lang)
     if keep_zwj:
         print(lang, 'ZWNJ موجود في المصدر → هيتساب')
@@ -94,5 +94,7 @@ def merge(lang, rebalance=True):
     return True
 
 if __name__ == '__main__':
-    for l in sys.argv[1:]:
-        merge(l)
+    args = sys.argv[1:]
+    reb = '--rebalance' in args
+    for l in [a for a in args if not a.startswith('--')]:
+        merge(l, rebalance=reb)
