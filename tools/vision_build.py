@@ -24,14 +24,27 @@ def key(t): return re.sub(r'[^\w]+','',t).lower()
 def vision_chapters(pdf, want):
     import pymupdf
     doc=pymupdf.open(pdf); n=doc.page_count
-    imgs=v.page_images(pdf,1,n,dpi=80)
-    prompt=('These are all pages of a book PDF numbered 1..%d. The book body has exactly %d main chapters. '
+    prompt=('These are pages %d..%d of a book PDF. The book body has exactly %d main chapters in total. '
             'Ignore front matter and back matter: cover, dedication, table of contents, foreword, introduction, '
-            'publisher/contact pages. Identify where each of the %d main chapters starts, in order. '
-            'Reply JSON only: {"chapters":[{"title":"...","page":N}]}'%(n,want,want))
-    txt=v.ask(imgs,prompt)
-    m=re.search(r'\{.*\}',txt,re.S)
-    return json.loads(m.group(0))['chapters']
+            'publisher/contact pages. Identify where each chapter starts within THESE pages only. '
+            'Reply JSON only: {"chapters":[{"title":"...","page":N}]}')
+    chunks=[]
+    if n<=18:
+        chunks=[(1,n)]
+    else:
+        mid=n//2
+        chunks=[(1,mid),(mid+1,n)]
+    out=[]
+    for a,b in chunks:
+        imgs=v.page_images(pdf,a,b,dpi=80)
+        txt=v.ask(imgs, prompt%(a,b,want))
+        m=re.search(r'\{.*\}',txt,re.S)
+        if not m: continue
+        try:
+            out += json.loads(m.group(0))['chapters']
+        except Exception:
+            continue
+    return out
 
 def build(pdf, tess_lang, want, ar_titles, cache):
     chf=cache+'_ch.json'

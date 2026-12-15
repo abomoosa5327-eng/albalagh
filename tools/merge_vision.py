@@ -40,6 +40,36 @@ def short_title(t, fallback):
         t = t[:t.index('(')].strip()
     return (t.rstrip(' -–—:,;') or fallback)
 
+
+def page_of(text, pages_norm):
+    """صفحة أول فقرة (1-based) بالبحث عن مقطع مميز منها في نص OCR"""
+    k = re.sub(r'[^\w]+', '', text).lower()
+    for L in (60, 40, 25):
+        probe = k[:L]
+        if len(probe) < 20: continue
+        for i, pg in enumerate(pages_norm):
+            if probe in pg: return i + 1
+    return None
+
+def verify_boundaries(lang, parts, ch, tol=1):   # الرؤية بتعدّ الصفحات بفارق صفحة أحيانًا
+    """كل جزء لازم يبدأ في نفس صفحة فصله في المصدر"""
+    import os
+    cache = f'/tmp/ocr/{lang}/pages.json'
+    if not os.path.exists(cache):
+        return None, 'no-ocr-cache'
+    pages = json.load(open(cache, encoding='utf-8'))
+    pages_norm = [re.sub(r'[^\w]+', '', p).lower() for p in pages]
+    bad = []
+    for i, part in enumerate(parts):
+        if not part['blocks'] or i >= len(ch): continue
+        pg = page_of(part['blocks'][0]['text'], pages_norm)
+        want = ch[i].get('page')
+        if pg is None:
+            bad.append((i + 1, '?', want)); continue
+        if want and pg > want + tol:
+            bad.append((i + 1, pg, want))
+    return bad, 'ok'
+
 def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك حدود — الحدود لازم تيجي من فصول المصدر
     keep_zwj = source_has_zwj(lang)
     if keep_zwj:
@@ -88,6 +118,14 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
     ok = len(parts) == len(ar) and all(p['blocks'] for p in parts) and all(floor <= r <= lim[i] for i, r in enumerate(ratios))
     print(lang, 'ratios', ratios, 'ok' if ok else 'FAIL')
     if not ok: return False
+    bad, st = verify_boundaries(lang, parts, ch if 'ch' in dir() else res.get('chapters') or [], tol=1)
+    if bad is None:
+        print(lang, 'boundaries: مش قادر أتحقق —', st)
+    elif bad:
+        print(lang, 'boundaries FAIL (part, page, chapter page):', bad)
+        return False
+    else:
+        print(lang, 'boundaries ok')
     d['locales'][lang] = {'title': d['locales']['ar']['title'], 'parts': parts}
     json.dump(d, open(BOOK, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(lang, 'merged; locales', len(d['locales']))
