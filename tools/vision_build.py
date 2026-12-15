@@ -44,7 +44,8 @@ def vision_chapters(pdf, want):
     FM = ('innhold', 'forord', 'spørsmål før', 'før du lese', 'questions before', 'contents', 'foreword',
           'mer informasjon', 'more information', 'kontakt', 'contact', 'indeks', 'index', 'om boken',
           'introduksjon', 'introduction', 'dedikasjon', 'dedication', 'فهرس', 'مقدمة',
-          'ebibuuzo', 'okwebuuza', 'maswali', 'mibuzo', 'bago magbasa', 'tanong')
+          'ebibuuzo', 'okwebuuza', 'maswali', 'mibuzo', 'bago magbasa', 'tanong',
+          'obsah', 'otázky', 'innehåll', 'sisällys', 'spis treści', 'cuprins', 'tartalom')
 
     def tidy(lst):
         # رتّب بالصفحة، شيل التكرار بالصفحة وبالعنوان، وشيل المقدمات/الملاحق

@@ -50,14 +50,14 @@ def short_title(t, fallback):
     return (t.rstrip(' -–—:,;') or fallback)
 
 
-def page_of(text, pages_norm):
+def page_of(text, pages_norm, start=0):
     """صفحة أول فقرة (1-based) بالبحث عن مقطع مميز منها في نص OCR"""
     k = re.sub(r'[^\w]+', '', text).lower()
     for L in (60, 40, 25):
         probe = k[:L]
         if len(probe) < 20: continue
-        for i, pg in enumerate(pages_norm):
-            if probe in pg: return i + 1
+        for i in range(max(0, start), len(pages_norm)):
+            if probe in pages_norm[i]: return i + 1
     return None
 
 def verify_boundaries(lang, parts, ch, tol=1):
@@ -72,7 +72,7 @@ def verify_boundaries(lang, parts, ch, tol=1):
     for i, part in enumerate(parts):
         if not part['blocks'] or i >= len(ch):
             continue
-        pg = page_of(part['blocks'][0]['text'], pages_norm)
+        pg = page_of(part['blocks'][0]['text'], pages_norm, start=(ch[i].get('page') or 1) - 1)
         start = ch[i].get('page')
         nxt = ch[i + 1].get('page') if i + 1 < len(ch) else len(pages) + 1
         if pg is None:
