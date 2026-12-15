@@ -3,7 +3,7 @@
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.join(HERE, '..', 'books', 'risala-wahida.json')
+BOOK = os.path.join(HERE, '..', 'books', os.environ.get('BOOK_SLUG', 'risala-wahida') + '.json')
 
 
 def source_has_zwj(lang):

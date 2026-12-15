@@ -3,8 +3,8 @@
 import json, os, sys, re, importlib.util, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.join(HERE, '..', 'books', 'risala-wahida.json')
-PDFDIR = '/tmp/pdfbook/risala-wahida'
+BOOK = os.path.join(HERE, '..', 'books', os.environ.get('BOOK_SLUG', 'risala-wahida') + '.json')
+PDFDIR = os.environ.get('PDF_DIR', '/tmp/pdfbook/risala-wahida')
 OUT = '/tmp/vparts'
 TESS = '/tmp/tess'
 TESS_CODE = {'km':'khm','kn':'kan','fi':'fin','ug':'uig','ja':'jpn','ko':'kor','ml':'mal','ne':'nep',
