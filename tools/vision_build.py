@@ -80,6 +80,7 @@ def build(pdf, tess_lang, want, ar_titles, cache):
         for para in re.split(r'\n\s*\n', pages[pno]):
             c=norm_sp(re.sub(r'\s+',' ',para))
             if len(c)>=40: paras.append((pno+1,c))
+    ch=sorted(ch, key=lambda c: c.get('page') or 0)
     # التقسيم من صفحات الفصول نفسها: أول فقرة عند صفحة الفصل أو بعدها، وممنوع الرجوع لورا
     starts=[]; last=-1
     for c in ch:

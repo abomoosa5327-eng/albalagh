@@ -60,8 +60,8 @@ def page_of(text, pages_norm):
             if probe in pg: return i + 1
     return None
 
-def verify_boundaries(lang, parts, ch, tol=1):   # الرؤية بتعدّ الصفحات بفارق صفحة أحيانًا
-    """كل جزء لازم يبدأ في نفس صفحة فصله في المصدر"""
+def verify_boundaries(lang, parts, ch, tol=1):
+    """كل جزء لازم يبدأ بين صفحة فصله وصفحة الفصل اللي بعده (مش داخل الفصل اللي بعده)"""
     import os
     cache = f'/tmp/ocr/{lang}/pages.json'
     if not os.path.exists(cache):
@@ -70,13 +70,19 @@ def verify_boundaries(lang, parts, ch, tol=1):   # الرؤية بتعدّ ال�
     pages_norm = [re.sub(r'[^\w]+', '', p).lower() for p in pages]
     bad = []
     for i, part in enumerate(parts):
-        if not part['blocks'] or i >= len(ch): continue
+        if not part['blocks'] or i >= len(ch):
+            continue
         pg = page_of(part['blocks'][0]['text'], pages_norm)
-        want = ch[i].get('page')
+        start = ch[i].get('page')
+        nxt = ch[i + 1].get('page') if i + 1 < len(ch) else len(pages) + 1
         if pg is None:
-            bad.append((i + 1, '?', want)); continue
-        if want and pg > want + tol:
-            bad.append((i + 1, pg, want))
+            bad.append((i + 1, '?', start)); continue
+        # صفحات فاضية (صور/فاصل) بين بداية الفصل وأول فقرة مقبولة
+        empty_gap = all(len(pages[k - 1].strip()) < 30 for k in range(start, pg)) if start and pg > start else False
+        if start and pg < start:
+            bad.append((i + 1, pg, start))
+        elif nxt and pg >= nxt and not empty_gap:
+            bad.append((i + 1, pg, f'داخل الفصل اللي بعده ({nxt})'))
     return bad, 'ok'
 
 def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك حدود — الحدود لازم تيجي من فصول المصدر
