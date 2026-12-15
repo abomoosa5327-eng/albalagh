@@ -44,6 +44,29 @@ def vision_chapters(pdf, want):
             out += json.loads(m.group(0))['chapters']
         except Exception:
             continue
+    # دمج نتائج النصفتين: شيل التكرار وخلّي الصفحات تصاعدية
+    seen=set(); ded=[]
+    for c in sorted(out, key=lambda x: x.get('page',0)):
+        if c.get('page') in seen: continue
+        seen.add(c.get('page')); ded.append(c)
+    out=ded
+    if len(out) != want:
+        # إعادة بنداء واحد على الكتاب كله بدقة أقل: لازم عدد الفصول يطابق
+        imgs = v.page_images(pdf, 1, n, dpi=60)
+        prompt2 = ('These are all %d pages of a book. The book body has exactly %d main chapters. '
+                   'Ignore cover, dedication, table of contents, foreword, introduction and publisher pages. '
+                   'Give exactly %d chapters in order with the page where each starts. '
+                   'Reply JSON only: {"chapters":[{"title":"...","page":N}]}') % (n, want, want)
+        txt = v.ask(imgs, prompt2)
+        m = re.search(r'\{.*\}', txt, re.S)
+        if m:
+            try:
+                alt = json.loads(m.group(0))['chapters']
+                pages=[c.get('page') for c in alt]
+                if len(alt)==want and all(isinstance(p,int) for p in pages) and all(pages[i]<pages[i+1] for i in range(len(pages)-1)):
+                    out = alt
+            except Exception:
+                pass
     return out
 
 def build(pdf, tess_lang, want, ar_titles, cache):
@@ -57,20 +80,16 @@ def build(pdf, tess_lang, want, ar_titles, cache):
         for para in re.split(r'\n\s*\n', pages[pno]):
             c=norm_sp(re.sub(r'\s+',' ',para))
             if len(c)>=40: paras.append((pno+1,c))
-    starts=[]
-    last=-1
+    # التقسيم من صفحات الفصول نفسها: أول فقرة عند صفحة الفصل أو بعدها، وممنوع الرجوع لورا
+    starts=[]; last=-1
     for c in ch:
         idx=None
-        k=key(c['title'])[:18]
         for j,(pno,t) in enumerate(paras):
-            if j<=last or pno<c['page']: continue
-            if pno==c['page'] and k and k in key(t): idx=j; break
-            if pno>c['page']: idx=j; break
-        if idx is None:
-            for j,(pno,t) in enumerate(paras):
-                if j>last and pno>=c['page']: idx=j; break
-        if idx is None: idx = last+1 if last+1<len(paras) else None
-        starts.append(idx); last = idx if idx is not None else last
+            if j>last and pno>=c['page']:
+                idx=j; break
+        if idx is None: idx=None
+        starts.append(idx)
+        if idx is not None: last=idx
     starts=[s for s in starts]
     parts=[]
     for i,s in enumerate(starts):

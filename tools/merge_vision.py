@@ -26,9 +26,9 @@ def clean(t, keep=False):
     t = re.sub(r'\s{2,}', ' ', t).strip()
     return t
 
-def good(t):
-    if len(t) < 40: return False
-    if len(t) < 80 and not re.search(r'[.!?:;。។।]$', t): return False
+def good(t, minlen=40):
+    if len(t) < minlen: return False
+    if len(t) < minlen * 2 and not re.search(r'[.!?:;。។।]$', t): return False
     return True
 
 def short_title(t, fallback):
@@ -81,12 +81,13 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
     ar = d['locales']['ar']['parts']
     arch = [sum(len(b['text']) for b in p['blocks']) for p in ar]
     parts = res['parts']
+    minlen = 12 if lang in ('zh', 'ja', 'ko') else 40   # الجملة الصينية/اليابانية قصيرة بالحروف لكن كاملة
     # تنظيف
     for p in parts:
         out = []
         for b in p['blocks']:
             t = clean(b['text'], keep=keep_zwj)
-            if good(t): out.append({'text': t})
+            if good(t, minlen): out.append({'text': t})
         p['blocks'] = out
     # عناوين قصيرة من عناوين الفصول المكتشفة
     ch = res.get('chapters') or []
