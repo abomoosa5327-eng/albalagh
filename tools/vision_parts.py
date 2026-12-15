@@ -3,7 +3,7 @@
 import pymupdf, base64, json, os, sys, subprocess
 
 KEY_PATH = '/home/sandbox/.vault/gemini-api-key-albalagh-ocr-f60c42/password'
-MODEL = 'gemini-3.8-flash'
+MODEL = 'gemini-flash-lite-latest'
 
 def key():
     return open(KEY_PATH).read().strip()
@@ -24,7 +24,7 @@ def ask(parts, prompt):
         f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key()}',
         data=payload, headers={'Content-Type': 'application/json'})
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
+        with urllib.request.urlopen(req, timeout=110) as r:
             j = json.loads(r.read().decode())
         return j['candidates'][0]['content']['parts'][0]['text']
     except urllib.error.HTTPError as e:

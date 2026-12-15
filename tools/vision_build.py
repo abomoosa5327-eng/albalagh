@@ -24,7 +24,7 @@ def key(t): return re.sub(r'[^\w]+','',t).lower()
 def vision_chapters(pdf, want):
     import pymupdf
     doc=pymupdf.open(pdf); n=doc.page_count
-    imgs=v.page_images(pdf,1,n,dpi=100)
+    imgs=v.page_images(pdf,1,n,dpi=80)
     prompt=('These are all pages of a book PDF numbered 1..%d. The book body has exactly %d main chapters. '
             'Ignore front matter and back matter: cover, dedication, table of contents, foreword, introduction, '
             'publisher/contact pages. Identify where each of the %d main chapters starts, in order. '
