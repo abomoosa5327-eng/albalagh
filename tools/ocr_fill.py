@@ -35,11 +35,11 @@ def fill(lang, budget=85):
             im = Image.open(img); w, h = im.size
             parts = []
             for k, (a, b) in enumerate(((0, w // 2), (w // 2, w))):
-                cf = f'/tmp/_col{k}.png'
-                im.crop((a, 0, b, h)).save(cf)
-                parts.append(subprocess.run(['tesseract', cf, 'stdout', '--tessdata-dir', TESS, '-l', code],
+                colf = f'/tmp/_col{k}.png'
+                im.crop((a, 0, b, h)).save(colf)
+                parts.append(subprocess.run(['tesseract', colf, 'stdout', '--tessdata-dir', TESS, '-l', code],
                                             capture_output=True, text=True).stdout)
-                os.remove(cf)
+                os.remove(colf)
             pages[i] = '\n\n'.join(parts)
         else:
             pages[i] = subprocess.run(['tesseract', img, 'stdout', '--tessdata-dir', TESS, '-l', code],
