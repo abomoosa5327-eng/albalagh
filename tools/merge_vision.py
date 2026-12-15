@@ -104,6 +104,15 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
             t = clean(b['text'], keep=keep_zwj)
             if good(t, minlen) and not junk(t, lang): out.append({'text': t})
         p['blocks'] = out
+    # لو جزء طلع فاضي بسبب طول الفقرات، نعيده بحد أدنى أقل
+    for i, p in enumerate(parts):
+        if p['blocks']: continue
+        raw = res['parts'][i]['blocks']
+        alt = []
+        for b in raw:
+            t = clean(b['text'])
+            if len(t) >= 15 and not junk(t, lang): alt.append({'text': t})
+        p['blocks'] = alt
     # عناوين قصيرة من عناوين الفصول المكتشفة
     ch = res.get('chapters') or []
     for i, p in enumerate(parts):
