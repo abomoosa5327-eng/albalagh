@@ -16,6 +16,8 @@ BAD={'Oslash':re.compile('\u00d8'),
      'zwsp':re.compile('[\u200b\u200c\u200d\ufeff]'),
      'ctrl':re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f]'),
      'dblspace':re.compile(r'  +')}
+# Ø حرف نرويجي/دنماركي أصلي مش رمز ترميز فاسد
+OSLASH_OK={'no','da','fo'}
 STRAYV=re.compile(r'(?:^|\s)v\s+[A-Za-z«"(\[]')
 PAIRS={')':'(',']':'[','\uFD3E':'\uFD3F'}
 
@@ -39,6 +41,7 @@ def check(path):
         blocks=[b['text'] for p in loc['parts'] for b in p['blocks']]
         txt='\n'.join(blocks)
         c={k:len(v.findall(txt)) for k,v in BAD.items()}
+        if l in OSLASH_OK: c['Oslash']=0
         if l not in LATIN_V: c['stray-v']=len(STRAYV.findall(txt))
         # توازن الأقواس: بلوك مش متوازن يُقبل لو اتوازن مع اللي بعده (اقتباس ممتد) — مع استثناء ترقيم القوائم
         part_bad=0
