@@ -30,8 +30,20 @@ def fill(lang, budget=85):
         if time.time() - t0 > budget:
             break
         pix = doc[i].get_pixmap(dpi=200); img = f'/tmp/_f{i}.png'; pix.save(img)
-        pages[i] = subprocess.run(['tesseract', img, 'stdout', '--tessdata-dir', TESS, '-l', code],
-                                  capture_output=True, text=True).stdout
+        if lang == 'ja':   # الصفحة عمودين: نقسمها نصفين ونعمل OCR لكل عمود
+            from PIL import Image
+            im = Image.open(img); w, h = im.size
+            parts = []
+            for k, (a, b) in enumerate(((0, w // 2), (w // 2, w))):
+                cf = f'/tmp/_col{k}.png'
+                im.crop((a, 0, b, h)).save(cf)
+                parts.append(subprocess.run(['tesseract', cf, 'stdout', '--tessdata-dir', TESS, '-l', code],
+                                            capture_output=True, text=True).stdout)
+                os.remove(cf)
+            pages[i] = '\n\n'.join(parts)
+        else:
+            pages[i] = subprocess.run(['tesseract', img, 'stdout', '--tessdata-dir', TESS, '-l', code],
+                                      capture_output=True, text=True).stdout
         os.remove(img); done += 1
         json.dump(pages, open(cf, 'w', encoding='utf-8'), ensure_ascii=False)
     left = sum(1 for p in pages if p is None)
