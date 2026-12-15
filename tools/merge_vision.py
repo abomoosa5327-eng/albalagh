@@ -119,6 +119,8 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
     print(lang, 'ratios', ratios, 'ok' if ok else 'FAIL')
     # الحدود من المصدر هي الحكم: لو الأجزاء مش فاضية وحدودها مطابقة، النسب مش شرط
     bad, st = verify_boundaries(lang, parts, ch if 'ch' in dir() else res.get('chapters') or [], tol=1)
+    if len(parts)!=len(ar):
+        print(lang, f'عدد الأجزاء {len(parts)} مش {len(ar)} — مرفوض'); return False
     if any(not p['blocks'] for p in parts):
         print(lang, 'جزء فاضي — مرفوض'); return False
     if bad is None:
