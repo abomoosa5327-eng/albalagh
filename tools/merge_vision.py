@@ -26,6 +26,15 @@ def clean(t, keep=False):
     t = re.sub(r'\s{2,}', ' ', t).strip()
     return t
 
+JUNK = re.compile(r'(Page\s*\d+|\d{1,2}[.:]\d{2}\s*(AM|PM)|https?://|www\.|\bjust\.one\b|\bPDF\b)', re.I)
+CJK = re.compile(r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]')
+
+def junk(t, lang):
+    if JUNK.search(t): return True
+    if lang in ('zh', 'ja', 'ko'):
+        if not CJK.search(t) and len(t) < 60: return True   # سطر لاتيني/أرقام قصير جوه نص صيني
+    return False
+
 def good(t, minlen=40):
     if len(t) < minlen: return False
     if len(t) < minlen * 2 and not re.search(r'[.!?:;。។।]$', t): return False
@@ -87,7 +96,7 @@ def merge(lang, rebalance=False):   # الافتراضي: مفيش تحريك ح
         out = []
         for b in p['blocks']:
             t = clean(b['text'], keep=keep_zwj)
-            if good(t, minlen): out.append({'text': t})
+            if good(t, minlen) and not junk(t, lang): out.append({'text': t})
         p['blocks'] = out
     # عناوين قصيرة من عناوين الفصول المكتشفة
     ch = res.get('chapters') or []
