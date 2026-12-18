@@ -13,9 +13,11 @@ const SITE = {
   base: process.env.SITE_URL || ''
 };
 
+const ORIGIN = process.env.SITE_ORIGIN || 'https://albalagh.vercel.app';
+
 let LANGS = ['ar', 'en', 'es'];
 const LANG_LABEL = {
-  ar: 'عربي', en: 'English', es: 'Español', pt: 'Português', fr: 'Français', ur: 'اردو',
+  ar: 'العربية', en: 'English', es: 'Español', pt: 'Português', fr: 'Français', ur: 'اردو',
   id: 'Bahasa Indonesia', tr: 'Türkçe', hi: 'हिन्दी', ru: 'Русский', sw: 'Kiswahili',
   fa: 'فارسی', bn: 'বাংলা', zh: '中文', de: 'Deutsch', it: 'Italiano', nl: 'Nederlands',
   sv: 'Svenska', cs: 'Čeština', sq: 'Shqip', hu: 'Magyar', uk: 'Українська', bs: 'Bosanski',
@@ -29,9 +31,9 @@ const LANG_LABEL = {
   mk: 'Македонски', lo: 'ລາວ', ml: 'മലയാളം', mos: 'Mooré', pl: 'Polski', prs: 'دری', sr: 'Српски', mn2: 'x'
 };
 delete LANG_LABEL.mn2;
-Object.assign(LANG_LABEL, { km: 'ខ្មែរ', kn: 'ಕನ್ನಡ', ja: '日本語', ko: '한국어', sk: 'Slovenčina', no: 'Norsk' });
+Object.assign(LANG_LABEL, { km: 'ខ្មែរ', kn: 'ಕನ್ನಡ', ja: '日本語', ko: '한국어', sk: 'Slovenčina', no: 'Norsk', sl: "Slovenščina", bas: "Ɓàsàa", kmr: 'کورمانجی' });
 const LANG_NAME = (l) => LANG_LABEL[l] || l;
-const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
+const RTL = ['ar', 'ur', 'fa', 'ps', 'ug', 'he', 'kmr', 'prs'];
 const LANG_DIR = new Proxy({}, { get: (t, k) => (RTL.indexOf(String(k)) >= 0 ? 'rtl' : 'ltr') });
 function contentLangs(book) { return Object.keys(book.locales); }
 
@@ -111,7 +113,10 @@ const ICON = `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
 <path d="M24 16.5c2.3-1.7 5.1-2.5 9.2-2.5v17.6c-4.1 0-6.9.8-9.2 2.5z" fill="#F0D9A8"/>
 </svg>`;
 
-function head({ titles, description, canonical, bodyClass = '', attrs = '' }) {
+function head({ titles, description, canonical, alt = null, bodyClass = '', attrs = '' }) {
+  const altLinks = alt
+    ? Object.entries(alt).map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${esc(href)}">`).join('\n')
+    : '';
   return `<!doctype html>
 <html lang="ar" dir="rtl" data-lang="ar"${LANGS.map((l) => ` data-title-${l}="${esc(titles[l] || titles.en || titles.ar)}"`).join('')}>
 <head>
@@ -120,23 +125,31 @@ function head({ titles, description, canonical, bodyClass = '', attrs = '' }) {
 <title>${esc(titles.ar)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="theme-color" content="#0B3A6C" id="metaTheme">
+<style>html.booting body{visibility:hidden!important}</style>
+<script>document.documentElement.classList.add('booting');setTimeout(function(){document.documentElement.classList.remove('booting')},2600);</script>
+<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Lalezar-400-ar.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Lalezar-400-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Tajawal-400-ar.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Tajawal-400-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Tajawal-700-ar.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Tajawal-700-latin.woff2">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/icon.svg">
-<link rel="stylesheet" href="/styles.css">
 <meta property="og:site_name" content="${SITE.name}">
 <meta property="og:title" content="${esc(titles.ar)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ar_AR">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
+${altLinks}
 </head>
 <body class="${bodyClass}"${attrs}>`;
 }
 
 function header(active = '') {
-  const HDR_LABEL = { id: 'Indonesia' };
-  const opts = LANGS.map((l) => `<option value="${l}">${HDR_LABEL[l] || LANG_NAME(l)}</option>`).join('');
+  const opts = LANGS.map((l) => `<option value="${l}">${LANG_NAME(l)}</option>`).join('');
   return `<header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="${SITE.name}">
     ${ICON}
@@ -208,37 +221,29 @@ const CARD_DIVIDERS = [
 const DIRS = [['right', 'يمين', 'Right', 'Derecha'], ['center', 'وسط', 'Center', 'Centro'], ['left', 'شمال', 'Left', 'Izquierda']];
 
 function cardOptions() {
+  /* أزرار مصمم الكارت بتتولّد في المتصفح من القائمة المضغوطة دي بدل ما تتكرر في كل صفحة */
   const THEME_EN = { paper: 'Paper', white: 'White', cream: 'Cream', sand: 'Sand', gold: 'Gold', mint: 'Mint',
     rose: 'Rose', sky: 'Sky', navy: 'Navy', green: 'Green', ink: 'Ink', plum: 'Plum' };
-  const swatches = CARD_THEMES.map(([id, label, color]) =>
-    `<button type="button" class="sw" data-theme="${id}" aria-pressed="${id === 'paper'}" title="${label}" aria-label="${label}"${ATTR('lbl', label, THEME_EN[id], label)}><i style="background:${color}"></i></button>`).join('');
-  const fontPills = (attr) => {
-    const arDefault = attr === 'data-title-font' ? 'Lalezar' : 'Tajawal';
-    const laDefault = attr === 'data-title-font' ? 'Playfair Display' : 'Lora';
-    const ar = CARD_FONTS.map(([id, label]) =>
-      `<button type="button" class="pill" data-script="ar" ${attr}="${esc(id)}" aria-pressed="${id === arDefault}">${label}</button>`).join('');
-    const la = CARD_FONTS_LATIN.map(([id, label]) =>
-      `<button type="button" class="pill" data-script="latin" ${attr}="${esc(id)}" aria-pressed="${id === laDefault}">${label}</button>`).join('');
-    return ar + la;
+  const cardData = {
+    themes: CARD_THEMES.map(([id, ar, color]) => [id, color, THEME_EN[id]]),
+    fonts: CARD_FONTS.map(([id, label]) => [id, label]),
+    latin: CARD_FONTS_LATIN.map(([id, label]) => [id, label]),
+    frames: CARD_FRAMES.map(([id, , en]) => [id, en]),
+    dividers: CARD_DIVIDERS.map(([id, , en]) => [id, en]),
+    dirs: DIRS.map(([id, , en]) => [id, en])
   };
-  const framePills = CARD_FRAMES.map(([id, ar, en, es]) =>
-    `<button type="button" class="pill" data-frame="${id}" aria-pressed="${id === 'corners'}">${T(ar, en, es)}</button>`).join('');
-  const divPills = CARD_DIVIDERS.map(([id, ar, en, es]) =>
-    `<button type="button" class="pill" data-divider="${id}" aria-pressed="${id === 'diamond'}">${T(ar, en, es)}</button>`).join('');
-  const dirPills = DIRS.map(([id, ar, en, es]) =>
-    `<button type="button" class="pill" data-dir="${id}" aria-pressed="${id === 'right'}">${T(ar, en, es)}</button>`).join('');
-  return `<div class="opt-group"><span class="opt-label">${T('اتجاه النص', 'Text direction', 'Dirección del texto')}</span><div class="pills">${dirPills}</div></div>
-      <div class="opt-group"><span class="opt-label">${T('الخلفية', 'Background', 'Fondo')}</span><div class="swatches">${swatches}</div></div>
-      <div class="opt-group"><span class="opt-label">${T('خط العنوان', 'Title font', 'Fuente del título')}</span><div class="pills">${fontPills('data-title-font')}</div></div>
-      <div class="opt-group"><span class="opt-label">${T('خط النص', 'Body font', 'Fuente del texto')}</span><div class="pills">${fontPills('data-body-font')}</div></div>
-      <div class="opt-group"><span class="opt-label">${T('الزخرفة', 'Ornament', 'Ornamento')}</span><div class="pills">${framePills}</div></div>
-      <div class="opt-group"><span class="opt-label">${T('الفاصل', 'Divider', 'Separador')}</span><div class="pills">${divPills}</div></div>`;
+  return `<script id="cardData" type="application/json">${JSON.stringify(cardData)}</script>
+      <div class="opt-group"><span class="opt-label">${T('اتجاه النص', 'Text direction', 'Dirección del texto')}</span><div class="pills" data-pills="dirs"></div></div>
+      <div class="opt-group"><span class="opt-label">${T('الخلفية', 'Background', 'Fondo')}</span><div class="swatches" data-pills="themes"></div></div>
+      <div class="opt-group"><span class="opt-label">${T('خط العنوان', 'Title font', 'Fuente del título')}</span><div class="pills" data-pills="title-font"></div></div>
+      <div class="opt-group"><span class="opt-label">${T('خط النص', 'Body text', 'Fuente del texto')}</span><div class="pills" data-pills="body-font"></div></div>
+      <div class="opt-group"><span class="opt-label">${T('الزخرفة', 'Ornament', 'Ornamento')}</span><div class="pills" data-pills="frames"></div></div>
+      <div class="opt-group"><span class="opt-label">${T('الفاصل', 'Divider', 'Separador')}</span><div class="pills" data-pills="dividers"></div></div>`;
 }
 
 function settingsSheet() {
   const sigRows = LANGS.map((l) => `<div class="sigrow"><span class="siglang">${LANG_LABEL[l]}</span>
-      <input class="siginput" data-sig-input="${l}" type="text" maxlength="40" autocomplete="off"
-${ATTR('ph', 'التوقيع', 'Signature', 'Firma')}>
+      <input class="siginput" data-sig-input="${l}" type="text" maxlength="40" autocomplete="off" placeholder="${esc(tr(l, 'Signature', 'التوقيع', 'Firma'))}">
       <button class="pill" type="button" data-sig-add="${l}">+</button></div>
     <div class="pills siglist" data-sig-list="${l}"></div>`).join('');
   return `<div class="sheet" id="settingsSheet" role="dialog" aria-modal="true">
@@ -313,11 +318,8 @@ ${ATTR('ph', 'اكتب كلمة: الله، الإيمان، عيسى...', 'Type
 /* عدد اللغات المتاحة فعليًا لكل كتاب — من بيانات الكتاب نفسها */
 function langChip(book) {
   const n = contentLangs(book).length;
-  const arPhrase = n === 1 ? 'لغة واحدة' : n === 2 ? 'لغتان' : (n >= 3 && n <= 10) ? `${n} لغات` : `${n} لغة`;
-  const enPhrase = n === 1 ? '1 language' : `${n} languages`;
-  const esPhrase = n === 1 ? '1 idioma' : `${n} idiomas`;
   const GL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 2.6 15.4 0 18-2.6-2.6-2.6-15.4 0-18z"/></svg>`;
-  return `<span class="chip chip-lang">${GL}${T(arPhrase, enPhrase, esPhrase)}</span>`;
+  return `<span class="chip chip-lang" title="${n}">${GL}${n}</span>`;
 }
 
 /* ---------------- الصفحة الرئيسية ---------------- */
@@ -366,7 +368,11 @@ ${langPicker()}
       es: `${SITE.name} — Una biblioteca de libros sobre el islam`
     },
     description: 'مكتبة كتب تعريف بالإسلام، مقسّمة إلى أجزاء بعناوينها، والنص كما هو من مصدره، مع نسخ ومشاركة وتصميم دعوي.',
-    canonical: SITE.base + '/'
+    canonical: SITE.base + '/',
+    alt: Object.assign(
+      Object.fromEntries(LANGS.map((l) => [l, ORIGIN + '/?lang=' + l])),
+      { 'x-default': ORIGIN + '/' }
+    )
   }) + body;
 }
 
@@ -390,8 +396,12 @@ function bookPage(book) {
   const src = (ar.source && ar.source.id) ? ar.source : (book.source || ar.source || {});
   const EXT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></svg>`;
   const srcLangs = contentLangs(book);
-  const srcHref = (l) => `https://byenah.com/${srcLangs.indexOf(l) >= 0 ? l : 'ar'}/discover-islam/${src.id}`;
-  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}<p class="srcnote">${T('النص على الموقع فيه تعديلات بسيطة على الأصل.', 'The text on this site has minor edits from the original.', 'El texto de este sitio tiene pequeñas modificaciones respecto al original.')}</p></div>` : '';
+  const srcHref = (l) => {
+    const lang = srcLangs.includes(l) ? l : 'ar';
+    const id = loc(book, lang).source?.id;
+    return `https://byenah.com/${lang}/discover-islam/${Number.isSafeInteger(id) && id > 0 ? id : src.id}`;
+  };
+  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Source:', 'المصدر:', 'Fuente:')} ${tr(l, 'click here', 'اضغط هنا', 'haga clic aquí')}</a>`).join('')}</div>` : '';
 
   const body = `${header()}
 <main><div class="wrap">
@@ -429,7 +439,11 @@ ${langPicker()}
   return head({
     titles: Object.fromEntries(contentLangs(book).map((l) => [l, `${bookTitle(book, l)} — ${SITE.name}`])),
     description: ar.description || ar.title,
-    canonical: SITE.base + bookUrl(book)
+    canonical: SITE.base + bookUrl(book),
+    alt: Object.assign(
+      Object.fromEntries(contentLangs(book).map((l) => [l, ORIGIN + bookUrl(book) + '?lang=' + l])),
+      { 'x-default': ORIGIN + bookUrl(book) }
+    )
   }) + body;
 }
 
@@ -465,7 +479,7 @@ ${inner}
   };
   const pagerItem = (l, i, kind) => {
     if (i < 0 || i >= loc(book, l).parts.length) {
-      return `<span class="pager-empty loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'}>${PAGER_LABEL[kind][l] || PAGER_LABEL[kind].en}</span>`;
+      return `<span class="pager-empty loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'} aria-hidden="true"></span>`;
     }
     const title = loc(book, l).parts[i].title;
     return `<a class="loc" data-lang="${l}"${l === 'ar' ? '' : ' hidden'} href="${partUrl(book, i)}">${kind === 'prev'
@@ -479,8 +493,12 @@ ${inner}
   const src = (ar.source && ar.source.id) ? ar.source : (book.source || ar.source || {});
   const EXT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></svg>`;
   const srcLangs = contentLangs(book);
-  const srcHref = (l) => `https://byenah.com/${srcLangs.indexOf(l) >= 0 ? l : 'ar'}/discover-islam/${src.id}`;
-  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Click here to open the original book', 'اضغط هنا لدخول الكتاب الأصلي', 'Haga clic aquí para abrir el libro original')}</a>`).join('')}</div>` : '';
+  const srcHref = (l) => {
+    const lang = srcLangs.includes(l) ? l : 'ar';
+    const id = loc(book, lang).source?.id;
+    return `https://byenah.com/${lang}/discover-islam/${Number.isSafeInteger(id) && id > 0 ? id : src.id}`;
+  };
+  const sourceLink = src.id ? `<div class="srcbox">${LANGS.map((l, i) => `<a class="srclink loc" data-lang="${l}" dir="${LANG_DIR[l]}"${i ? ' hidden' : ''} href="${srcHref(l)}" target="_blank" rel="noopener">${EXT}${tr(l, 'Source:', 'المصدر:', 'Fuente:')} ${tr(l, 'click here', 'اضغط هنا', 'haga clic aquí')}</a>`).join('')}</div>` : '';
   const SRC_LABEL = {};
   for (const l of LANGS) SRC_LABEL[l] = [tr(l, 'Source:', 'المصدر:', 'Fuente:'), tr(l, 'click here', 'اضغط هنا', 'haga clic aquí')];
   const srcByLang = contentLangs(book).map((l) => {
@@ -587,6 +605,10 @@ ${langPicker()}
       [l, `${loc(book, l).parts[index].title} — ${bookTitle(book, l)} — ${SITE.name}`])),
     description: partText(loc(book, 'ar').parts[index]).slice(0, 180),
     canonical: SITE.base + partUrl(book, index),
+    alt: Object.assign(
+      Object.fromEntries(contentLangs(book).map((l) => [l, ORIGIN + partUrl(book, index) + '?lang=' + l])),
+      { 'x-default': ORIGIN + partUrl(book, index) }
+    ),
     bodyClass: 'part',
     attrs: ` data-slug="${esc(book.slug)}" data-part="${index + 1}"`
   }) + body;
@@ -606,6 +628,7 @@ mkdirp(DIST);
 
 write('styles.css', fs.readFileSync(path.join(SRC, 'fonts.css')) + '\n' + fs.readFileSync(path.join(SRC, 'styles.css')));
 write('app.js', fs.readFileSync(path.join(SRC, 'app.js')));
+if (fs.existsSync(path.join(SRC, 'middleware.js'))) write('middleware.js', fs.readFileSync(path.join(SRC, 'middleware.js')));
 write('i18n.js', 'window.I18N = ' + JSON.stringify(I18N) + ';\n');
 for (const f of fs.readdirSync(path.join(SRC, 'fonts'))) {
   write(path.join('fonts', f), fs.readFileSync(path.join(SRC, 'fonts', f)));
@@ -701,16 +724,12 @@ function notFoundPage(books) {
   const list = books.map((b) => `<li><a href="${bookUrl(b)}">${TL(b, (l) => bookTitle(b, l))}</a></li>`).join('');
   const body = `<main class="wrap" style="padding:56px 0 40px;text-align:center">
   <p style="font:800 clamp(64px,18vw,140px)/1 'Lalezar',sans-serif;color:#0B3A6C;margin:0">404</p>
-  <h1 style="margin:8px 0 6px">${T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada')}</h1>
-  <p class="hint" style="max-width:520px;margin:0 auto 26px">${T('الرابط اللي فتحته مش موجود أو اتغيّر. تقدر ترجع للكتب من هنا.',
-    'The link you opened does not exist or has changed. You can go back to the books from here.',
-    'El enlace que abriste no existe o ha cambiado. Puedes volver a los libros desde aquí.')}</p>
-  <p><a class="btn btn-navy" href="/">${T('رجوع للكتب', 'Back to the books', 'Volver a los libros')}</a></p>
+  <p style="margin:14px 0 26px"><a class="btn btn-navy" href="/">${T('الكتب', 'Books', 'Libros')}</a></p>
   <ul style="list-style:none;padding:0;margin:34px auto 0;max-width:420px;text-align:start">${list}</ul>
 </main>`;
   return head({
-    titles: { ar: `${T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada')} — ${SITE.name}`, en: 'Page not found — ' + SITE.name, es: 'Página no encontrada — ' + SITE.name },
-    description: T('الصفحة غير موجودة', 'Page not found', 'Página no encontrada'),
+    titles: { ar: `404 — ${SITE.name}`, en: `404 — ${SITE.name}`, es: `404 — ${SITE.name}` },
+    description: '404',
     bodyClass: 'page-404'
   }) + header() + body + footer() + settingsSheet() + searchSheet() +
   `<script src="/i18n.js"></script>

@@ -4,6 +4,9 @@ import json, glob, re, sys, collections
 
 CTRL = re.compile('[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\ufffd\ue000-\uf8ff\u200e\u200f\u202a-\u202e]')
 TAG  = re.compile(r'<(?!bdi|/bdi)[a-zA-Z/][^>]{0,40}>')
+# استثناء معتمد من المستخدم (2026-12-15): علامات تنصيص مطبوعة في المصدر على شكل «<<نص>>»
+# أو «>>نص<<» (الباسكية مثلاً). بتتشال قبل فحص الوسوم، وده بيسيب أي HTML حقيقي مكشوف.
+QUOTE_PAIR = re.compile(r'<<[^<>]{1,200}>>|>>[^<>]{1,200}<<')
 ENT  = re.compile(r'&(?:amp|lt|gt|quot|nbsp|#\d+);')
 DBL  = re.compile(r'[^\S\n]{2,}')
 SP   = re.compile(r'\s+[,.;،؛]')
@@ -42,7 +45,7 @@ def check_book(path):
                 where=f'p{pi+1}b{bi+1}'
                 if not t.strip(): probs.append(f'{where}: بلوك فاضي')
                 if CTRL.search(t): probs.append(f'{where}: حرف تحكم/PUA')
-                if TAG.search(t): probs.append(f'{where}: وسم HTML')
+                if TAG.search(QUOTE_PAIR.sub(' ', t)): probs.append(f'{where}: وسم HTML')
                 if ENT.search(t): probs.append(f'{where}: كيان HTML')
                 if DBL.search(t): probs.append(f'{where}: مسافتين')
                 if SP.search(t): warns_list.append(f'{where}: مسافة قبل ترقيم')
