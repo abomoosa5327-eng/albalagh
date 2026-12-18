@@ -17,7 +17,7 @@
     toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 2200);
   }
 
-  var RTL_EARLY = ['ar', 'ur', 'fa', 'ps', 'ug', 'he'];
+  var RTL_EARLY = ['ar', 'ur', 'fa', 'ps', 'ug', 'he', 'kmr', 'prs'];
   function langDir(l) { return RTL_EARLY.indexOf(l) >= 0 ? 'rtl' : 'ltr'; }
   /* اللغات بتتقرأ من قائمة اللغة في الهيدر (بتتبني من لغات الكتب) */
   var LANGS = (function () {
@@ -888,7 +888,59 @@
     }
   }
 
+  /* أزرار مصمم الكارت: بتتولّد من cardData المضغوطة بدل ما تكون مكررة في HTML كل صفحة */
+  function buildCardPills() {
+    var el = document.getElementById('cardData');
+    if (!el) return;
+    var d;
+    try { d = JSON.parse(el.textContent); } catch (e) { return; }
+    function label(key, fallback) {
+      var v = (I18N[currentLang()] && I18N[currentLang()][key]) || (I18N.en && I18N.en[key]);
+      return v || fallback || key;
+    }
+    function pills(sel, attr, list, def, script) {
+      var box = document.querySelector('[data-pills="' + sel + '"]');
+      if (!box || !list) return;
+      box.innerHTML = list.map(function (it) {
+        var id = it[0];
+        var name = label(it[1], it[1]);
+        return '<button type="button" class="pill"' + (script ? ' data-script="' + script + '"' : '') +
+          ' ' + attr + '="' + id + '" aria-pressed="' + (id === def) + '">' + name + '</button>';
+      }).join('');
+    }
+    var fonts = (d.fonts || []).map(function (f) { return [f[0], f[1]]; });
+    var latin = (d.latin || []).map(function (f) { return [f[0], f[1]]; });
+    var tf = document.querySelector('[data-pills="title-font"]');
+    var bf = document.querySelector('[data-pills="body-font"]');
+    if (tf) {
+      tf.innerHTML = fonts.map(function (f) {
+        return '<button type="button" class="pill" data-script="ar" data-title-font="' + f[0] + '" aria-pressed="' + (f[0] === 'Lalezar') + '">' + f[1] + '</button>';
+      }).join('') + latin.map(function (f) {
+        return '<button type="button" class="pill" data-script="latin" data-title-font="' + f[0] + '" aria-pressed="' + (f[0] === 'Playfair Display') + '">' + f[1] + '</button>';
+      }).join('');
+    }
+    if (bf) {
+      bf.innerHTML = fonts.map(function (f) {
+        return '<button type="button" class="pill" data-script="ar" data-body-font="' + f[0] + '" aria-pressed="' + (f[0] === 'Tajawal') + '">' + f[1] + '</button>';
+      }).join('') + latin.map(function (f) {
+        return '<button type="button" class="pill" data-script="latin" data-body-font="' + f[0] + '" aria-pressed="' + (f[0] === 'Lora') + '">' + f[1] + '</button>';
+      }).join('');
+    }
+    pills('frames', 'data-frame', d.frames, 'corners');
+    pills('dividers', 'data-divider', d.dividers, 'diamond');
+    pills('dirs', 'data-dir', d.dirs, 'right');
+    var sw = document.querySelector('[data-pills="themes"]');
+    if (sw && d.themes) {
+      sw.innerHTML = d.themes.map(function (t) {
+        var name = label(t[2], t[2]);
+        return '<button type="button" class="sw" data-theme="' + t[0] + '" aria-pressed="' + (t[0] === 'paper') +
+          '" title="' + name + '" aria-label="' + name + '"><i style="background:' + t[1] + '"></i></button>';
+      }).join('');
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    buildCardPills();
     var savedLang = null;
     try { savedLang = localStorage.getItem('albalagh.lang'); } catch (e) {}
     var urlLang = null;
@@ -1466,4 +1518,27 @@
     var shareBtn = $('[data-act="share"]');
     if (shareBtn) shareBtn.addEventListener('click', sharePage);
   });
+})();
+
+(function () {
+  function fitLangChip() {
+    var s = document.getElementById('langSel');
+    if (!s || !s.options.length) return;
+    var cs = getComputedStyle(s);
+    var txt = s.options[s.selectedIndex].text;
+    var avail = s.clientWidth - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0) - 20;
+    var ctx = document.createElement('canvas').getContext('2d');
+    var size = 13;
+    for (; size > 9.5; size -= 0.5) {
+      ctx.font = (cs.fontWeight || '800') + ' ' + size + 'px ' + cs.fontFamily;
+      if (ctx.measureText(txt).width <= avail) break;
+    }
+    s.style.fontSize = size + 'px';
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fitLangChip);
+  else fitLangChip();
+  var sel = document.getElementById('langSel');
+  if (sel) sel.addEventListener('change', function () { setTimeout(fitLangChip, 0); });
+  window.addEventListener('resize', fitLangChip);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLangChip);
 })();
